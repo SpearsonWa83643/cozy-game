@@ -1206,6 +1206,33 @@ class Synth {
     this.noiseBurst(0.08, 1400, 0.7, 0.035, 'lowpass', 0.85, 0);
   }
 
+  /** 195: a ferret's happy "dook-dook" chuckle (soft little clucks). */
+  ferretDook() {
+    if (!this.ready) return;
+    for (let i = 0; i < 4; i++) { this.voice(520 + (i % 2) * 90, i * 0.11, 0.024, 0.05, 'square', 0.003); this.noiseBurst(0.03, 900, 1.4, 0.018, 'bandpass', i * 0.11, 0); }
+  }
+
+  /** 196: a baby whale's soft "woo-oo" song + a spout whoosh. */
+  whaleSong() {
+    if (!this.ready) return;
+    this.noiseBurst(0.35, 2400, 0.6, 0.04, 'highpass', 0, 0);
+    this.voice(330, 0.25, 0.024, 0.32, 'sine', 0.08); this.voice(440, 0.55, 0.022, 0.36, 'sine', 0.08); this.voice(392, 0.9, 0.018, 0.3, 'sine', 0.08);
+  }
+
+  /** 197: a pangolin's tiny "pip-pip" + a rolly rustle. */
+  pangolinPip() {
+    if (!this.ready) return;
+    this.noiseBurst(0.3, 600, 0.8, 0.03, 'lowpass', 0, 0);
+    this.voice(1500, 0.4, 0.02, 0.05, 'sine', 0.003); this.voice(1700, 0.55, 0.02, 0.05, 'sine', 0.003);
+  }
+
+  /** 198: a ptarmigan's croaky little "kurr-kurr" + a fluffy flutter. */
+  ptarmiganKurr() {
+    if (!this.ready) return;
+    for (const t of [0, 0.24]) { for (let i = 0; i < 4; i++) this.voice(380 - i * 20, t + i * 0.03, 0.02, 0.03, 'sawtooth', 0.002); }
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.04, 3000, 1, 0.02, 'bandpass', 0.55 + i * 0.06, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
