@@ -1233,6 +1233,35 @@ class Synth {
     for (let i = 0; i < 3; i++) this.noiseBurst(0.04, 3000, 1, 0.02, 'bandpass', 0.55 + i * 0.06, 0);
   }
 
+  /** 199: a baby okapi's giggly hum + a slurpy little lick. */
+  okapiHum() {
+    if (!this.ready) return;
+    this.voice(260, 0, 0.024, 0.2, 'triangle', 0.03); this.voice(310, 0.18, 0.022, 0.2, 'triangle', 0.03);
+    this.noiseBurst(0.12, 1800, 1.2, 0.03, 'bandpass', 0.45, 0);
+    for (let i = 0; i < 3; i++) this.voice(700 + i * 120, 0.7 + i * 0.08, 0.016, 0.05, 'sine', 0.004);
+  }
+
+  /** 200: a sugar glider's soft "chirr" + a breezy swoosh. */
+  gliderChirr() {
+    if (!this.ready) return;
+    for (let i = 0; i < 8; i++) this.voice(2400 + (i % 2) * 200, i * 0.025, 0.014, 0.02, 'triangle', 0.002);
+    this.noiseBurst(0.6, 1200, 0.5, 0.03, 'bandpass', 0.25, 0);
+  }
+
+  /** 201: a cheetah cub's chirpy "chirp-chirp" (cheetahs chirp like birds!) + quick paw pats. */
+  cheetahChirp() {
+    if (!this.ready) return;
+    for (const t of [0, 0.2]) { this.voice(1300, t, 0.026, 0.08, 'sine', 0.004); this.voice(1700, t + 0.04, 0.02, 0.06, 'sine', 0.004); }
+    for (let i = 0; i < 5; i++) this.noiseBurst(0.025, 500, 1, 0.025, 'lowpass', 0.45 + i * 0.08, 0);
+  }
+
+  /** 202: a snowshoe hare's thump-thump on the snow + a springy hop. */
+  hareThump() {
+    if (!this.ready) return;
+    for (const t of [0, 0.16, 0.32]) { this.voice(90, t, 0.05, 0.08, 'sine', 0.002); this.noiseBurst(0.05, 700, 0.7, 0.03, 'lowpass', t, 0); }
+    this.voice(600, 0.55, 0.02, 0.18, 'sine', 0.01); this.voice(900, 0.62, 0.016, 0.16, 'sine', 0.01);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
