@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-28 12:50 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-11-28 1:10 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -359,10 +359,10 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 196 | Baby whale: a little blue whale calf in the Seashell Bay shallows; tap = it spouts a water fountain + a soft "woo-oo" whale song + water sparkles; hidden in snowy themes | Done/Live 4fff6f5 (bundle index-Cv2ee154.js) | 2026-11-28 | 0.25 |
 | 197 | Pangolin: a little scaly pangolin off the dirt by the orchard / hills paths; tap = it curls up into a ball, rolls a tiny bit, then pops back open + "pip-pip" + leaves; hidden in snowy themes | Done/Live 4fff6f5 (bundle index-Cv2ee154.js) | 2026-11-28 | 0.25 |
 | 198 | Ptarmigan in a tiny red scarf: a plump white snow bird that only comes out in snowy themes (winter, Christmas); tap = it fluffs up round and does a happy "kurr-kurr" + snow puff | Done/Live 4fff6f5 (bundle index-Cv2ee154.js) | 2026-11-28 | 0.25 |
-| 199 | Baby okapi: a stripy-legged okapi calf off the dirt by the grove / forest paths; tap = it licks its own ear with its long tongue + a giggly hum + leaves; hidden in snowy themes | In progress (wip/polish-199-202) | 2026-11-28 | 0.25 |
-| 200 | Sugar glider: a tiny sugar glider on a little stump by the forest / orchard paths; tap = it leaps up and glides down in a swoop, arms spread wide + a "chirr" + sparkles; all themes | In progress (wip/polish-199-202) | 2026-11-28 | 0.25 |
-| 201 | Cheetah cub: a fuzzy spotted cheetah cub in Sunflower Meadow; tap = a zippy zoom back and forth + a chirpy "chirp-chirp" (cheetahs chirp!) + dust puffs; hidden in snowy themes | In progress (wip/polish-199-202) | 2026-11-28 | 0.25 |
-| 202 | Snowshoe hare in a striped hat: a white hare with big snowshoe feet that only comes out in snowy themes (winter, Christmas); tap = thump-thump with its big feet, then a high hop + snow puff | In progress (wip/polish-199-202) | 2026-11-28 | 0.25 |
+| 199 | Baby okapi: a stripy-legged okapi calf off the dirt by the grove / forest paths; tap = it licks its own ear with its long tongue + a giggly hum + leaves; hidden in snowy themes | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
+| 200 | Sugar glider: a tiny sugar glider on a little stump by the forest / orchard paths; tap = it leaps up and glides down in a swoop, arms spread wide + a "chirr" + sparkles; all themes | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
+| 201 | Cheetah cub: a fuzzy spotted cheetah cub in Sunflower Meadow; tap = a zippy zoom back and forth + a chirpy "chirp-chirp" (cheetahs chirp!) + dust puffs; hidden in snowy themes | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
+| 202 | Snowshoe hare in a striped hat: a white hare with big snowshoe feet that only comes out in snowy themes (winter, Christmas); tap = thump-thump with its big feet, then a high hop + snow puff | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
 
 ## Recently done
 
