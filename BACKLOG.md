@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-25 1:05 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-11-28 12:40 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -350,6 +350,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 192 | Hamster: a round golden hamster on a lawn by the village or meadow paths; tap = stuffs a sunflower seed in its cheeks (cheeks puff up big) + "nom-nom" + sparkles; all themes | Done/Live 26a4b67 (bundle index-DN2Wnw6G.js) | 2026-11-27 | 0.25 |
 | 193 | Manatee: a gentle gray manatee in the Seashell Bay shallows; tap = rolls over to show its belly and blows a bubble + a low "mmm-hmm" hum + bubbles; hidden in snowy themes | Done/Live 26a4b67 (bundle index-DN2Wnw6G.js) | 2026-11-27 | 0.25 |
 | 194 | Wolf pup in a red scarf: a fluffy gray wolf pup that only comes out in snowy themes (winter, Christmas); tap = tosses a little snowball up and catches it + "yip-yip!" + snow puff | Done/Live 26a4b67 (bundle index-DN2Wnw6G.js) | 2026-11-27 | 0.25 |
+
+## Self-added polish (2026-11-28; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 195 | Ferret: a playful ferret on a lawn by the meadow / lake / shore paths; tap = a bouncy sideways "happy dance" + a "dook-dook" chuckle + sparkles; all themes | In progress (wip/polish-195-198) | 2026-11-28 | 0.25 |
+| 196 | Baby whale: a little blue whale calf in the Seashell Bay shallows; tap = it spouts a water fountain + a soft "woo-oo" whale song + water sparkles; hidden in snowy themes | In progress (wip/polish-195-198) | 2026-11-28 | 0.25 |
+| 197 | Pangolin: a little scaly pangolin off the dirt by the orchard / hills paths; tap = it curls up into a ball, rolls a tiny bit, then pops back open + "pip-pip" + leaves; hidden in snowy themes | In progress (wip/polish-195-198) | 2026-11-28 | 0.25 |
+| 198 | Ptarmigan in a tiny red scarf: a plump white snow bird that only comes out in snowy themes (winter, Christmas); tap = it fluffs up round and does a happy "kurr-kurr" + snow puff | In progress (wip/polish-195-198) | 2026-11-28 | 0.25 |
+| 199 | Baby okapi: a stripy-legged okapi calf off the dirt by the grove / forest paths; tap = it licks its own ear with its long tongue + a giggly hum + leaves; hidden in snowy themes | Todo (wip/polish-199-202) | 2026-11-28 | 0.25 |
+| 200 | Sugar glider: a tiny sugar glider on a little stump by the forest / orchard paths; tap = it leaps up and glides down in a swoop, arms spread wide + a "chirr" + sparkles; all themes | Todo (wip/polish-199-202) | 2026-11-28 | 0.25 |
+| 201 | Cheetah cub: a fuzzy spotted cheetah cub in Sunflower Meadow; tap = a zippy zoom back and forth + a chirpy "chirp-chirp" (cheetahs chirp!) + dust puffs; hidden in snowy themes | Todo (wip/polish-199-202) | 2026-11-28 | 0.25 |
+| 202 | Snowshoe hare in a striped hat: a white hare with big snowshoe feet that only comes out in snowy themes (winter, Christmas); tap = thump-thump with its big feet, then a high hop + snow puff | Todo (wip/polish-199-202) | 2026-11-28 | 0.25 |
 
 ## Recently done
 
