@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-29 12:52 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-11-29 1:04 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -372,10 +372,10 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 204 | Owlet on a stump: a fluffy baby owl on a little stump by the forest / grove paths; tap = it turns its head right round and back + a soft "hoo-hoo" + feathers; all themes | Done/Live 3dc7249 (bundle index-D9B8k83J.js) | 2026-11-29 | 0.25 |
 | 205 | Sea turtle hatchling: a tiny sea turtle on the sand by the Seashell Bay / shore paths; tap = it waves both flippers and scoots a little toward the water + a "pip-pip" + water sparkles; hidden in snowy themes | Done/Live 3dc7249 (bundle index-D9B8k83J.js) | 2026-11-29 | 0.25 |
 | 206 | Musk ox calf in a scarf: a shaggy musk ox calf that only comes out in snowy themes (winter, Christmas), off the dirt; tap = it shakes the snow off its shaggy coat + a low "mrrh" + snow puff | Done/Live 3dc7249 (bundle index-D9B8k83J.js) | 2026-11-29 | 0.25 |
-| 207 | Baby badger: a stripy-faced badger cub off the dirt by the forest / hills paths; tap = it digs a little hole with dirt flying, then pops its head up + a "chitter" + dirt puff; hidden in snowy themes | In progress (wip/polish-207-210) | 2026-11-29 | 0.25 |
-| 208 | Baby bat: a little fruit bat hanging upside down from its own branch in Glowcap Grove; tap = it flaps its wings open and flips right side up, then hangs back down + a tiny "eep-eep" + sparkles; all themes | In progress (wip/polish-207-210) | 2026-11-29 | 0.25 |
-| 209 | Prairie dog: a prairie dog peeking from its burrow mound in Sunflower Meadow; tap = it stands up tall and does a "jump-yip" + dust puff; hidden in snowy themes | In progress (wip/polish-207-210) | 2026-11-29 | 0.25 |
-| 210 | Snow bunting in a red hat: a little white snow bird that only comes out in snowy themes; tap = it hops and sings a trilly song + music notes + snow puff. Also: nudge the Windmill Orchard kiwi clear of the orchard tree trunks | In progress (wip/polish-207-210) | 2026-11-29 | 0.25 |
+| 207 | Baby badger: a stripy-faced badger cub off the dirt by the forest / hills paths; tap = it digs a little hole with dirt flying, then pops its head up + a "chitter" + dirt puff; hidden in snowy themes | Done/Live 5891588 (bundle index-BFISiDJL.js) | 2026-11-29 | 0.25 |
+| 208 | Baby bat: a little fruit bat hanging upside down from its own branch in Glowcap Grove; tap = it flaps its wings open and flips right side up, then hangs back down + a tiny "eep-eep" + sparkles; all themes | Done/Live 5891588 (bundle index-BFISiDJL.js) | 2026-11-29 | 0.25 |
+| 209 | Prairie dog: a prairie dog peeking from its burrow mound in Sunflower Meadow; tap = it stands up tall and does a "jump-yip" + dust puff; hidden in snowy themes | Done/Live 5891588 (bundle index-BFISiDJL.js) | 2026-11-29 | 0.25 |
+| 210 | Snow bunting in a red hat: a little white snow bird that only comes out in snowy themes; tap = it hops and sings a trilly song + music notes + snow puff. Also: nudge the Windmill Orchard kiwi clear of the orchard tree trunks | Done/Live 5891588 (bundle index-BFISiDJL.js) | 2026-11-29 | 0.25 |
 
 ## Recently done
 
