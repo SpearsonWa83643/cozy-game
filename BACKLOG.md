@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-28 1:10 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-11-29 12:45 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -363,6 +363,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 200 | Sugar glider: a tiny sugar glider on a little stump by the forest / orchard paths; tap = it leaps up and glides down in a swoop, arms spread wide + a "chirr" + sparkles; all themes | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
 | 201 | Cheetah cub: a fuzzy spotted cheetah cub in Sunflower Meadow; tap = a zippy zoom back and forth + a chirpy "chirp-chirp" (cheetahs chirp!) + dust puffs; hidden in snowy themes | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
 | 202 | Snowshoe hare in a striped hat: a white hare with big snowshoe feet that only comes out in snowy themes (winter, Christmas); tap = thump-thump with its big feet, then a high hop + snow puff | Done/Live ded6c84 (bundle index-Y6vxgOh6.js) | 2026-11-28 | 0.25 |
+
+## Self-added polish (2026-11-29; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 203 | Fennec fox kit: a sandy fox kit with giant ears on a lawn by the meadow / orchard paths; tap = its big ears wiggle and it does a happy bounce + a squeaky "yip-yip" + sparkles; all themes | In progress (wip/polish-203-206) | 2026-11-29 | 0.25 |
+| 204 | Owlet on a stump: a fluffy baby owl on a little stump by the forest / grove paths; tap = it turns its head right round and back + a soft "hoo-hoo" + feathers; all themes | In progress (wip/polish-203-206) | 2026-11-29 | 0.25 |
+| 205 | Sea turtle hatchling: a tiny sea turtle on the sand by the Seashell Bay / shore paths; tap = it waves both flippers and scoots a little toward the water + a "pip-pip" + water sparkles; hidden in snowy themes | In progress (wip/polish-203-206) | 2026-11-29 | 0.25 |
+| 206 | Musk ox calf in a scarf: a shaggy musk ox calf that only comes out in snowy themes (winter, Christmas), off the dirt; tap = it shakes the snow off its shaggy coat + a low "mrrh" + snow puff | In progress (wip/polish-203-206) | 2026-11-29 | 0.25 |
+| 207 | Baby badger: a stripy-faced badger cub off the dirt by the forest / hills paths; tap = it digs a little hole with dirt flying, then pops its head up + a "chitter" + dirt puff; hidden in snowy themes | Next (wip/polish-207-210) | 2026-11-29 | 0.25 |
+| 208 | Baby bat: a little fruit bat hanging upside down from its own branch in Glowcap Grove; tap = it flaps its wings open and flips right side up, then hangs back down + a tiny "eep-eep" + sparkles; all themes | Next (wip/polish-207-210) | 2026-11-29 | 0.25 |
+| 209 | Prairie dog: a prairie dog peeking from its burrow mound in Sunflower Meadow; tap = it stands up tall and does a "jump-yip" + dust puff; hidden in snowy themes | Next (wip/polish-207-210) | 2026-11-29 | 0.25 |
+| 210 | Snow bunting in a red hat: a little white snow bird that only comes out in snowy themes; tap = it hops and sings a trilly song + music notes + snow puff. Also: nudge the Windmill Orchard kiwi clear of the orchard tree trunks | Next (wip/polish-207-210) | 2026-11-29 | 0.25 |
 
 ## Recently done
 
