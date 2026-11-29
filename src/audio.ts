@@ -1290,6 +1290,35 @@ class Synth {
     this.noiseBurst(0.5, 1600, 0.5, 0.035, 'bandpass', 0.35, 0);
   }
 
+  /** 207: a baby badger's busy "chitter" + scritchy digging. */
+  badgerChitter() {
+    if (!this.ready) return;
+    for (let i = 0; i < 6; i++) this.noiseBurst(0.04, 1400, 1.2, 0.03, 'bandpass', i * 0.12, 0);
+    for (let i = 0; i < 5; i++) this.voice(900 + (i % 2) * 180, 1.4 + i * 0.05, 0.016, 0.04, 'triangle', 0.003);
+  }
+
+  /** 208: a baby bat's tiny "eep-eep" + a fluttery whoosh. */
+  batEep() {
+    if (!this.ready) return;
+    for (const t of [0, 0.12]) this.voice(3000, t, 0.014, 0.04, 'sine', 0.002);
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.05, 1000, 0.7, 0.02, 'bandpass', 0.2 + i * 0.09, 0);
+  }
+
+  /** 209: a prairie dog's "jump-yip": a rising squeak + a happy chirp. */
+  prairieYip() {
+    if (!this.ready) return;
+    this.voice(900, 0.3, 0.024, 0.14, 'triangle', 0.01); this.voice(1400, 0.42, 0.022, 0.12, 'triangle', 0.006);
+    this.voice(1800, 0.6, 0.016, 0.06, 'sine', 0.004);
+  }
+
+  /** 210: a snow bunting's trilly little song. */
+  buntingTrill() {
+    if (!this.ready) return;
+    const notes = [2000, 2400, 2200, 2600, 2300, 2800];
+    notes.forEach((f, i) => this.voice(f, i * 0.09, 0.014, 0.07, 'sine', 0.004));
+    for (let i = 0; i < 6; i++) this.voice(3000, 0.6 + i * 0.035, 0.01, 0.025, 'sine', 0.002);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
