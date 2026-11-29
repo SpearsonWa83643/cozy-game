@@ -1262,6 +1262,34 @@ class Synth {
     this.voice(600, 0.55, 0.02, 0.18, 'sine', 0.01); this.voice(900, 0.62, 0.016, 0.16, 'sine', 0.01);
   }
 
+  /** 203: a fennec fox kit's squeaky "yip-yip" + soft bouncy pats. */
+  fennecYip() {
+    if (!this.ready) return;
+    for (const t of [0, 0.18, 0.36]) { this.voice(1500, t, 0.022, 0.06, 'triangle', 0.004); this.voice(1900, t + 0.03, 0.016, 0.05, 'sine', 0.004); }
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.03, 600, 1, 0.022, 'lowpass', 0.1 + i * 0.18, 0);
+  }
+
+  /** 204: an owlet's soft "hoo-hoo" + a feathery ruffle. */
+  owletHoo() {
+    if (!this.ready) return;
+    this.voice(420, 0, 0.03, 0.22, 'sine', 0.04); this.voice(380, 0.32, 0.03, 0.3, 'sine', 0.05);
+    this.noiseBurst(0.18, 2200, 0.6, 0.02, 'bandpass', 0.7, 0);
+  }
+
+  /** 205: a sea turtle hatchling's tiny "pip-pip" + little sandy pats. */
+  turtlePip() {
+    if (!this.ready) return;
+    for (const t of [0, 0.14]) this.voice(2100, t, 0.018, 0.04, 'sine', 0.003);
+    for (let i = 0; i < 5; i++) this.noiseBurst(0.025, 900, 0.8, 0.02, 'bandpass', 0.3 + i * 0.1, 0);
+  }
+
+  /** 206: a musk ox calf's low "mrrh" + a fluffy snowy shake. */
+  muskoxMrrh() {
+    if (!this.ready) return;
+    this.voice(130, 0, 0.04, 0.32, 'sawtooth', 0.04); this.voice(165, 0.06, 0.02, 0.26, 'triangle', 0.04);
+    this.noiseBurst(0.5, 1600, 0.5, 0.035, 'bandpass', 0.35, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
