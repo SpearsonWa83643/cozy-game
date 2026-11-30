@@ -1347,6 +1347,34 @@ class Synth {
     [2400, 2900, 3400, 3900].forEach((f, i) => this.voice(f, 0.4 + i * 0.07, 0.01, 0.08, 'sine', 0.004));
   }
 
+  /** 215: a baby chinchilla's happy little squeaks + a soft dusty roll. */
+  chinchillaSqueak() {
+    if (!this.ready) return;
+    for (const [f, t] of [[2200, 0], [2500, 0.1], [2300, 0.2]] as [number, number][]) this.voice(f, t, 0.014, 0.05, 'sine', 0.003);
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.12, 900, 0.6, 0.02, 'lowpass', 0.3 + i * 0.15, 0);
+  }
+
+  /** 216: a warthog piglet's "oink-grunt" + trotty hoof taps. */
+  warthogGrunt() {
+    if (!this.ready) return;
+    this.voice(220, 0, 0.03, 0.12, 'sawtooth', 0.01); this.voice(300, 0.16, 0.026, 0.1, 'sawtooth', 0.01);
+    for (let i = 0; i < 8; i++) this.noiseBurst(0.03, 2200, 2, 0.025, 'bandpass', 0.35 + i * 0.16, 0);
+  }
+
+  /** 217: a roadrunner's "meep-meep" coo + a zoomy whoosh. */
+  roadrunnerMeep() {
+    if (!this.ready) return;
+    for (const t of [0, 0.16]) { this.voice(1300, t, 0.022, 0.08, 'triangle', 0.005); this.voice(1700, t + 0.02, 0.014, 0.06, 'sine', 0.005); }
+    this.noiseBurst(0.4, 1200, 0.8, 0.04, 'bandpass', 0.35, 1.2); this.noiseBurst(0.4, 1200, 0.8, 0.04, 'bandpass', 1.3, 1.2);
+  }
+
+  /** 218: a lemming's tiny squeak + a twirly sparkle. */
+  lemmingSqueak() {
+    if (!this.ready) return;
+    this.voice(2600, 0, 0.016, 0.06, 'sine', 0.003); this.voice(3000, 0.08, 0.014, 0.05, 'sine', 0.003);
+    [1800, 2200, 2600, 3000, 3400].forEach((f, i) => this.voice(f, 0.4 + i * 0.06, 0.01, 0.06, 'triangle', 0.004));
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
