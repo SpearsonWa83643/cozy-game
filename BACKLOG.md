@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-30 12:55 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-11-30 1:12 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -385,10 +385,10 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 212 | Baby opossum: a little gray opossum in the Windmill Orchard grass; tap = it flops over pretending to sleep, then pops back up with a grin + a soft "chirr" + sparkles; hidden in snowy themes | Done/Live 1e01273 (bundle index-DfQNEphi.js) | 2026-11-30 | 0.25 |
 | 213 | Kingfisher on a post: a bright blue-and-orange kingfisher on a little post at the edge of Shellwater Lake; tap = it dives with a splash and pops back up holding a tiny fish + a rattly call + water drops; hidden in snowy themes (the lake freezes) | Done/Live 1e01273 (bundle index-DfQNEphi.js) | 2026-11-30 | 0.25 |
 | 214 | Baby narwhal in a Santa hat: a little narwhal that only comes out in snowy themes, bobbing in Seashell Bay; tap = it pops up and spins with its swirly tusk + a squeaky "eee" + water sparkles | Done/Live 1e01273 (bundle index-DfQNEphi.js) | 2026-11-30 | 0.25 |
-| 215 | Baby chinchilla: a round, fluffy chinchilla in Mistbirch Wood; tap = it rolls in a little dust bath and fluffs up extra round + a squeak + dust puff; hidden in snowy themes | In progress (wip/polish-215-218) | 2026-11-30 | 0.25 |
-| 216 | Warthog piglet: a little warthog in Sunflower Meadow, off the dirt; tap = it trots in a happy circle with its tail straight up + an "oink-grunt" + dust puffs; hidden in snowy themes | In progress (wip/polish-215-218) | 2026-11-30 | 0.25 |
-| 217 | Roadrunner: a speedy roadrunner on Pinecone Hills; tap = it zooms off in a dust trail and zooms back + a "meep-meep" coo + dust puffs; hidden in snowy themes | In progress (wip/polish-215-218) | 2026-11-30 | 0.25 |
-| 218 | Lemming in a red hat: a tiny round lemming that only comes out in snowy themes; tap = it pops out of its snow tunnel and does a little spin + a squeak + snow puff | In progress (wip/polish-215-218) | 2026-11-30 | 0.25 |
+| 215 | Baby chinchilla: a round, fluffy chinchilla on the woodland grass at the south edge of Glowcap Grove (Mistbirch Wood had no clear spot); tap = it rolls in a little dust bath and fluffs up extra round + a squeak + dust puff; hidden in snowy themes | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
+| 216 | Warthog piglet: a little warthog on the grass by the south shore road toward Glowcap Grove, off the dirt (Sunflower Meadow had no roomy spot); tap = it trots in a happy circle with its tail straight up + an "oink-grunt" + dust puffs; hidden in snowy themes | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
+| 217 | Roadrunner: a speedy roadrunner on the open grass between Pinecone Hills and Seashell Bay; tap = it zooms off in a dust trail and zooms back + a "meep-meep" coo + dust puffs; hidden in snowy themes | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
+| 218 | Lemming in a red hat: a tiny round lemming that only comes out in snowy themes; tap = it pops out of its snow tunnel and does a little spin + a squeak + snow puff | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
 
 ## Recently done
 
