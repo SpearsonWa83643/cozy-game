@@ -3,17 +3,12 @@
 // Keep each bullet short and simple: kids read these.
 // icon: 'wood' | 'fruit' | 'berry' | 'star' | 'heart' (a little picture beside the line).
 
-export const VERSION = '2026-11-29-polish-203-210';
+export const VERSION = '2026-11-30-polish-211-214';
 
 export type WhatsNewItem = { icon: 'wood' | 'fruit' | 'berry' | 'star' | 'heart'; text: string };
 export const ITEMS: WhatsNewItem[] = [
-  { icon: 'star', text: 'A fennec fox kit with giant ears! Tap it — wiggle wiggle, yip yip!' },
-  { icon: 'wood', text: 'A baby owl on a stump! Tap it — it turns its head all the way round!' },
-  { icon: 'berry', text: 'A tiny sea turtle on the beach! Tap it — flap flap, off to the water!' },
-  { icon: 'heart', text: 'A shaggy musk ox calf in a red scarf! It comes out when it snows. Tap it — shake shake!' },
-  { icon: 'wood', text: 'A baby badger! Tap it — dig dig dig, then peekaboo!' },
-  { icon: 'star', text: 'A baby bat on a little branch! Tap it — flap flap, flip!' },
-  { icon: 'fruit', text: 'A prairie dog in the meadow! Tap it — it stands up tall and jumps: yip!' },
-  { icon: 'heart', text: 'A little snow bird in a red hat! It comes out when it snows. Tap it — it sings!' },
-  { icon: 'berry', text: 'The kiwi moved out from behind the orchard trees.' },
+  { icon: 'wood', text: 'A baby orangutan on a little stump! Tap it — ooh ooh, clap clap!' },
+  { icon: 'fruit', text: 'A baby opossum in the orchard! Tap it — it plays sleepy, then pops up!' },
+  { icon: 'berry', text: 'A blue kingfisher on a post in the lake! Tap it — splash! It catches a tiny fish!' },
+  { icon: 'heart', text: 'A baby narwhal in a Santa hat! It comes out when it snows. Tap it — spin spin!' },
 ];
