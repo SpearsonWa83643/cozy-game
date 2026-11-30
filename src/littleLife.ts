@@ -4793,7 +4793,7 @@ export class LittleLife {
           else { dx = Math.sin(now * 0.14 + c.ph) * 18; lift = Math.sin(now * 0.9 + c.ph) * 1.8; rot = Math.sin(now * 0.5 + c.ph) * 0.03; c.img.setFlipX(Math.cos(now * 0.14 + c.ph) < 0); }
           break;
         case 'chinchilla':
-          if (c.t > 0) { if (p < 0.6) { c.img.setTexture(KEY.chinchilla[1]); rot = Math.sin(p / 0.6 * Math.PI * 4) * 0.12; if (Math.floor(p * 10) !== Math.floor((p - dt / LIFE.chinchilla.reactS) * 10)) this.w.burst(c.hx + (Math.random() - 0.5) * 30, c.hy - 10, 0xe8d8a8, 3); } else if (p < 0.88) { c.img.setTexture(KEY.chinchilla[0]); const q = (p - 0.6) / 0.28, e = Math.sin(q * Math.PI); sx = 1 + e * 0.14; sy = 1 + e * 0.12; } else c.img.setTexture(KEY.chinchilla[0]); }
+          if (c.t > 0) { if (p < 0.6) { c.img.setTexture(KEY.chinchilla[1]); rot = Math.sin(p / 0.6 * Math.PI * 4) * 0.12; if (Math.floor(p * 10) !== Math.floor((p - dt / LIFE.chinchilla.reactS) * 10)) this.w.burst(c.hx + (Math.random() - 0.5) * 30, c.hy - 6, 0xc8a878, 2); } else if (p < 0.88) { c.img.setTexture(KEY.chinchilla[0]); const q = (p - 0.6) / 0.28, e = Math.sin(q * Math.PI); sx = 1 + e * 0.14; sy = 1 + e * 0.12; } else c.img.setTexture(KEY.chinchilla[0]); }
           else { const tw = Math.max(0, Math.sin(now * 1.3 + c.ph)) ** 8; sy = 1 + tw * 0.04; dx = Math.sin(now * 0.2 + c.ph) * 8; c.img.setFlipX(Math.cos(now * 0.2 + c.ph) < 0); }
           break;
         case 'warthog':

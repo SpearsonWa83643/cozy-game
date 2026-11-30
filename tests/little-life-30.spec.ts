@@ -44,7 +44,7 @@ test('little life 30: chinchilla, warthog, roadrunner react to taps; lemming onl
     const s1 = await cozy(page, `life2('${k}')`);
     expect(s1.taps).toBe(1);
     expect(s1.list[0].busy).toBe(true);
-    const pose: Record<string, [string, number]> = { chinchilla: ['ll_chinch_bath', 0.3], warthog: ['ll_warthog_trot', 0.3], roadrunner: ['ll_rrunner_zoom', 0.3], lemming: ['ll_lemming_spin', 0.5] };
+    const pose: Record<string, [string, number]> = { chinchilla: ['ll_chinch_bath', 0.3], warthog: ['ll_warthog_trot', 0.3], roadrunner: ['ll_rrunner_zoom', 0.3], lemming: ['ll_lemming_spin', 0.18] };
     expect(await cozy(page, `life2Hold('${k}', 0, ${pose[k][1]})`)).toBe(true);
     await expect.poll(async () => (await cozy(page, `life2('${k}')`)).list[0].tex, { timeout: 30_000 }).toBe(pose[k][0]);
     await page.waitForTimeout(2500);
