@@ -4640,7 +4640,7 @@ export class LittleLife {
           else { const hop = Math.abs(Math.cos(now * 0.22 + c.ph)) > 0.4 ? Math.abs(Math.sin(now * 3.4 + c.ph)) * 2 : 0; lift = hop; dx = Math.sin(now * 0.22 + c.ph) * 10; c.img.setFlipX(Math.cos(now * 0.22 + c.ph) < 0); }
           break;
         case 'orangutan':
-          if (c.t > 0) { if (p < 0.2) { c.img.setTexture(KEY.orangutan[0]); rot = Math.sin(p / 0.2 * Math.PI * 4) * 0.05; } else if (p < 0.85) { c.img.setTexture(Math.floor((p - 0.2) * 14) % 2 === 0 ? KEY.orangutan[1] : KEY.orangutan[0]); sy = 1 + Math.sin((p - 0.2) / 0.65 * Math.PI) * 0.05; lift = Math.abs(Math.sin((p - 0.2) * Math.PI * 7)) * 2; if (!c.spl && p > 0.4) { c.spl = true; this.w.burst(c.hx, c.hy - 70, 0x8ad86a, 6, 'leaf'); } } else c.img.setTexture(KEY.orangutan[0]); }
+          if (c.t > 0) { if (p < 0.2) { c.img.setTexture(KEY.orangutan[0]); rot = Math.sin(p / 0.2 * Math.PI * 4) * 0.05; } else if (p < 0.85) { c.img.setTexture(KEY.orangutan[1]); sy = 1 + Math.sin((p - 0.2) / 0.65 * Math.PI) * 0.05; sx = 1 - Math.abs(Math.sin((p - 0.2) * Math.PI * 7)) * 0.04; lift = Math.abs(Math.sin((p - 0.2) * Math.PI * 7)) * 2; if (!c.spl && p > 0.4) { c.spl = true; this.w.burst(c.hx, c.hy - 70, 0x8ad86a, 6, 'leaf'); } } else c.img.setTexture(KEY.orangutan[0]); }
           else { rot = Math.sin(now * 0.6 + c.ph) * 0.03; sy = 1 + Math.sin(now * 1.2 + c.ph) * 0.012; }
           break;
         case 'opossum':
