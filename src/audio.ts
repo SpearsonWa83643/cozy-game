@@ -1319,6 +1319,34 @@ class Synth {
     for (let i = 0; i < 6; i++) this.voice(3000, 0.6 + i * 0.035, 0.01, 0.025, 'sine', 0.002);
   }
 
+  /** 211: a baby orangutan's soft "ooh-ooh" + two little claps. */
+  orangOoh() {
+    if (!this.ready) return;
+    this.voice(420, 0, 0.026, 0.22, 'triangle', 0.04); this.voice(560, 0.26, 0.026, 0.26, 'triangle', 0.04);
+    for (const t of [0.62, 0.84]) this.noiseBurst(0.05, 1800, 1.4, 0.05, 'bandpass', t, 0);
+  }
+
+  /** 212: a baby opossum's soft "chirr" + a happy pop when it springs back up. */
+  possumChirr() {
+    if (!this.ready) return;
+    for (let i = 0; i < 6; i++) this.voice(1100 + (i % 2) * 120, i * 0.05, 0.012, 0.04, 'triangle', 0.003);
+    this.voice(700, 1.5, 0.022, 0.08, 'sine', 0.004); this.voice(1300, 1.58, 0.02, 0.1, 'sine', 0.004);
+  }
+
+  /** 213: a kingfisher's rattly call. */
+  kingfisherRattle() {
+    if (!this.ready) return;
+    for (let i = 0; i < 9; i++) this.voice(2600 - i * 60, i * 0.035, 0.012, 0.025, 'square', 0.002);
+    this.voice(3200, 1.1, 0.012, 0.05, 'sine', 0.003); this.voice(3400, 1.2, 0.012, 0.05, 'sine', 0.003);
+  }
+
+  /** 214: a baby narwhal's squeaky "eee" + a twinkly spin. */
+  narwhalEee() {
+    if (!this.ready) return;
+    this.voice(1500, 0, 0.02, 0.3, 'sine', 0.03); this.voice(1900, 0.12, 0.014, 0.22, 'sine', 0.03);
+    [2400, 2900, 3400, 3900].forEach((f, i) => this.voice(f, 0.4 + i * 0.07, 0.01, 0.08, 'sine', 0.004));
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
