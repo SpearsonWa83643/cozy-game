@@ -3675,7 +3675,11 @@ function gosling(c: Ctx, flap: boolean) {
   c.fillStyle = lt; c.beginPath(); c.ellipse(21, 28, 6, 4, 0, 0, TAU); c.fill();
   c.fillStyle = g; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.moveTo(9.6, 23); c.lineTo(5, 20); c.lineTo(9, 26.4); c.closePath(); c.fill(); c.stroke();
   // little wings: tucked, or flapped up high
-  if (flap) for (const [x, s] of [[13, -1], [24, 1]] as [number, number][]) { c.fillStyle = g; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.moveTo(x, 22); c.quadraticCurveTo(x + s * 8, 12, x + s * 11, 9); c.quadraticCurveTo(x + s * 9, 17, x + s * 3, 25); c.closePath(); c.fill(); c.stroke(); }
+  if (flap) {
+    // back wing flapped up high, front wing spread out wide below the head
+    c.fillStyle = g; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.moveTo(13, 22); c.quadraticCurveTo(5, 12, 2, 9); c.quadraticCurveTo(4, 17, 10, 25); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#b8b4a0'; c.beginPath(); c.moveTo(17, 22); c.quadraticCurveTo(29, 19, 37, 23); c.quadraticCurveTo(31, 25, 34, 28); c.quadraticCurveTo(25, 29, 17, 27); c.closePath(); c.fill(); c.stroke();
+  }
   else { c.fillStyle = '#b8b4a0'; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.ellipse(16, 25, 5, 3.6, 0.2, 0, TAU); c.fill(); c.stroke(); }
   // head
   const hx = 25, hy = 13;
