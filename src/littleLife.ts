@@ -162,7 +162,7 @@
 // 219–222 (2026-12-01): little life 31 (same engine):
 // 219 Flamingo wading in the Seashell Bay shallows; tap = flaps its pink wings and does a one-leg twirl + "hronk-hronk" + pink sparkles. Hidden in snow.
 // 220 Baby jellyfish bobbing in Seashell Bay; tap = pulses up and glows rainbow colors + "bloop" + water sparkles. All themes (the bay never freezes).
-// 221 Cockatoo on its own little stump in Windmill Orchard; tap = its yellow crest pops up and it bobs a head-dance + squawky "hel-lo!" + music notes. All themes.
+// 221 Cockatoo on its own little stump by the orchard path (Sunflower Meadow); tap = its yellow crest pops up and it bobs a head-dance + squawky "hel-lo!" + music notes. All themes.
 // 222 Snow gosling in a red scarf: only out in snowy themes; tap = flaps its little wings and honks + snow puff.
 // Culled off-screen.
 import Phaser from 'phaser';
