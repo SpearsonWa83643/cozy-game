@@ -1375,6 +1375,35 @@ class Synth {
     [1800, 2200, 2600, 3000, 3400].forEach((f, i) => this.voice(f, 0.4 + i * 0.06, 0.01, 0.06, 'triangle', 0.004));
   }
 
+  /** 219: a flamingo's honky "hronk-hronk" + a soft wing whoosh. */
+  flamingoHronk() {
+    if (!this.ready) return;
+    for (const t of [0, 0.22]) { this.voice(420, t, 0.03, 0.14, 'sawtooth', 0.01); this.voice(520, t + 0.04, 0.02, 0.1, 'square', 0.01); }
+    this.noiseBurst(0.35, 900, 0.7, 0.03, 'bandpass', 0.5, 0.6);
+  }
+
+  /** 220: a baby jellyfish's bubbly "bloop" + a shimmery glow. */
+  jellyBloop() {
+    if (!this.ready) return;
+    [300, 420, 560].forEach((f, i) => this.voice(f, i * 0.09, 0.03, 0.12, 'sine', 0.01));
+    [1600, 2000, 2400, 2000, 2800].forEach((f, i) => this.voice(f, 0.35 + i * 0.08, 0.01, 0.2, 'triangle', 0.01));
+  }
+
+  /** 221: a cockatoo's squawky "hel-lo!" + a bouncy little tune. */
+  cockatooHello() {
+    if (!this.ready) return;
+    this.voice(900, 0, 0.026, 0.12, 'square', 0.006); this.voice(700, 0.14, 0.026, 0.18, 'square', 0.006);
+    this.noiseBurst(0.12, 2600, 1.2, 0.02, 'bandpass', 0, 0);
+    [660, 880, 990, 880, 1320].forEach((f, i) => this.voice(f, 0.45 + i * 0.13, 0.016, 0.12, 'triangle', 0.005));
+  }
+
+  /** 222: a gosling's little "honk-honk" + flappy wing puffs. */
+  goslingHonk() {
+    if (!this.ready) return;
+    for (const t of [0, 0.2]) { this.voice(640, t, 0.026, 0.1, 'square', 0.008); this.voice(760, t + 0.03, 0.018, 0.08, 'sawtooth', 0.008); }
+    for (let i = 0; i < 5; i++) this.noiseBurst(0.06, 1500, 0.9, 0.025, 'bandpass', 0.45 + i * 0.12, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
