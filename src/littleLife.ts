@@ -4274,8 +4274,8 @@ export class LittleLife {
     // 220: bobbing in the Seashell Bay water, clear of the other sea friends (all themes: the bay never freezes).
     {
       const wetJ = [...this.of('turtle'), ...this.of('seal'), ...this.of('dolphin'), ...this.of('octopus'), ...this.of('seahorse'), ...this.of('puffer'), ...this.of('manatee'), ...this.of('whale'), ...this.of('narwhal'), ...this.of('flamingo')];
-      const jf: [number, number][] = [];
-      for (const k of [0.55, 0.45, 0.65, 0.35, 0.75, 0.5, 0.6, 0.3]) for (let i = 0; i < 36; i++) { const a = Math.PI / 72 + i * Math.PI / 18; jf.push([BAY.x + Math.cos(a) * BAY.rx * k, BAY.y + Math.sin(a) * BAY.ry * k]); }
+      const jf: [number, number][] = [[BAY.x, BAY.y], [BAY.x - 40, BAY.y - 30], [BAY.x + 40, BAY.y - 30]];
+      for (const k of [0.12, 0.2, 0.55, 0.45, 0.65, 0.35, 0.75, 0.5, 0.6, 0.3]) for (let i = 0; i < 36; i++) { const a = Math.PI / 72 + i * Math.PI / 18; jf.push([BAY.x + Math.cos(a) * BAY.rx * k, BAY.y + Math.sin(a) * BAY.ry * k]); }
       pick('jellyfish', jf, (x, y) => lakeValue(x, y) < 0.8 && lakeValue(x + 50, y) < 0.9 && lakeValue(x - 50, y) < 0.9 && wetJ.every((t) => Math.hypot(t.hx - x, t.hy - y) > 220) && noPuzzle(x, y) && roomy(x, y, 210), 160, 300);
     }
     // 221: on its own little stump in Windmill Orchard (or the orchard / meadow lawns), clear of the trees, puzzles and stepping stones.
