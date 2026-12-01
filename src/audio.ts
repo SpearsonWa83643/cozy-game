@@ -1404,6 +1404,34 @@ class Synth {
     for (let i = 0; i < 5; i++) this.noiseBurst(0.06, 1500, 0.9, 0.025, 'bandpass', 0.45 + i * 0.12, 0);
   }
 
+  /** 223: a baby dino's eggshell crack + a tiny "rawr!". */
+  dinoRawr() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.04, 3000, 2, 0.04, 'bandpass', i * 0.07, 0);
+    this.voice(330, 0.3, 0.03, 0.22, 'sawtooth', 0.02); this.voice(260, 0.42, 0.024, 0.2, 'sawtooth', 0.02); this.voice(880, 0.66, 0.012, 0.1, 'sine', 0.005);
+  }
+
+  /** 224: a koi's leap "plip" + a bright little bubble run. */
+  koiPlip() {
+    if (!this.ready) return;
+    this.noiseBurst(0.18, 1800, 0.8, 0.03, 'bandpass', 0, 0.5);
+    [700, 900, 1200, 1500].forEach((f, i) => this.voice(f, 0.2 + i * 0.07, 0.016, 0.09, 'sine', 0.004));
+  }
+
+  /** 225: a baby bluebird's sweet little song. */
+  bluebirdSong() {
+    if (!this.ready) return;
+    [[2100, 0], [2500, 0.12], [2300, 0.24], [2800, 0.4], [2600, 0.52], [3100, 0.64]].forEach(([f, t]) => this.voice(f, t, 0.014, 0.1, 'sine', 0.004));
+  }
+
+  /** 226: a baby yeti's "hoo-hoo" giggle + a soft snowball whump. */
+  yetiGiggle() {
+    if (!this.ready) return;
+    this.noiseBurst(0.12, 700, 0.7, 0.04, 'lowpass', 0, 0);
+    for (const [f, t] of [[420, 0.3], [500, 0.45], [460, 0.6], [560, 0.75]] as [number, number][]) { this.voice(f, t, 0.026, 0.12, 'triangle', 0.01); }
+    this.noiseBurst(0.1, 900, 0.7, 0.035, 'lowpass', 1.3, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
