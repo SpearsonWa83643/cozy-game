@@ -165,7 +165,7 @@
 // 221 Cockatoo on its own little stump by the orchard path (Sunflower Meadow); tap = its yellow crest pops up and it bobs a head-dance + squawky "hel-lo!" + music notes. All themes.
 // 222 Snow gosling in a red scarf: only out in snowy themes; tap = flaps its little wings and honks + snow puff.
 // 223–226 (2026-12-01): little life 32 (same engine):
-// 223 Baby dino (a little triceratops) peeking out of a spotted egg on the Pinecone Hills grass; tap = pops right out of its egg + tiny "rawr!" + eggshell sparkles. All themes.
+// 223 Baby dino (a little triceratops) peeking out of a spotted egg on the grass between Pinecone Hills and Seashell Bay; tap = pops right out of its egg + tiny "rawr!" + eggshell sparkles. All themes.
 // 224 Koi swimming in Shellwater Lake; tap = leaps out in an arc with a splash + "plip". Hidden in snow (the lake freezes).
 // 225 Bluebird in a birdhouse on a post by a path; tap = a baby bluebird pops out of the round door and sings + music notes. All themes.
 // 226 Baby yeti in a red scarf: only out in snowy themes; tap = tosses a snowball up, catches it and giggles + snow puff.
