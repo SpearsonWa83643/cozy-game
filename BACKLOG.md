@@ -398,6 +398,10 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 220 | Baby jellyfish: a little see-through jellyfish bobbing in Seashell Bay; tap = it pulses up and glows rainbow colors + a bubbly "bloop" + water sparkles; all themes (the bay never freezes) | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
 | 221 | Cockatoo on a stump: a white cockatoo with a yellow crest on its own little stump by the orchard path in Sunflower Meadow; tap = its crest pops up and it bobs a little head-dance + a squawky "hello!" + music notes; all themes | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
 | 222 | Snow gosling in a red scarf: a fluffy gray baby goose that only comes out in snowy themes; tap = it flaps its little wings and honks + snow puff | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
+| 223 | Baby dino in an egg: a little green triceratops peeking out of a spotted egg on the Pinecone Hills grass; tap = it pops right out of its egg and does a tiny "rawr!" + eggshell sparkles; all themes | In progress (wip/polish-223-226) | 2026-12-01 | 0.25 |
+| 224 | Koi fish: an orange-and-white koi swimming in Shellwater Lake; tap = it leaps out of the water in an arc with a splash + a "plip" + water drops; hidden in snowy themes (the lake freezes) | In progress (wip/polish-223-226) | 2026-12-01 | 0.25 |
+| 225 | Bluebird in a birdhouse: a little birdhouse on a post by a path; tap = a baby bluebird pops out of the round door and sings + music notes; all themes | In progress (wip/polish-223-226) | 2026-12-01 | 0.25 |
+| 226 | Baby yeti in a scarf: a fluffy white baby yeti that only comes out in snowy themes; tap = it tosses a snowball up, catches it and giggles + snow puff | In progress (wip/polish-223-226) | 2026-12-01 | 0.25 |
 
 ## Recently done
 
