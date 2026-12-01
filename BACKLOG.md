@@ -390,6 +390,15 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 217 | Roadrunner: a speedy roadrunner on the open grass between Pinecone Hills and Seashell Bay; tap = it zooms off in a dust trail and zooms back + a "meep-meep" coo + dust puffs; hidden in snowy themes | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
 | 218 | Lemming in a red hat: a tiny round lemming that only comes out in snowy themes; tap = it pops out of its snow tunnel and does a little spin + a squeak + snow puff | Done/Live 4c28d67 (bundle index-C8PTVduo.js) | 2026-11-30 | 0.25 |
 
+## Self-added polish (2026-12-01; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 219 | Flamingo: a pink flamingo wading in the Seashell Bay shallows; tap = it flaps its pink wings and does a one-leg twirl + a honky "hronk" + pink sparkles; hidden in snowy themes | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
+| 220 | Baby jellyfish: a little see-through jellyfish bobbing in Seashell Bay; tap = it pulses up and glows rainbow colors + a bubbly "bloop" + water sparkles; all themes (the bay never freezes) | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
+| 221 | Cockatoo on a stump: a white cockatoo with a yellow crest on its own little stump in Windmill Orchard; tap = its crest pops up and it bobs a little head-dance + a squawky "hello!" + music notes; all themes | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
+| 222 | Snow gosling in a red scarf: a fluffy gray baby goose that only comes out in snowy themes; tap = it flaps its little wings and honks + snow puff | In progress (wip/polish-219-222) | 2026-12-01 | 0.25 |
+
 ## Recently done
 
 - 21: Real-iPad FPS check and tuning. Done 2026-10-27, Walker said the playtest went OK.
