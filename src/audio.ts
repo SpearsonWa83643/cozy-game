@@ -1432,6 +1432,37 @@ class Synth {
     this.noiseBurst(0.1, 900, 0.7, 0.035, 'lowpass', 1.3, 0);
   }
 
+  /** 227: a baby shark's happy "doo-doo" tune + a bubbly chomp. */
+  sharkDooDoo() {
+    if (!this.ready) return;
+    [[392, 0], [440, 0.14], [494, 0.28], [494, 0.4], [494, 0.52], [587, 0.68]].forEach(([f, t]) => this.voice(f, t, 0.03, 0.1, 'triangle', 0.008));
+    this.noiseBurst(0.08, 1400, 1.2, 0.03, 'bandpass', 0.86, 0.3);
+    [900, 1200, 1500].forEach((f, i) => this.voice(f, 0.95 + i * 0.06, 0.012, 0.06, 'sine', 0.004));
+  }
+
+  /** 228: a baby iguana's push-up bobs (soft taps) + a puffy little "hff". */
+  iguanaPuff() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) this.voice(180 + i * 20, i * 0.18, 0.03, 0.06, 'sine', 0.004);
+    this.noiseBurst(0.22, 900, 0.8, 0.03, 'bandpass', 0.6, 0.2);
+    this.voice(660, 0.72, 0.014, 0.12, 'sine', 0.02); this.voice(880, 0.8, 0.012, 0.1, 'sine', 0.02);
+  }
+
+  /** 229: a stork chick's wooden beak clatter + a peep. */
+  storkClatter() {
+    if (!this.ready) return;
+    for (let i = 0; i < 8; i++) this.noiseBurst(0.025, 2400, 3, 0.05, 'bandpass', i * 0.055, 0);
+    this.voice(1500, 0.55, 0.018, 0.08, 'sine', 0.005); this.voice(1800, 0.65, 0.016, 0.08, 'sine', 0.005);
+  }
+
+  /** 230: a baby mammoth's snowy "pfoosh" spray + a tiny happy toot. */
+  mammothSpray() {
+    if (!this.ready) return;
+    this.noiseBurst(0.4, 1100, 0.6, 0.05, 'lowpass', 0, 0.6);
+    this.voice(300, 0.45, 0.024, 0.16, 'sawtooth', 0.02); this.voice(360, 0.6, 0.02, 0.14, 'sawtooth', 0.02);
+    [1600, 2000, 2400].forEach((f, i) => this.voice(f, 0.8 + i * 0.08, 0.01, 0.08, 'sine', 0.004));
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
