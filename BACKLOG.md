@@ -408,9 +408,9 @@ A little variety from the animal batches: two small alive-world touches plus two
 | Order | Task | Status | ETA live | Estimate (dev days) |
 |---|---|---|---|---|
 | 227 | Baby shark: a friendly little gray shark with a big smile swimming in Seashell Bay; tap = it pops up and does a happy chomp-chomp dance + a "doo-doo" tune + bubbles; all themes (the bay never freezes) | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
-| 228 | Baby iguana on a sunny rock: a little green iguana sunbathing on its own rock in the meadow or orchard grass; tap = it does head-bob push-ups and puffs out its orange chin + sparkles; hidden in snowy themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
-| 229 | Stork chick in a nest: a twiggy nest on a tall post by a path; tap = a fluffy stork chick stands up, flaps and clatters its beak + music notes; all themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
-| 230 | Baby mammoth in a red scarf: a woolly baby mammoth that only comes out in snowy themes; tap = it lifts its trunk and sprays a little fountain of snow + a happy toot + snow sparkles | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 228 | Baby iguana on a sunny rock: a little green iguana sunbathing on its own rock on the grass in Glowcap Grove; tap = it does head-bob push-ups and puffs out its orange chin + sparkles; hidden in snowy themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 229 | Stork chick in a nest: a twiggy nest on a tall post by the Glowcap Grove path; tap = a fluffy stork chick stands up, flaps and clatters its beak + music notes; all themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 230 | Baby mammoth in a red scarf: a woolly baby mammoth that only comes out in snowy themes, on the snow between Pinecone Hills and Seashell Bay; tap = it lifts its trunk and sprays a little fountain of snow + a happy toot + snow sparkles | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
 
 ## Recently done
 
