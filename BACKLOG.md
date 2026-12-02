@@ -411,10 +411,10 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 228 | Baby iguana on a sunny rock: a little green iguana sunbathing on its own rock on the grass in Glowcap Grove; tap = it does head-bob push-ups and puffs out its orange chin + sparkles; hidden in snowy themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
 | 229 | Stork chick in a nest: a twiggy nest on a tall post by the Glowcap Grove path; tap = a fluffy stork chick stands up, flaps and clatters its beak + music notes; all themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
 | 230 | Baby mammoth in a red scarf: a woolly baby mammoth that only comes out in snowy themes, on the snow between Pinecone Hills and Seashell Bay; tap = it lifts its trunk and sprays a little fountain of snow + a happy toot + snow sparkles | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
-| 231 | Rooster on a fence post: a proud little rooster on a short fence post in the grass; tap = it puffs up, flaps and stretches its neck to crow "cock-a-doodle-doo!" + music notes; all themes | Planned (wip/polish-231-234) | 2026-12-02 | 0.25 |
-| 232 | Baby hyena: a spotted baby hyena on the open grass; tap = it giggles and rolls on its back kicking its little legs + sparkles; hidden in snowy themes | Planned (wip/polish-231-234) | 2026-12-02 | 0.25 |
-| 233 | Sleepy dormouse in a teacup: a tiny golden dormouse curled up asleep in a big teacup by a path; tap = it wakes, stretches up with a big yawn and snuggles back down + sparkles; all themes | Planned (wip/polish-231-234) | 2026-12-02 | 0.25 |
-| 234 | Baby harp seal in a Santa hat: a fluffy white seal pup that only comes out in snowy themes; tap = it flops on its back and makes a little snow angel with its flippers + a soft coo + snow sparkles | Planned (wip/polish-231-234) | 2026-12-02 | 0.25 |
+| 231 | Rooster on a fence post: a proud little rooster on a short fence post in the grass; tap = it puffs up, flaps and stretches its neck to crow "cock-a-doodle-doo!" + music notes; all themes | In progress (wip/polish-231-234) | 2026-12-02 | 0.25 |
+| 232 | Baby hyena: a spotted baby hyena on the open grass; tap = it giggles and rolls on its back kicking its little legs + sparkles; hidden in snowy themes | In progress (wip/polish-231-234) | 2026-12-02 | 0.25 |
+| 233 | Sleepy dormouse in a grass nest: a tiny golden dormouse curled up asleep in a woven grass nest by a path; tap = it wakes, stretches up with a big yawn and snuggles back down + sparkles; all themes | In progress (wip/polish-231-234) | 2026-12-02 | 0.25 |
+| 234 | Baby harp seal in a Santa hat: a fluffy white seal pup that only comes out in snowy themes; tap = it flops on its back and makes a little snow angel with its flippers + a soft coo + snow sparkles | In progress (wip/polish-231-234) | 2026-12-02 | 0.25 |
 
 ## Recently done
 
