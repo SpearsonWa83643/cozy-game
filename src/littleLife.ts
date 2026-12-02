@@ -174,6 +174,11 @@
 // 228 Baby iguana on its own sunny rock in the meadow/orchard grass; tap = head-bob push-ups and puffs out its orange chin + sparkles. Hidden in snow.
 // 229 Stork chick in a twiggy nest on a tall post by a path; tap = stands up, flaps and clatters its beak + music notes. All themes.
 // 230 Baby mammoth in a red scarf: only out in snowy themes; tap = lifts its trunk and sprays a little fountain of snow + a happy toot.
+// 231–234 (2026-12-02): little life 34 (same engine):
+// 231 Rooster on a short fence post by a path; tap = puffs up, flaps and stretches its neck to crow + music notes. All themes.
+// 232 Baby hyena on the open grass; tap = giggles and rolls on its back kicking its legs + sparkles. Hidden in snow.
+// 233 Sleepy dormouse curled up in a woven grass nest by a path; tap = wakes, sits up with a big stretch and yawn, then snuggles back + sparkles. All themes.
+// 234 Baby harp seal in a Santa hat: only out in snowy themes; tap = flops on its back and makes a little snow angel + a soft coo + snow sparkles.
 // Culled off-screen.
 import Phaser from 'phaser';
 import { Ctx, canvasTex, frameScale, S, pathDist } from './art';
@@ -183,7 +188,7 @@ import { PSTONES, PSTONE_SIGN, PSTONE_CHEST, PATH_MEADOW, GROVE_RING, VILLAGE, V
 import { lakeValue, riverXAt, riverHalfAt, onBridge } from './geo';
 import type { WorldScene } from './scenes/World';
 
-export type Kind = 'ladybug' | 'snail' | 'hen' | 'turtle' | 'goat' | 'sheep' | 'otter' | 'mole' | 'hedgehog' | 'mouse' | 'beaver' | 'fawn' | 'swan' | 'piglet' | 'bee' | 'heron' | 'fox' | 'pony' | 'kitten' | 'robin' | 'puffin' | 'puppy' | 'chipmunk' | 'bearcub' | 'raccoon' | 'seal' | 'calf' | 'hummer' | 'dolphin' | 'donkey' | 'tortoise' | 'caterpillar' | 'lamb' | 'gecko' | 'llama' | 'turkey' | 'peacock' | 'quail' | 'chick' | 'porcupine' | 'penguin' | 'armadillo' | 'kangaroo' | 'panda' | 'koala' | 'sloth' | 'capybara' | 'walrus' | 'elephant' | 'giraffe' | 'meerkat' | 'moose' | 'hippo' | 'zebra' | 'lemur' | 'polarbear' | 'skunk' | 'arcticfox' | 'rhino' | 'toucan' | 'platypus' | 'cardinal' | 'redpanda' | 'pelican' | 'wombat' | 'ermine' | 'woodpecker' | 'lioncub' | 'octopus' | 'snowleopard' | 'gator' | 'camel' | 'parrot' | 'husky' | 'seahorse' | 'ostrich' | 'gorilla' | 'yak' | 'bison' | 'tiger' | 'kiwi' | 'snowmonkey' | 'chameleon' | 'guineapig' | 'puffer' | 'pika' | 'quokka' | 'axolotl' | 'anteater' | 'lynx' | 'tapir' | 'hamster' | 'manatee' | 'wolfpup' | 'ferret' | 'whale' | 'pangolin' | 'ptarmigan' | 'okapi' | 'glider' | 'cheetah' | 'snowhare' | 'fennec' | 'owlet' | 'seaturtle' | 'muskox' | 'badger' | 'bat' | 'prairiedog' | 'bunting' | 'orangutan' | 'opossum' | 'kingfisher' | 'narwhal' | 'chinchilla' | 'warthog' | 'roadrunner' | 'lemming' | 'flamingo' | 'jellyfish' | 'cockatoo' | 'gosling' | 'dino' | 'koi' | 'bluebird' | 'yeti' | 'shark' | 'iguana' | 'stork' | 'mammoth';
+export type Kind = 'ladybug' | 'snail' | 'hen' | 'turtle' | 'goat' | 'sheep' | 'otter' | 'mole' | 'hedgehog' | 'mouse' | 'beaver' | 'fawn' | 'swan' | 'piglet' | 'bee' | 'heron' | 'fox' | 'pony' | 'kitten' | 'robin' | 'puffin' | 'puppy' | 'chipmunk' | 'bearcub' | 'raccoon' | 'seal' | 'calf' | 'hummer' | 'dolphin' | 'donkey' | 'tortoise' | 'caterpillar' | 'lamb' | 'gecko' | 'llama' | 'turkey' | 'peacock' | 'quail' | 'chick' | 'porcupine' | 'penguin' | 'armadillo' | 'kangaroo' | 'panda' | 'koala' | 'sloth' | 'capybara' | 'walrus' | 'elephant' | 'giraffe' | 'meerkat' | 'moose' | 'hippo' | 'zebra' | 'lemur' | 'polarbear' | 'skunk' | 'arcticfox' | 'rhino' | 'toucan' | 'platypus' | 'cardinal' | 'redpanda' | 'pelican' | 'wombat' | 'ermine' | 'woodpecker' | 'lioncub' | 'octopus' | 'snowleopard' | 'gator' | 'camel' | 'parrot' | 'husky' | 'seahorse' | 'ostrich' | 'gorilla' | 'yak' | 'bison' | 'tiger' | 'kiwi' | 'snowmonkey' | 'chameleon' | 'guineapig' | 'puffer' | 'pika' | 'quokka' | 'axolotl' | 'anteater' | 'lynx' | 'tapir' | 'hamster' | 'manatee' | 'wolfpup' | 'ferret' | 'whale' | 'pangolin' | 'ptarmigan' | 'okapi' | 'glider' | 'cheetah' | 'snowhare' | 'fennec' | 'owlet' | 'seaturtle' | 'muskox' | 'badger' | 'bat' | 'prairiedog' | 'bunting' | 'orangutan' | 'opossum' | 'kingfisher' | 'narwhal' | 'chinchilla' | 'warthog' | 'roadrunner' | 'lemming' | 'flamingo' | 'jellyfish' | 'cockatoo' | 'gosling' | 'dino' | 'koi' | 'bluebird' | 'yeti' | 'shark' | 'iguana' | 'stork' | 'mammoth' | 'rooster' | 'hyena' | 'dormouse' | 'harpseal';
 const SNOWY = new Set(['christmas', 'winter']);
 export const LIFE: Record<Kind, { n: number; size: number; reactS: number; snowHide: boolean; tw: number; th: number; snowOnly?: boolean }> = {
   ladybug: { n: 4, size: 1.4, reactS: 2.2, snowHide: true, tw: 24, th: 20 },
@@ -316,6 +321,10 @@ export const LIFE: Record<Kind, { n: number; size: number; reactS: number; snowH
   iguana: { n: 1, size: 1.4, reactS: 2.6, snowHide: true, tw: 54, th: 40 },
   stork: { n: 1, size: 1.4, reactS: 2.6, snowHide: false, tw: 44, th: 76 },
   mammoth: { n: 1, size: 1.5, reactS: 2.6, snowHide: false, snowOnly: true, tw: 56, th: 50 },
+  rooster: { n: 1, size: 1.4, reactS: 2.6, snowHide: false, tw: 44, th: 58 },
+  hyena: { n: 1, size: 1.45, reactS: 2.6, snowHide: true, tw: 52, th: 40 },
+  dormouse: { n: 1, size: 1.4, reactS: 2.6, snowHide: false, tw: 44, th: 36 },
+  harpseal: { n: 1, size: 1.45, reactS: 2.6, snowHide: false, snowOnly: true, tw: 50, th: 36 },
 };
 type Critter = {
   kind: Kind; img: Phaser.GameObjects.Image; shadow: Phaser.GameObjects.Ellipse;
@@ -705,6 +714,10 @@ const TEX: [string, Kind, (c: Ctx) => void][] = [
   ['ll_iguana', 'iguana', (c) => iguana(c, false)], ['ll_iguana_puff', 'iguana', (c) => iguana(c, true)],
   ['ll_stork', 'stork', (c) => storkNest(c, false)], ['ll_stork_clap', 'stork', (c) => storkNest(c, true)],
   ['ll_mammoth', 'mammoth', (c) => mammoth(c, false)], ['ll_mammoth_spray', 'mammoth', (c) => mammoth(c, true)],
+  ['ll_rooster', 'rooster', (c) => rooster(c, false)], ['ll_rooster_crow', 'rooster', (c) => rooster(c, true)],
+  ['ll_hyena', 'hyena', (c) => hyena(c, false)], ['ll_hyena_roll', 'hyena', (c) => hyena(c, true)],
+  ['ll_dormouse', 'dormouse', (c) => dormouse(c, false)], ['ll_dormouse_yawn', 'dormouse', (c) => dormouse(c, true)],
+  ['ll_harpseal', 'harpseal', (c) => harpSeal(c, false)], ['ll_harpseal_angel', 'harpseal', (c) => harpSeal(c, true)],
 ];
 const KEY: Record<Kind, [string, string]> = { ladybug: ['ll_lady', 'll_lady_fly'], snail: ['ll_snail', 'll_snail_in'], hen: ['ll_hen', 'll_hen_flap'], turtle: ['ll_turtle', 'll_turtle'],
   goat: ['ll_goat', 'll_goat_hop'], sheep: ['ll_sheep', 'll_sheep_baa'], otter: ['ll_otter', 'll_otter_roll'], mole: ['ll_mole', 'll_mole_up'],
@@ -738,7 +751,8 @@ const KEY: Record<Kind, [string, string]> = { ladybug: ['ll_lady', 'll_lady_fly'
   chinchilla: ['ll_chinch', 'll_chinch_bath'], warthog: ['ll_warthog', 'll_warthog_trot'], roadrunner: ['ll_rrunner', 'll_rrunner_zoom'], lemming: ['ll_lemming', 'll_lemming_spin'],
   flamingo: ['ll_flamingo', 'll_flamingo_twirl'], jellyfish: ['ll_jelly', 'll_jelly_glow'], cockatoo: ['ll_cockatoo', 'll_cockatoo_crest'], gosling: ['ll_gosling', 'll_gosling_flap'],
   dino: ['ll_dino', 'll_dino_out'], koi: ['ll_koi', 'll_koi_leap'], bluebird: ['ll_bluebird', 'll_bluebird_out'], yeti: ['ll_yeti', 'll_yeti_toss'],
-  shark: ['ll_shark', 'll_shark_chomp'], iguana: ['ll_iguana', 'll_iguana_puff'], stork: ['ll_stork', 'll_stork_clap'], mammoth: ['ll_mammoth', 'll_mammoth_spray'] };
+  shark: ['ll_shark', 'll_shark_chomp'], iguana: ['ll_iguana', 'll_iguana_puff'], stork: ['ll_stork', 'll_stork_clap'], mammoth: ['ll_mammoth', 'll_mammoth_spray'],
+  rooster: ['ll_rooster', 'll_rooster_crow'], hyena: ['ll_hyena', 'll_hyena_roll'], dormouse: ['ll_dormouse', 'll_dormouse_yawn'], harpseal: ['ll_harpseal', 'll_harpseal_angel'] };
 
 function fox(c: Ctx, pounce: boolean) {
   // bushy tail (up when pouncing)
@@ -3975,6 +3989,130 @@ function mammoth(c: Ctx, spray: boolean) {
     for (const [x, y, r] of [[hx + 11, hy - 17, 2.6], [hx + 7, hy - 19, 1.8], [hx + 14, hy - 20, 1.6], [hx + 4, hy - 15, 1.4], [hx + 9, hy - 21.4, 1.2], [hx + 2, hy - 19, 1], [hx + 13, hy - 15, 1.2]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); }
   }
 }
+function rooster(c: Ctx, crow: boolean) {
+  const b = '#e8964a', o = '#7a4218', lt = '#f8c878', rd = '#e0302a', tl = '#2a5a4a';
+  c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(22, 57, 9, 1.8, 0, 0, TAU); c.fill();
+  // short fence post with a bit of rail and grass
+  c.fillStyle = '#b08050'; c.strokeStyle = '#5a3a18'; c.lineWidth = 0.9; c.beginPath(); c.rect(18, 40, 8, 17); c.fill(); c.stroke();
+  c.beginPath(); c.moveTo(18, 40); c.lineTo(22, 37.6); c.lineTo(26, 40); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = '#c89a68'; c.beginPath(); c.rect(4, 46, 14, 3); c.rect(26, 46, 14, 3); c.fill(); c.stroke();
+  c.fillStyle = '#5aa84a'; for (const [x, a] of [[15, -0.5], [29, 0.5]] as [number, number][]) { c.beginPath(); c.ellipse(x, 56, 3, 1.4, a, 0, TAU); c.fill(); }
+  // yellow legs gripping the post
+  c.strokeStyle = '#e8b030'; c.lineWidth = 1.4; for (const x of [19.6, 24.4]) { c.beginPath(); c.moveTo(x, 33); c.lineTo(x, 38); c.lineTo(x - 1.6, 39); c.moveTo(x, 38); c.lineTo(x + 1.6, 39); c.stroke(); }
+  // big curly tail feathers
+  for (const [a, col] of [[-1.1, tl], [-0.7, '#3a7a5a'], [-0.3, tl]] as [number, string][]) { c.save(); c.translate(15, 26); c.rotate(a); c.fillStyle = col; c.strokeStyle = '#1a3a2a'; c.lineWidth = 0.7; c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(-6, -10, -2, -16); c.quadraticCurveTo(2, -10, 3, 0); c.closePath(); c.fill(); c.stroke(); c.restore(); }
+  // round body and wing
+  c.fillStyle = b; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(22, 28, 9, 6.6, 0, 0, TAU); c.fill(); c.stroke();
+  c.fillStyle = lt; c.beginPath(); c.ellipse(25, 30, 5, 3.6, 0, 0, TAU); c.fill();
+  if (crow) { for (const s of [-1, 1]) { c.save(); c.translate(22, 25); c.rotate(s < 0 ? -2.2 : -0.9); c.fillStyle = '#c8763a'; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.ellipse(6, 0, 7, 3, 0, 0, TAU); c.fill(); c.stroke(); c.restore(); } }
+  else { c.fillStyle = '#c8763a'; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.ellipse(20, 28, 5.4, 3.4, 0.2, 0, TAU); c.fill(); c.stroke(); }
+  // neck and head (stretched up high to crow)
+  const hx = crow ? 29 : 28, hy = crow ? 9 : 16;
+  c.fillStyle = b; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.moveTo(24, 24); c.quadraticCurveTo(hx - 4, hy + 6, hx - 3, hy); c.lineTo(hx + 3, hy + 1); c.quadraticCurveTo(hx + 2, hy + 8, 29, 25); c.closePath(); c.fill(); c.stroke();
+  c.beginPath(); c.arc(hx, hy, 4.6, 0, TAU); c.fill(); c.stroke();
+  // red comb and wattle
+  c.fillStyle = rd; c.strokeStyle = '#8a1a1a'; c.lineWidth = 0.6; for (const [x, y, r] of [[hx - 2.6, hy - 4.4, 1.8], [hx - 0.4, hy - 5.4, 2], [hx + 1.8, hy - 4.6, 1.7]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); }
+  c.beginPath(); c.ellipse(hx + 3, hy + 4.4, 1.4, 2.2, 0, 0, TAU); c.fill(); c.stroke();
+  // beak (wide open to crow) and eye
+  c.fillStyle = '#f8c030'; c.strokeStyle = '#a87810'; c.lineWidth = 0.6;
+  if (crow) { c.beginPath(); c.moveTo(hx + 3.6, hy - 1.4); c.lineTo(hx + 9, hy - 3.4); c.lineTo(hx + 4, hy + 0.2); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(hx + 4, hy + 1); c.lineTo(hx + 8.6, hy + 2.6); c.lineTo(hx + 3.6, hy + 2.2); c.closePath(); c.fill(); c.stroke(); c.strokeStyle = '#1a1a1a'; c.lineWidth = 1; c.beginPath(); c.arc(hx + 1, hy - 1, 1.1, Math.PI + 0.3, TAU - 0.3); c.stroke(); }
+  else { c.beginPath(); c.moveTo(hx + 3.6, hy - 0.6); c.lineTo(hx + 7.6, hy + 0.6); c.lineTo(hx + 3.6, hy + 1.8); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(hx + 1, hy - 1, 1.1, 0, TAU); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(hx + 1.4, hy - 1.4, 0.4, 0, TAU); c.fill(); }
+  c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(hx - 1, hy + 1.6, 1, 0, TAU); c.fill();
+}
+function hyena(c: Ctx, roll: boolean) {
+  const f = '#d8b080', o = '#6a4a28', sp = '#8a6038', dk = '#4a3420';
+  c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(26, 37, 17, 2.4, 0, 0, TAU); c.fill();
+  const face = (hx: number, hy: number, laugh: boolean) => {
+    for (const s of [-1, 1]) { c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.arc(hx + s * 4.4, hy - 5.4, 3, 0, TAU); c.fill(); c.stroke(); c.fillStyle = '#e8a0a0'; c.beginPath(); c.arc(hx + s * 4.4, hy - 5.4, 1.4, 0, TAU); c.fill(); }
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(hx, hy, 7, 6, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = dk; c.beginPath(); c.ellipse(hx + 3.6, hy + 2, 3.6, 2.8, 0, 0, TAU); c.fill();
+    c.fillStyle = '#1a1a1a'; c.beginPath(); c.ellipse(hx + 5.4, hy + 0.8, 1.2, 0.9, 0, 0, TAU); c.fill();
+    if (laugh) { c.fillStyle = '#c84a5a'; c.beginPath(); c.ellipse(hx + 3.4, hy + 3.6, 2.2, 1.6, 0, 0, TAU); c.fill(); c.strokeStyle = '#1a1a1a'; c.lineWidth = 1; for (const x of [hx - 1.6, hx + 1.8]) { c.beginPath(); c.arc(x, hy - 1.6, 1.2, Math.PI + 0.3, TAU - 0.3); c.stroke(); } }
+    else { c.fillStyle = '#1a1a1a'; for (const x of [hx - 1.6, hx + 1.8]) { c.beginPath(); c.arc(x, hy - 1.6, 1.2, 0, TAU); c.fill(); } c.fillStyle = '#fff'; for (const x of [hx - 1.6, hx + 1.8]) { c.beginPath(); c.arc(x + 0.4, hy - 2, 0.4, 0, TAU); c.fill(); } c.strokeStyle = '#1a1a1a'; c.lineWidth = 0.8; c.beginPath(); c.arc(hx + 3.6, hy + 3, 1.4, 0.3, Math.PI - 0.3); c.stroke(); }
+    c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(hx - 3, hy + 2, 1.2, 0, TAU); c.fill();
+  };
+  const spots = (cx: number, cy: number) => { c.fillStyle = sp; for (const [x, y, r] of [[-6, -1, 1.6], [-2, 2, 1.4], [3, -2, 1.5], [6, 2, 1.2], [-8, 3, 1.1], [0, -3.6, 1.1]] as [number, number, number][]) { c.beginPath(); c.arc(cx + x, cy + y, r, 0, TAU); c.fill(); } };
+  if (roll) {
+    // flopped on its back, legs kicking up, giggling
+    c.strokeStyle = o; c.lineWidth = 3; c.lineCap = 'round'; for (const [x, dx] of [[16, -3], [21, 2], [30, -2], [35, 3]] as [number, number][]) { c.beginPath(); c.moveTo(x, 27); c.lineTo(x + dx, 18); c.stroke(); } c.strokeStyle = f; c.lineWidth = 2; for (const [x, dx] of [[16, -3], [21, 2], [30, -2], [35, 3]] as [number, number][]) { c.beginPath(); c.moveTo(x, 27); c.lineTo(x + dx, 18); c.stroke(); } c.lineCap = 'butt';
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(25, 30, 13, 6.4, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = '#f0d8b0'; c.beginPath(); c.ellipse(25, 28, 9, 3.4, 0, 0, TAU); c.fill(); spots(25, 32);
+    c.strokeStyle = dk; c.lineWidth = 2; c.beginPath(); c.moveTo(12, 30); c.quadraticCurveTo(6, 28, 6, 23); c.stroke();
+    face(41, 29, true);
+    return;
+  }
+  // standing: back slopes down to the tail, little dark mane
+  c.strokeStyle = o; c.lineWidth = 2.6; for (const [x, y] of [[15, 29], [20, 29], [31, 27], [36, 27]] as [number, number][]) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, 36); c.stroke(); } c.strokeStyle = f; c.lineWidth = 1.6; for (const [x, y] of [[15, 29], [20, 29], [31, 27], [36, 27]] as [number, number][]) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, 35.4); c.stroke(); }
+  c.strokeStyle = dk; c.lineWidth = 2; c.beginPath(); c.moveTo(11, 25); c.quadraticCurveTo(6, 27, 7, 32); c.stroke();
+  c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.moveTo(11, 26); c.quadraticCurveTo(12, 20, 22, 20); c.quadraticCurveTo(32, 16, 38, 20); c.quadraticCurveTo(40, 28, 34, 30); c.lineTo(14, 31); c.quadraticCurveTo(10, 30, 11, 26); c.closePath(); c.fill(); c.stroke();
+  spots(24, 25);
+  c.fillStyle = dk; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(24 + i * 3, 19 - i * 0.4); c.lineTo(25.4 + i * 3, 15.6 - i * 0.4); c.lineTo(27 + i * 3, 19 - i * 0.4); c.closePath(); c.fill(); }
+  face(41, 15, false);
+}
+function dormouse(c: Ctx, awake: boolean) {
+  const f = '#e8a850', o = '#8a5a20', lt = '#fbe6c0', gr = '#a8b860', gro = '#5a6a28';
+  c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(22, 34, 16, 2.2, 0, 0, TAU); c.fill();
+  // back of the woven grass nest with its dark round doorway
+  c.fillStyle = gr; c.strokeStyle = gro; c.lineWidth = 1; c.beginPath(); c.ellipse(22, 24, 17, 11, 0, 0, TAU); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(90,106,40,0.6)'; c.lineWidth = 0.7; for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI; c.beginPath(); c.arc(22, 24, 14 - (i % 3) * 3, Math.PI + a * 0.4, Math.PI + a * 0.4 + 1.2); c.stroke(); }
+  c.fillStyle = '#4a3a1a'; c.beginPath(); c.ellipse(22, 26, 10, 7, 0, 0, TAU); c.fill();
+  if (awake) {
+    // sitting up in the doorway, arms stretched high, a great big yawn
+    c.strokeStyle = f; c.lineWidth = 2.4; c.lineCap = 'round'; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(22 + s * 4, 22); c.lineTo(22 + s * 8, 9); c.stroke(); } c.lineCap = 'butt';
+    c.fillStyle = '#f0b8a8'; for (const s of [-1, 1]) { c.beginPath(); c.arc(22 + s * 8, 8.6, 1.4, 0, TAU); c.fill(); }
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.ellipse(22, 27, 6, 6, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = lt; c.beginPath(); c.ellipse(22, 28.6, 3.6, 3.6, 0, 0, TAU); c.fill();
+    for (const s of [-1, 1]) { c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.arc(22 + s * 4.6, 14, 2.8, 0, TAU); c.fill(); c.stroke(); c.fillStyle = '#f0b8a8'; c.beginPath(); c.arc(22 + s * 4.6, 14, 1.4, 0, TAU); c.fill(); }
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.ellipse(22, 18, 5.4, 4.8, 0, 0, TAU); c.fill(); c.stroke();
+    c.strokeStyle = '#1a1a1a'; c.lineWidth = 0.9; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(22 + s * 3.6, 16.6); c.lineTo(22 + s * 1.6, 17.2); c.stroke(); }
+    c.fillStyle = '#c84a5a'; c.beginPath(); c.ellipse(22, 20.4, 1.6, 2, 0, 0, TAU); c.fill();
+    c.fillStyle = 'rgba(255,130,150,0.5)'; for (const s of [-1, 1]) { c.beginPath(); c.arc(22 + s * 3.6, 19.4, 1, 0, TAU); c.fill(); }
+  } else {
+    // curled up asleep: a round golden ball, fluffy tail wrapped around, a tiny "z"
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.ellipse(22, 28, 7.4, 5.4, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = '#d8984a'; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.ellipse(21, 31.4, 7.6, 2.4, 0.1, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.arc(25.6, 23.6, 2.4, 0, TAU); c.fill(); c.stroke(); c.fillStyle = '#f0b8a8'; c.beginPath(); c.arc(25.6, 23.6, 1.1, 0, TAU); c.fill();
+    c.strokeStyle = '#1a1a1a'; c.lineWidth = 0.9; c.beginPath(); c.arc(25.4, 27.6, 1.2, 0.2, Math.PI - 0.2); c.stroke();
+    c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(27.4, 29.2, 1, 0, TAU); c.fill();
+    c.fillStyle = '#6a8ac8'; c.font = 'bold 6px sans-serif'; c.fillText('z', 33, 15); c.font = 'bold 4px sans-serif'; c.fillText('z', 37, 11);
+  }
+  // front lip of the nest
+  c.fillStyle = gr; c.strokeStyle = gro; c.lineWidth = 1; c.beginPath(); c.moveTo(8, 30); c.quadraticCurveTo(22, 38, 36, 30); c.quadraticCurveTo(37, 35, 22, 35.4); c.quadraticCurveTo(7, 35, 8, 30); c.closePath(); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(90,106,40,0.6)'; c.lineWidth = 0.6; for (let i = 0; i < 6; i++) { const x = 11 + i * 4.4; c.beginPath(); c.moveTo(x, 31.6); c.lineTo(x + 3, 34.6); c.stroke(); }
+  c.fillStyle = '#ff8ab0'; c.beginPath(); c.arc(34, 31, 1.6, 0, TAU); c.fill(); c.fillStyle = '#ffd84d'; c.beginPath(); c.arc(34, 31, 0.6, 0, TAU); c.fill();
+}
+function harpSeal(c: Ctx, angel: boolean) {
+  const w = '#fbfdff', o = '#9aa8c0', hat = '#e03a3a';
+  c.fillStyle = 'rgba(80,90,110,0.2)'; c.beginPath(); c.ellipse(25, 33, 18, 2.6, 0, 0, TAU); c.fill();
+  const face = (hx: number, hy: number, happy: boolean, hatA: number) => {
+    // big dark eyes, black nose, whiskers, a little Santa hat
+    if (happy) { c.strokeStyle = '#1a1a1a'; c.lineWidth = 1.1; for (const d of [-3, 3]) { c.beginPath(); c.arc(hx + d, hy - 1, 1.6, Math.PI + 0.3, TAU - 0.3); c.stroke(); } c.fillStyle = '#c84a5a'; c.beginPath(); c.arc(hx, hy + 3.6, 1.6, 0, Math.PI); c.fill(); }
+    else { c.fillStyle = '#1a1a1a'; for (const d of [-3, 3]) { c.beginPath(); c.arc(hx + d, hy - 1, 2, 0, TAU); c.fill(); } c.fillStyle = '#fff'; for (const d of [-3, 3]) { c.beginPath(); c.arc(hx + d + 0.6, hy - 1.7, 0.7, 0, TAU); c.fill(); } }
+    c.fillStyle = '#2a2a2a'; c.beginPath(); c.ellipse(hx, hy + 2, 1.5, 1.1, 0, 0, TAU); c.fill();
+    c.strokeStyle = 'rgba(120,130,150,0.8)'; c.lineWidth = 0.5; for (const s of [-1, 1]) for (const d of [-0.6, 0.6]) { c.beginPath(); c.moveTo(hx + s * 2, hy + 2.6); c.lineTo(hx + s * 6.4, hy + 2.6 + d * 2); c.stroke(); }
+    c.fillStyle = 'rgba(255,130,170,0.5)'; for (const s of [-1, 1]) { c.beginPath(); c.arc(hx + s * 4.6, hy + 2, 1.2, 0, TAU); c.fill(); }
+    c.save(); c.translate(hx - 1, hy - 5.6); c.rotate(hatA); c.fillStyle = hat; c.strokeStyle = '#8a1a1a'; c.lineWidth = 0.8; c.beginPath(); c.moveTo(-5, 0); c.quadraticCurveTo(-1, -9, 6, -6); c.lineTo(5, 0); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(-5.6, -1, 11.2, 2.6, 1.2); c.fill(); c.beginPath(); c.arc(6.4, -6, 1.6, 0, TAU); c.fill(); c.restore();
+  };
+  if (angel) {
+    // flopped on its back in the snow, flippers swished out wide: a little snow angel
+    c.fillStyle = 'rgba(190,215,245,0.7)'; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(25 + s * 12, 24, 9, 4.4, s * -0.5, 0, TAU); c.fill(); }
+    c.fillStyle = w; c.strokeStyle = o; c.lineWidth = 0.9; for (const s of [-1, 1]) { c.save(); c.translate(25 + s * 8, 25); c.rotate(s * -0.7); c.beginPath(); c.ellipse(s * 4, 0, 5, 2.2, 0, 0, TAU); c.fill(); c.stroke(); c.restore(); }
+    c.beginPath(); c.ellipse(25, 27, 12, 6.6, 0, 0, TAU); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(13, 26); c.lineTo(7, 22); c.lineTo(8, 30); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = 'rgba(200,215,235,0.6)'; c.beginPath(); c.ellipse(24, 24.6, 7, 2.4, 0, 0, TAU); c.fill();
+    c.fillStyle = w; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(38, 24, 7.4, 6.6, 0, 0, TAU); c.fill(); c.stroke();
+    face(38, 24, true, -1.3);
+    return;
+  }
+  // lying on its tummy: fluffy body, tail flippers, front flipper, round head up
+  c.fillStyle = w; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.moveTo(12, 28); c.lineTo(5, 24); c.lineTo(5, 32); c.closePath(); c.fill(); c.stroke();
+  c.lineWidth = 1; c.beginPath(); c.ellipse(23, 27, 13, 6.6, 0, 0, TAU); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(154,168,192,0.6)'; c.lineWidth = 0.6; for (const [x, y] of [[15, 25], [20, 23], [26, 24]] as [number, number][]) { c.beginPath(); c.arc(x, y, 2, Math.PI * 1.1, Math.PI * 1.8); c.stroke(); }
+  c.fillStyle = w; c.strokeStyle = o; c.lineWidth = 0.8; c.beginPath(); c.ellipse(29, 32, 5, 2, 0.3, 0, TAU); c.fill(); c.stroke();
+  c.lineWidth = 1; c.beginPath(); c.ellipse(36, 20, 8, 7.4, 0, 0, TAU); c.fill(); c.stroke();
+  face(36, 20, false, -0.2);
+}
 function woodpecker(c: Ctx, peck: boolean) {
   // a little birch post with the woodpecker clinging to its side
   c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(14, 57, 10, 2.5, 0, 0, TAU); c.fill();
@@ -4150,7 +4288,7 @@ function polarbear(c: Ctx, roll: boolean) {
 export class LittleLife {
   list: Critter[] = [];
   /** Test hooks. */
-  taps: Record<Kind, number> = { ladybug: 0, snail: 0, hen: 0, turtle: 0, goat: 0, sheep: 0, otter: 0, mole: 0, hedgehog: 0, mouse: 0, beaver: 0, fawn: 0, swan: 0, piglet: 0, bee: 0, heron: 0, fox: 0, pony: 0, kitten: 0, robin: 0, puffin: 0, puppy: 0, chipmunk: 0, bearcub: 0, raccoon: 0, seal: 0, calf: 0, hummer: 0, dolphin: 0, donkey: 0, tortoise: 0, caterpillar: 0, lamb: 0, gecko: 0, llama: 0, turkey: 0, peacock: 0, quail: 0, chick: 0, porcupine: 0, penguin: 0, armadillo: 0, kangaroo: 0, panda: 0, koala: 0, sloth: 0, capybara: 0, walrus: 0, elephant: 0, giraffe: 0, meerkat: 0, moose: 0, hippo: 0, zebra: 0, lemur: 0, polarbear: 0, skunk: 0, arcticfox: 0, rhino: 0, toucan: 0, platypus: 0, cardinal: 0, redpanda: 0, pelican: 0, wombat: 0, ermine: 0, woodpecker: 0, lioncub: 0, octopus: 0, snowleopard: 0, gator: 0, camel: 0, parrot: 0, husky: 0, seahorse: 0, ostrich: 0, gorilla: 0, yak: 0, bison: 0, tiger: 0, kiwi: 0, snowmonkey: 0, chameleon: 0, guineapig: 0, puffer: 0, pika: 0, quokka: 0, axolotl: 0, anteater: 0, lynx: 0, tapir: 0, hamster: 0, manatee: 0, wolfpup: 0, ferret: 0, whale: 0, pangolin: 0, ptarmigan: 0, okapi: 0, glider: 0, cheetah: 0, snowhare: 0, fennec: 0, owlet: 0, seaturtle: 0, muskox: 0, badger: 0, bat: 0, prairiedog: 0, bunting: 0, orangutan: 0, opossum: 0, kingfisher: 0, narwhal: 0, chinchilla: 0, warthog: 0, roadrunner: 0, lemming: 0, flamingo: 0, jellyfish: 0, cockatoo: 0, gosling: 0, dino: 0, koi: 0, bluebird: 0, yeti: 0, shark: 0, iguana: 0, stork: 0, mammoth: 0 };
+  taps: Record<Kind, number> = { ladybug: 0, snail: 0, hen: 0, turtle: 0, goat: 0, sheep: 0, otter: 0, mole: 0, hedgehog: 0, mouse: 0, beaver: 0, fawn: 0, swan: 0, piglet: 0, bee: 0, heron: 0, fox: 0, pony: 0, kitten: 0, robin: 0, puffin: 0, puppy: 0, chipmunk: 0, bearcub: 0, raccoon: 0, seal: 0, calf: 0, hummer: 0, dolphin: 0, donkey: 0, tortoise: 0, caterpillar: 0, lamb: 0, gecko: 0, llama: 0, turkey: 0, peacock: 0, quail: 0, chick: 0, porcupine: 0, penguin: 0, armadillo: 0, kangaroo: 0, panda: 0, koala: 0, sloth: 0, capybara: 0, walrus: 0, elephant: 0, giraffe: 0, meerkat: 0, moose: 0, hippo: 0, zebra: 0, lemur: 0, polarbear: 0, skunk: 0, arcticfox: 0, rhino: 0, toucan: 0, platypus: 0, cardinal: 0, redpanda: 0, pelican: 0, wombat: 0, ermine: 0, woodpecker: 0, lioncub: 0, octopus: 0, snowleopard: 0, gator: 0, camel: 0, parrot: 0, husky: 0, seahorse: 0, ostrich: 0, gorilla: 0, yak: 0, bison: 0, tiger: 0, kiwi: 0, snowmonkey: 0, chameleon: 0, guineapig: 0, puffer: 0, pika: 0, quokka: 0, axolotl: 0, anteater: 0, lynx: 0, tapir: 0, hamster: 0, manatee: 0, wolfpup: 0, ferret: 0, whale: 0, pangolin: 0, ptarmigan: 0, okapi: 0, glider: 0, cheetah: 0, snowhare: 0, fennec: 0, owlet: 0, seaturtle: 0, muskox: 0, badger: 0, bat: 0, prairiedog: 0, bunting: 0, orangutan: 0, opossum: 0, kingfisher: 0, narwhal: 0, chinchilla: 0, warthog: 0, roadrunner: 0, lemming: 0, flamingo: 0, jellyfish: 0, cockatoo: 0, gosling: 0, dino: 0, koi: 0, bluebird: 0, yeti: 0, shark: 0, iguana: 0, stork: 0, mammoth: 0, rooster: 0, hyena: 0, dormouse: 0, harpseal: 0 };
   constructor(private w: WorldScene) {
     for (const [key, kind, draw] of TEX) if (!w.textures.exists(key)) canvasTex(w, key, LIFE[kind].tw, LIFE[kind].th, draw, S, true);
     const busy: number[][] = [...w.interactables.map((it) => [it.x, it.y]), ...w.tappables.map((t) => [t.x(), t.y()])];
@@ -4590,6 +4728,14 @@ export class LittleLife {
     pick('stork', [...along(PATH_LAKE, sides([240, 340, 460, 580]), 0), ...along(PATH_MEADOW, sides([240, 340, 460, 580]), 0), ...along(PATH_HILLS, sides([240, 340, 460, 580]), 0), ...along(PATH_ORCHARD, sides([240, 340, 460, 580]), 0), ...along(PATH_RIVERSIDE, sides([240, 340, 460, 580]), 0), ...along(PATH_SHORE_S, sides([240, 340, 460, 580]), 0), ...along(PATH_BAY, sides([240, 340, 460, 580]), 0), ...along(PATH_FOREST, sides([240, 340, 460, 580]), 0), ...along(PATH_GROVE, sides([240, 340, 460, 580]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && land(x, y) && land(x, y - 90) && land(x, y + 30) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && PUZZLE_SITES.every((q) => Math.hypot(q.x - x, q.y - y) > PUZZLE_SITE_R + 120) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 240) && roomy(x, y, 210), 150, 300);
     // 230: in the snow by the orchard, meadow, hills or bay paths, clear of the other snow friends (only out in snowy themes).
     pick('mammoth', [...along(PATH_HILLS, sides([320, 440, 560, 680]), 0), ...along(PATH_ORCHARD, sides([320, 440, 560]), 0), ...along(PATH_MEADOW, sides([320, 440, 560]), 0), ...along(PATH_BAY, sides([320, 440, 560]), 0), ...along(PATH_MEADOW_HILLS, sides([320, 440, 560]), 0), ...along(PATH_RIVERSIDE, sides([320, 440, 560]), 0)], (x, y) => offPath(x, y) && [[-50, 0], [50, 0]].every(([ox]) => offPath(x + ox, y)) && clearOfTrees(x, y) && open(x, y) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 80 && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 240) && roomy(x, y, 230), 110, 300);
+    // 231: a rooster on a short fence post by the orchard, meadow or village-side paths, clear of the trees, puzzles and stepping stones.
+    pick('rooster', [...along(PATH_ORCHARD, sides([260, 380, 500, 620]), 0), ...along(PATH_ORCHARD_S, sides([260, 380, 500, 620]), 0), ...along(PATH_MEADOW, sides([260, 380, 500, 620]), 0), ...along(PATH_MEADOW_HILLS, sides([260, 380, 500, 620]), 0), ...along(PATH_LAKE, sides([260, 380, 500, 620]), 0), ...along(PATH_RIVERSIDE, sides([260, 380, 500, 620]), 0), ...along(PATH_HILLS, sides([260, 380, 500, 620]), 0), ...along(PATH_HILLS_BAY, sides([260, 380, 500, 620]), 0), ...along(PATH_SHORE_S, sides([260, 380, 500, 620]), 0), ...along(PATH_GROVE, sides([260, 380, 500, 620]), 0), ...along(PATH_FOREST, sides([260, 380, 500, 620]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && land(x, y) && land(x, y - 70) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && PUZZLE_SITES.every((q) => Math.hypot(q.x - x, q.y - y) > PUZZLE_SITE_R + 100) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 240) && roomy(x, y, 210), 120, 300);
+    // 232: on the open meadow or hills grass (or the lawns nearby), with room for its roll, off the dirt and clear of the trees.
+    pick('hyena', [...along(PATH_MEADOW_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_MEADOW, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_HILLS_BAY, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_SHORE_S, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_ORCHARD_S, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_GROVE, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_ORCHARD, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_BAY, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_RIVERSIDE, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_LAKE, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_FOREST, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_RIVER_W, sides([300, 420, 540, 660, 780]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 80 && !onBridge(x, y) && noPuzzle(x, y) && roomy(x, y, 210), 100, 300);
+    // 233: a dormouse's grass nest tucked beside the forest, grove, riverside or lake paths, clear of the trees and puzzles.
+    pick('dormouse', [...along(PATH_FOREST, sides([200, 300, 420, 540]), 0), ...along(PATH_GROVE, sides([200, 300, 420, 540]), 0), ...along(PATH_RIVERSIDE, sides([200, 300, 420, 540]), 0), ...along(PATH_LAKE, sides([200, 300, 420, 540]), 0), ...along(PATH_RIVER_W, sides([200, 300, 420]), 0), ...along(PATH_ORCHARD, sides([200, 300, 420]), 0), ...along(PATH_MEADOW, sides([200, 300, 420]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 220) && roomy(x, y, 210), 90, 300);
+    // 234: on the snow by the bay, lake, river or hills paths, clear of the other snow friends (only out in snowy themes).
+    pick('harpseal', [...along(PATH_BAY, sides([300, 420, 540]), 0), ...along(PATH_LAKE, sides([300, 420, 540]), 0), ...along(PATH_RIVERSIDE, sides([300, 420, 540]), 0), ...along(PATH_RIVER_W, sides([300, 420, 540]), 0), ...along(PATH_HILLS, sides([300, 420, 540]), 0), ...along(PATH_SHORE_S, sides([300, 420, 540]), 0), ...along(PATH_FOREST, sides([300, 420, 540]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 80 && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 240) && roomy(x, y, 220), 100, 300);
     const onTheme = () => this.retheme();
     themeEvents.on('change', onTheme);
     w.events.once('shutdown', () => themeEvents.off('change', onTheme));
@@ -4741,6 +4887,10 @@ export class LittleLife {
       case 'iguana': sfx.iguanaPuff(); w.burst(c.x + 14, c.y - 24, 0xffd080, 6, 'spark'); break;
       case 'stork': sfx.storkClatter(); w.burst(c.x + 8, c.y - 90, 0xffd080, 4, 'note'); break;
       case 'mammoth': sfx.mammothSpray(); w.burst(c.x + 20, c.y - 60, 0xf4f8ff, 12, 'spark'); break;
+      case 'rooster': sfx.roosterCrow(); w.burst(c.x + 10, c.y - 80, 0xffd080, 5, 'note'); break;
+      case 'hyena': sfx.hyenaGiggle(); w.burst(c.x, c.y - 24, 0xfff0a0, 8, 'spark'); break;
+      case 'dormouse': sfx.dormouseYawn(); w.burst(c.x, c.y - 40, 0xfff4c0, 6, 'spark'); break;
+      case 'harpseal': sfx.sealPupCoo(); w.burst(c.x, c.y - 20, 0xf4f8ff, 12, 'spark'); break;
       case 'snowleopard': sfx.leopardMew(); w.burst(c.x, c.y - 10, 0xf4f8ff, 10, 'spark'); break;
       case 'arcticfox': sfx.arcticYip(); c.img.setTexture(KEY.arcticfox[0]); break; // jumps first, dives on landing
       case 'moose': sfx.mooseBellow(); w.burst(c.x + (c.img.flipX ? -20 : 20), c.y - 70, 0xe8f4ff, 10, 'spark'); break;
@@ -5329,6 +5479,22 @@ export class LittleLife {
         case 'mammoth':
           if (c.t > 0) { if (p < 0.8) { c.img.setTexture(KEY.mammoth[1]); const q = p / 0.8; lift = Math.abs(Math.sin(q * Math.PI * 2)) * 3; sx = 1 + Math.sin(q * Math.PI * 6) * 0.03; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx + 20, c.hy - 66, 0xffffff, 10, 'spark'); } } else c.img.setTexture(KEY.mammoth[0]); }
           else { sy = 1 + Math.sin(now * 1.1 + c.ph) * 0.02; rot = Math.sin(now * 0.5 + c.ph) * 0.025; dx = Math.sin(now * 0.1 + c.ph) * 10; c.img.setFlipX(Math.cos(now * 0.1 + c.ph) < 0); }
+          break;
+        case 'rooster':
+          if (c.t > 0) { if (p < 0.8) { const q = p / 0.8; c.img.setTexture(q > 0.15 ? KEY.rooster[1] : KEY.rooster[0]); sy = 1 + Math.sin(q * Math.PI) * 0.05; rot = Math.sin(q * Math.PI * 10) * 0.012; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx + 12, c.hy - 90, 0xffd080, 3, 'note'); } } else c.img.setTexture(KEY.rooster[0]); }
+          else { const peck = Math.max(0, Math.sin(now * 0.8 + c.ph)) ** 10; rot = peck * 0.08 + Math.sin(now * 0.6 + c.ph) * 0.01; }
+          break;
+        case 'hyena':
+          if (c.t > 0) { if (p < 0.82) { c.img.setTexture(KEY.hyena[1]); const q = p / 0.82; rot = Math.sin(q * Math.PI * 6) * 0.14; lift = Math.abs(Math.sin(q * Math.PI * 6)) * 2; } else c.img.setTexture(KEY.hyena[0]); }
+          else { dx = Math.sin(now * 0.14 + c.ph) * 22; lift = Math.abs(Math.sin(now * 3 + c.ph)) * 1.2 * Math.abs(Math.cos(now * 0.14 + c.ph)); c.img.setFlipX(Math.cos(now * 0.14 + c.ph) < 0); }
+          break;
+        case 'dormouse':
+          if (c.t > 0) { if (p < 0.78) { c.img.setTexture(KEY.dormouse[1]); const q = p / 0.78; sy = 1 + Math.sin(q * Math.PI) * 0.06; if (!c.spl && p > 0.4) { c.spl = true; this.w.burst(c.hx, c.hy - 46, 0xffffff, 6, 'spark'); } } else c.img.setTexture(KEY.dormouse[0]); }
+          else { sy = 1 + Math.sin(now * 0.8 + c.ph) * 0.025; sx = 1 - Math.sin(now * 0.8 + c.ph) * 0.01; }
+          break;
+        case 'harpseal':
+          if (c.t > 0) { if (p < 0.82) { c.img.setTexture(KEY.harpseal[1]); const q = p / 0.82; sx = 1 + Math.sin(q * Math.PI * 8) * 0.05; rot = Math.sin(q * Math.PI * 8) * 0.04; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx, c.hy - 20, 0xffffff, 10, 'spark'); } } else c.img.setTexture(KEY.harpseal[0]); }
+          else { const wig = Math.max(0, Math.sin(now * 0.6 + c.ph)) ** 6; rot = Math.sin(now * 8 + c.ph) * 0.05 * wig; sy = 1 + Math.sin(now * 1.2 + c.ph) * 0.02; c.img.setFlipX(Math.sin(now * 0.09 + c.ph) < 0); }
           break;
         case 'caterpillar':
           if (c.t > 0) { c.img.setTexture(p < 0.85 && Math.floor(p * 8) % 2 === 0 ? KEY.caterpillar[1] : KEY.caterpillar[0]); dx = Math.sin(p * Math.PI) * 14 * (c.img.flipX ? -1 : 1); sx = 1 + Math.sin(p * Math.PI * 8) * 0.05; }
