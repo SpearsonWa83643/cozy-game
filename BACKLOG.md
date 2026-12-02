@@ -403,6 +403,15 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 225 | Bluebird in a birdhouse: a little birdhouse on a post by the path in Glowcap Grove; tap = a baby bluebird pops out of the round door and sings + music notes; all themes | Done/Live f023b3e (bundle index-ByJqOl9e.js) | 2026-12-01 | 0.25 |
 | 226 | Baby yeti in a scarf: a fluffy white baby yeti that only comes out in snowy themes; tap = it tosses a snowball up, catches it and giggles + snow puff | Done/Live f023b3e (bundle index-ByJqOl9e.js) | 2026-12-01 | 0.25 |
 
+## Self-added polish (2026-12-02; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 227 | Baby shark: a friendly little gray shark with a big smile swimming in Seashell Bay; tap = it pops up and does a happy chomp-chomp dance + a "doo-doo" tune + bubbles; all themes (the bay never freezes) | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 228 | Baby iguana on a sunny rock: a little green iguana sunbathing on its own rock in the meadow or orchard grass; tap = it does head-bob push-ups and puffs out its orange chin + sparkles; hidden in snowy themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 229 | Stork chick in a nest: a twiggy nest on a tall post by a path; tap = a fluffy stork chick stands up, flaps and clatters its beak + music notes; all themes | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+| 230 | Baby mammoth in a red scarf: a woolly baby mammoth that only comes out in snowy themes; tap = it lifts its trunk and trumpets "toot!" + a snow puff | In progress (wip/polish-227-230) | 2026-12-02 | 0.25 |
+
 ## Recently done
 
 - 21: Real-iPad FPS check and tuning. Done 2026-10-27, Walker said the playtest went OK.
