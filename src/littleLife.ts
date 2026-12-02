@@ -4581,6 +4581,7 @@ export class LittleLife {
       const wetS = [...this.of('turtle'), ...this.of('seal'), ...this.of('dolphin'), ...this.of('octopus'), ...this.of('seahorse'), ...this.of('puffer'), ...this.of('manatee'), ...this.of('whale'), ...this.of('narwhal'), ...this.of('flamingo'), ...this.of('jellyfish'), ...this.of('pelican')];
       const sh: [number, number][] = [];
       for (const k of [0.5, 0.4, 0.6, 0.3, 0.7, 0.25, 0.45, 0.55, 0.35, 0.65, 0.2, 0.75]) for (let i = 0; i < 36; i++) { const a = Math.PI / 54 + i * Math.PI / 18; sh.push([BAY.x + Math.cos(a) * BAY.rx * k, BAY.y + Math.sin(a) * BAY.ry * k]); }
+      for (let gy = BAY.y - BAY.ry; gy <= BAY.y + BAY.ry; gy += 40) for (let gx = BAY.x - BAY.rx; gx <= BAY.x + BAY.rx; gx += 40) sh.push([gx, gy]);
       pick('shark', sh, (x, y) => lakeValue(x, y) < 0.8 && lakeValue(x + 60, y) < 0.9 && lakeValue(x - 60, y) < 0.9 && wetS.every((t) => Math.hypot(t.hx - x, t.hy - y) > 220) && noPuzzle(x, y) && roomy(x, y, 210), 140, 300);
     }
     // 228: on its own sunny rock in the meadow or orchard grass (or the lawns nearby), off the dirt and clear of the trees.
