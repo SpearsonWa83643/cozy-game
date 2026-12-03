@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-11-30 1:12 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-12-03 12:40 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -415,6 +415,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 232 | Baby hyena: a spotted baby hyena on the open grass toward Pinecone Hills; tap = it giggles and rolls on its back kicking its little legs + sparkles; hidden in snowy themes | Done/Live 2175119 (bundle index-C3G4Mac0.js) | 2026-12-02 | 0.25 |
 | 233 | Sleepy dormouse in a grass nest: a tiny golden dormouse curled up asleep in a woven grass nest by a path at the south edge of Glowcap Grove; tap = it wakes, stretches up with a big yawn and snuggles back down + sparkles; all themes | Done/Live 2175119 (bundle index-C3G4Mac0.js) | 2026-12-02 | 0.25 |
 | 234 | Baby harp seal in a Santa hat: a fluffy white seal pup that only comes out in snowy themes, on the snow by Seashell Bay; tap = it flops on its back and makes a little snow angel with its flippers + a soft coo + snow sparkles | Done/Live 2175119 (bundle index-C3G4Mac0.js) | 2026-12-02 | 0.25 |
+
+## Self-added polish (2026-12-03; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 235 | Grasshopper on a grass stalk: a little green grasshopper on a tall grass stalk in the meadow grass; tap = it does a big boing hop and chirps + sparkles; hidden in snowy themes | In progress (wip/polish-235-238) | 2026-12-03 | 0.25 |
+| 236 | Baby tarsier on a stump: a tiny tarsier with giant round eyes on its own little stump by a Glowcap Grove path; tap = it blinks its huge eyes and swivels its head around + sparkles; all themes | In progress (wip/polish-235-238) | 2026-12-03 | 0.25 |
+| 237 | Baby crayfish: a little red crayfish in the Shellwater Lake shallows; tap = it pops up waving its little claws + bubbles; hidden in snowy themes (the lake freezes) | In progress (wip/polish-235-238) | 2026-12-03 | 0.25 |
+| 238 | Baby wolverine in a red hat: a fluffy brown baby wolverine that only comes out in snowy themes; tap = it digs a little snow tunnel in a spray of snow and pops back up + snow sparkles | In progress (wip/polish-235-238) | 2026-12-03 | 0.25 |
+| 239 | Baby aardvark: a pink-gray baby aardvark with big ears on the open grass; tap = it snuffles its long nose along the ground and wiggles its ears + sparkles; hidden in snowy themes | Planned (after 238) | 2026-12-03 | 0.25 |
+| 240 | Raven on a fence post: a glossy black raven on a short post by a path; tap = it caws and proudly shows off a shiny button + sparkles; all themes | Planned (after 238) | 2026-12-03 | 0.25 |
+| 241 | Baby beluga: a smiley white baby beluga in Seashell Bay; tap = it pops up and blows a happy bubble ring + bubbles; all themes (the bay never freezes) | Planned (after 238) | 2026-12-03 | 0.25 |
+| 242 | Baby elk in a red scarf: a spotted baby elk that only comes out in snowy themes; tap = it prances and kicks up the snow + snow sparkles | Planned (after 238) | 2026-12-03 | 0.25 |
 
 ## Recently done
 
