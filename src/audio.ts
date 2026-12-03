@@ -1491,6 +1491,36 @@ class Synth {
     this.voice(440, 0.62, 0.024, 0.22, 'triangle', 0.03); this.voice(560, 0.78, 0.02, 0.18, 'triangle', 0.03);
   }
 
+  /** 235: a grasshopper's springy "boing" + a quick chirpy trill. */
+  grasshopperChirp() {
+    if (!this.ready) return;
+    [420, 560, 760, 980].forEach((f, i) => this.voice(f, i * 0.03, 0.02, 0.06, 'sine', 0.004));
+    for (let i = 0; i < 8; i++) this.voice(i % 2 ? 4200 : 3900, 0.3 + i * 0.045, 0.009, 0.03, 'square', 0.002);
+    for (let i = 0; i < 6; i++) this.voice(i % 2 ? 4200 : 3900, 0.75 + i * 0.045, 0.008, 0.03, 'square', 0.002);
+  }
+
+  /** 236: a baby tarsier's tiny high "eep-eep" + a soft blink pop. */
+  tarsierEep() {
+    if (!this.ready) return;
+    this.voice(1700, 0, 0.016, 0.08, 'sine', 0.01); this.voice(1950, 0.14, 0.016, 0.08, 'sine', 0.01);
+    this.voice(660, 0.42, 0.016, 0.06, 'triangle', 0.004); this.voice(880, 0.6, 0.014, 0.06, 'triangle', 0.004);
+    this.voice(2100, 0.8, 0.012, 0.12, 'sine', 0.02);
+  }
+
+  /** 237: a baby crayfish's click-clack claws + a little bubbly blub. */
+  crayfishClick() {
+    if (!this.ready) return;
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.025, 2600, 4, 0.035, 'bandpass', i * 0.14, 0);
+    [380, 460, 540].forEach((f, i) => this.voice(f, 0.62 + i * 0.08, 0.016, 0.07, 'sine', 0.01));
+  }
+
+  /** 238: a baby wolverine's busy snow digging + a happy little growly "rrr-yip". */
+  wolverineDig() {
+    if (!this.ready) return;
+    for (let i = 0; i < 5; i++) this.noiseBurst(0.07, 1100, 0.9, 0.035, 'lowpass', i * 0.1, 0);
+    this.voice(180, 0.58, 0.02, 0.22, 'sawtooth', 0.03); this.voice(620, 0.86, 0.02, 0.1, 'triangle', 0.01); this.voice(820, 0.95, 0.016, 0.08, 'triangle', 0.01);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
