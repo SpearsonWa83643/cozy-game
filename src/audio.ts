@@ -1549,6 +1549,34 @@ class Synth {
     this.voice(900, 0.55, 0.016, 0.12, 'triangle', 0.03); this.voice(1300, 0.66, 0.018, 0.3, 'sine', 0.05); this.voice(1100, 0.95, 0.012, 0.1, 'triangle', 0.02);
   }
 
+  /** 243: a baby kookaburra's giggly "kook-kook-ka-ka-ka!" laugh. */
+  kookaburraLaugh() {
+    if (!this.ready) return;
+    [[700, 0], [760, 0.12], [900, 0.3], [1000, 0.4], [1100, 0.5], [1000, 0.6], [1200, 0.7], [1100, 0.8]].forEach(([f, t]) => { this.voice(f, t, 0.018, 0.08, 'sawtooth', 0.01); this.voice(f * 1.5, t, 0.008, 0.06, 'sine', 0.01); });
+  }
+
+  /** 244: a little clam's soft "pop" as it opens + a twinkly pearl shimmer. */
+  clamPop() {
+    if (!this.ready) return;
+    this.voice(300, 0, 0.03, 0.06, 'sine', 0.003); this.voice(600, 0.02, 0.02, 0.05, 'triangle', 0.003);
+    [1800, 2250, 2700, 3400].forEach((f, i) => this.voice(f, 0.3 + i * 0.08, 0.01, 0.25, 'sine', 0.005));
+  }
+
+  /** 245: a baby gazelle's springy boing-boing hops + a tiny bleat. */
+  gazelleBleat() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) { this.voice(320, i * 0.27, 0.018, 0.08, 'sine', 0.005); this.voice(640, i * 0.27 + 0.04, 0.014, 0.06, 'sine', 0.005); this.noiseBurst(0.04, 1200, 0.9, 0.025, 'lowpass', i * 0.27 + 0.2, 0); }
+    this.voice(780, 0.85, 0.016, 0.2, 'triangle', 0.03); this.voice(820, 0.9, 0.01, 0.16, 'sawtooth', 0.03);
+  }
+
+  /** 246: a baby orca's squeaky rising whistle + a happy click-click. */
+  orcaWhistle() {
+    if (!this.ready) return;
+    [900, 1200, 1600, 2000, 1700].forEach((f, i) => this.voice(f, i * 0.07, 0.016, 0.09, 'sine', 0.01));
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.02, 3000, 5, 0.03, 'bandpass', 0.5 + i * 0.07, 0);
+    this.voice(1400, 0.8, 0.014, 0.22, 'sine', 0.04);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
