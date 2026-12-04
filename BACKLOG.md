@@ -429,6 +429,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 241 | Baby beluga: a smiley white baby beluga in Seashell Bay; tap = it pops up and blows a happy bubble ring + bubbles; all themes (the bay never freezes) | Done/Live 2f27ab4 (bundle index-CWqIfhMh.js) | 2026-12-03 | 0.25 |
 | 242 | Baby elk in a red scarf: a spotted baby elk that only comes out in snowy themes; tap = it prances and kicks up the snow + snow sparkles | Done/Live 2f27ab4 (bundle index-CWqIfhMh.js) | 2026-12-03 | 0.25 |
 
+## Self-added polish (2026-12-04; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 243 | Baby kookaburra on a stump: a fluffy brown-and-white baby kookaburra on its own little stump by a woodland path; tap = it throws its head back and laughs "kook-kook-ka-ka!" + music notes; all themes | In progress (wip/polish-243-246) | 2026-12-04 | 0.25 |
+| 244 | Little clam with a pearl: a stripy clam in the Shellwater Lake shallows; tap = it opens wide and shows off a shiny pearl + a soft "pop" + sparkles and bubbles; hidden in snowy themes (the lake freezes) | In progress (wip/polish-243-246) | 2026-12-04 | 0.25 |
+| 245 | Baby gazelle: a little striped gazelle on the open grass, off the dirt paths; tap = it pronks, boing-boing straight up on all four legs + a tiny bleat + sparkles; hidden in snowy themes | In progress (wip/polish-243-246) | 2026-12-04 | 0.25 |
+| 246 | Baby orca in a Santa hat: a little black-and-white orca that only comes out in snowy themes, swimming in Seashell Bay; tap = it leaps up with a splash + a squeaky whistle + water sparkles | In progress (wip/polish-243-246) | 2026-12-04 | 0.25 |
+| 247 | Goldfinch on a sunflower: a bright yellow goldfinch on a tall sunflower in the meadow; tap = it hops and sings a sweet song while seeds sprinkle down + sparkles; hidden in snowy themes | Planned (wip/polish-247-250, after 243-246) | 2026-12-04 | 0.25 |
+| 248 | Baby manta ray: a little smiley manta ray gliding in Seashell Bay; tap = it flaps its wide wing-fins and flips up out of the water + a whooshy "wub" + splash; all themes (the bay never freezes) | Planned (wip/polish-247-250, after 243-246) | 2026-12-04 | 0.25 |
+| 249 | Baby hornbill on a log: a baby hornbill with a big yellow beak on a little log by a woodland path; tap = it bobs its big beak and tosses a berry up and catches it + a honky call + sparkles; all themes | Planned (wip/polish-247-250, after 243-246) | 2026-12-04 | 0.25 |
+| 250 | Baby marmot in a red hat: a round little marmot that only comes out in snowy themes; tap = it whistles and does a belly-slide down its little snow bump + snow sparkles | Planned (wip/polish-247-250, after 243-246) | 2026-12-04 | 0.25 |
+
 ## Recently done
 
 - 21: Real-iPad FPS check and tuning. Done 2026-10-27, Walker said the playtest went OK.
