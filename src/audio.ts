@@ -1577,6 +1577,35 @@ class Synth {
     this.voice(1400, 0.8, 0.014, 0.22, 'sine', 0.04);
   }
 
+  /** 247: a goldfinch's sweet twittery "per-chick-o-ree" song + a seed patter. */
+  goldfinchSong() {
+    if (!this.ready) return;
+    [[2600, 0], [2200, 0.1], [3000, 0.2], [2800, 0.28], [3300, 0.36], [2500, 0.5], [3100, 0.58], [3500, 0.66]].forEach(([f, t]) => this.voice(f, t, 0.012, 0.07, 'sine', 0.006));
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.02, 4200, 3, 0.015, 'highpass', 0.85 + i * 0.06, 0);
+  }
+
+  /** 248: a baby manta ray's whooshy "wub-wub" wing flaps + a bubbly bloop. */
+  mantaWub() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) { this.noiseBurst(0.16, 700, 0.8, 0.035, 'lowpass', i * 0.18, 0.3); this.voice(160, i * 0.18, 0.02, 0.12, 'sine', 0.02); }
+    this.voice(420, 0.66, 0.016, 0.1, 'sine', 0.01); this.voice(620, 0.74, 0.014, 0.08, 'sine', 0.01);
+  }
+
+  /** 249: a baby hornbill's honky "honk-honk" + a little berry-catch clack. */
+  hornbillHonk() {
+    if (!this.ready) return;
+    [[380, 0], [420, 0.22]].forEach(([f, t]) => { this.voice(f, t, 0.022, 0.14, 'square', 0.01); this.voice(f * 2, t, 0.008, 0.12, 'triangle', 0.01); });
+    this.voice(1400, 0.58, 0.012, 0.1, 'sine', 0.005); this.noiseBurst(0.03, 2400, 4, 0.03, 'bandpass', 0.82, 0);
+  }
+
+  /** 250: a baby marmot's long happy whistle + a swishy "wheee" snow slide. */
+  marmotWhistle() {
+    if (!this.ready) return;
+    this.voice(2200, 0, 0.016, 0.3, 'sine', 0.02); this.voice(2400, 0.34, 0.012, 0.12, 'sine', 0.01);
+    this.noiseBurst(0.5, 2000, 0.8, 0.04, 'highpass', 0.5, -0.4);
+    [700, 900, 1100].forEach((f, i) => this.voice(f, 0.55 + i * 0.12, 0.012, 0.12, 'triangle', 0.02));
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
