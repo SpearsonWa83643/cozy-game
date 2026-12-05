@@ -22,7 +22,7 @@ async function boot(page: Page, errors: string[]) {
 
 const KINDS: [string, number, string][] = [['clownfish', 1, 'clownfish'], ['emu', 1, 'emu'], ['kinkajou', 1, 'kinkajou']];
 
-test('little life 40: clownfish, emu, kinkajou react to taps; Pallas's cat only in snow, emu hides in snow, clownfish and kinkajou stay', async ({ page }) => {
+test('little life 40: clownfish, emu, kinkajou react to taps; Pallas cat only in snow, emu hides in snow, clownfish and kinkajou stay', async ({ page }) => {
   test.setTimeout(400_000);
   const errors: string[] = [];
   await boot(page, errors);
