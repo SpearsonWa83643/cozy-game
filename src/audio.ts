@@ -1606,6 +1606,37 @@ class Synth {
     [700, 900, 1100].forEach((f, i) => this.voice(f, 0.55 + i * 0.12, 0.012, 0.12, 'triangle', 0.02));
   }
 
+  /** 251: a baby echidna's snuffly little sniff-sniff + a soft rolling rumble. */
+  echidnaSnuffle() {
+    if (!this.ready) return;
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.06, 1600, 3, 0.03, 'bandpass', i * 0.1, 0.2);
+    this.noiseBurst(0.4, 300, 1, 0.03, 'lowpass', 0.45, 0);
+    this.voice(520, 0.9, 0.012, 0.1, 'triangle', 0.01); this.voice(660, 1.0, 0.012, 0.1, 'triangle', 0.01);
+  }
+
+  /** 252: two lovebirds' chirpy "tweet-tweet" + two soft kissy smooches. */
+  lovebirdKiss() {
+    if (!this.ready) return;
+    [[2800, 0], [3200, 0.08], [3000, 0.2], [3400, 0.28]].forEach(([f, t]) => this.voice(f, t, 0.012, 0.06, 'sine', 0.004));
+    [0.45, 0.62].forEach((t) => { this.voice(1800, t, 0.014, 0.05, 'sine', 0.002); this.noiseBurst(0.03, 3000, 5, 0.02, 'bandpass', t, 0); });
+    this.voice(1320, 0.8, 0.01, 0.2, 'triangle', 0.02);
+  }
+
+  /** 253: a baby loon's wobbly, echoey "oo-ooo-ooh" call + a little bloop. */
+  loonCall() {
+    if (!this.ready) return;
+    this.voice(420, 0.5, 0.018, 0.4, 'sine', 0.06); this.voice(630, 0.9, 0.016, 0.35, 'sine', 0.05); this.voice(560, 1.25, 0.012, 0.4, 'sine', 0.06);
+    this.voice(300, 0, 0.016, 0.08, 'sine', 0.005); this.voice(500, 0.06, 0.012, 0.06, 'sine', 0.005);
+  }
+
+  /** 254: a Saint Bernard puppy's shake-shake fur rustle + a happy little "woof!". */
+  stbernardWoof() {
+    if (!this.ready) return;
+    for (let i = 0; i < 6; i++) this.noiseBurst(0.07, 2400, 1.2, 0.03, 'highpass', i * 0.08, 0);
+    this.voice(330, 0.6, 0.03, 0.12, 'square', 0.01); this.voice(220, 0.6, 0.02, 0.14, 'triangle', 0.01);
+    this.noiseBurst(0.08, 900, 2, 0.03, 'bandpass', 0.6, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
