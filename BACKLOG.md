@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-12-05 12:40 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-12-05 1:16 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -446,14 +446,14 @@ A little variety from the animal batches: two small alive-world touches plus two
 
 | Order | Task | Status | ETA live | Estimate (dev days) |
 |---|---|---|---|---|
-| 251 | Baby echidna: a little spiky brown echidna with a long snout on the open grass; tap = it curls up into a spiky ball and rolls a little, then uncurls with a sniff + sparkles; hidden in snowy themes | In progress (wip/polish-251-254) | 2026-12-05 | 0.25 |
-| 252 | Lovebirds on a perch: two little green-and-peach lovebirds on a short perch post by a path; tap = they snuggle cheek to cheek and a heart pops up + chirpy kisses + sparkles; all themes | In progress (wip/polish-251-254) | 2026-12-05 | 0.25 |
-| 253 | Baby loon on Shellwater Lake: a speckled baby loon floating on the lake; tap = it dives under and pops back up with a tiny fish + a wobbly loon call + splash; hidden in snowy themes (the lake freezes) | In progress (wip/polish-251-254) | 2026-12-05 | 0.25 |
-| 254 | Saint Bernard puppy with a cocoa barrel: a fluffy puppy with a red bow and a tiny barrel that only comes out in snowy themes; tap = it shakes the snow off its fur, wags and gives a happy "woof!" + snow sparkles | In progress (wip/polish-251-254) | 2026-12-05 | 0.25 |
-| 255 | Clownfish in Seashell Bay: a little orange-and-white clownfish by a soft pink anemone; tap = it zips out in a happy loop and pops back into its anemone + bubbles; all themes (the bay never freezes) | Planned (wip/polish-255-258, after 251-254) | 2026-12-05 | 0.25 |
-| 256 | Baby emu: a fluffy striped baby emu on the open grass, off the dirt paths; tap = it fluffs up and does a happy little stompy dance + a drummy "boom-boom" + sparkles; hidden in snowy themes | Planned (wip/polish-255-258, after 251-254) | 2026-12-05 | 0.25 |
-| 257 | Baby kinkajou on a branch: a honey-gold baby kinkajou on a little branch post by a path; tap = it hangs upside down by its tail and swings + squeaky chirps + sparkles; all themes | Planned (wip/polish-255-258, after 251-254) | 2026-12-05 | 0.25 |
-| 258 | Pallas's cat kitten in a scarf: a round fluffy gray kitten with a red scarf that only comes out in snowy themes; tap = it puffs up its fur extra-fluffy, makes a silly face, then purrs + snow sparkles | Planned (wip/polish-255-258, after 251-254) | 2026-12-05 | 0.25 |
+| 251 | Baby echidna: a little spiky brown echidna with a long snout on the open grass; tap = it curls up into a spiky ball and rolls a little, then uncurls with a sniff + sparkles; hidden in snowy themes | Done/Live f7521ae (bundle index-DPpm6dQD.js) | 2026-12-05 | 0.25 |
+| 252 | Lovebirds on a perch: two little green-and-peach lovebirds on a short perch post by a path; tap = they snuggle cheek to cheek and a heart pops up + chirpy kisses + sparkles; all themes | Done/Live f7521ae (bundle index-DPpm6dQD.js) | 2026-12-05 | 0.25 |
+| 253 | Baby loon on Shellwater Lake: a speckled baby loon floating on the lake; tap = it dives under and pops back up with a tiny fish + a wobbly loon call + splash; hidden in snowy themes (the lake freezes) | Done/Live f7521ae (bundle index-DPpm6dQD.js) | 2026-12-05 | 0.25 |
+| 254 | Saint Bernard puppy with a cocoa barrel: a fluffy puppy with a red bow and a tiny barrel that only comes out in snowy themes; tap = it shakes the snow off its fur, wags and gives a happy "woof!" + snow sparkles | Done/Live f7521ae (bundle index-DPpm6dQD.js) | 2026-12-05 | 0.25 |
+| 255 | Clownfish in Seashell Bay: a little orange-and-white clownfish by a soft pink anemone; tap = it zips out in a happy loop and pops back into its anemone + bubbles; all themes (the bay never freezes) | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
+| 256 | Baby emu: a fluffy striped baby emu on the open grass, off the dirt paths; tap = it fluffs up and does a happy little stompy dance + a drummy "boom-boom" + sparkles; hidden in snowy themes | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
+| 257 | Baby kinkajou on a branch: a honey-gold baby kinkajou on a little branch post by a path; tap = it hangs upside down by its tail and swings + squeaky chirps + sparkles; all themes | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
+| 258 | Pallas's cat kitten in a scarf: a round fluffy gray kitten with a red scarf that only comes out in snowy themes; tap = it puffs up its fur extra-fluffy, makes a silly face, then purrs + snow sparkles | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
 
 ## Recently done
 
