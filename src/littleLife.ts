@@ -4931,9 +4931,10 @@ function emu(c: Ctx, dance: boolean) {
   c.lineWidth = 1.2; for (const [x, y] of (dance ? [[16, 59], [32, 53]] : [[20, 59], [31, 59]]) as [number, number][]) { c.beginPath(); c.moveTo(x - 3, y + 0.6); c.lineTo(x, y); c.lineTo(x + 3.4, y + 0.6); c.moveTo(x, y); c.lineTo(x + 1, y + 1.4); c.stroke(); }
   // fluffy round body with cream stripes (puffed up for the dance)
   const rx = dance ? 14 : 12, ry = dance ? 12 : 10.4;
-  c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath();
-  for (let i = 0; i <= 20; i++) { const a = i * TAU / 20, r = 1 + (i % 2 ? 0.08 : 0); const x = 25 + Math.cos(a) * rx * r, y = 30 + Math.sin(a) * ry * r; if (i === 0) c.moveTo(x, y); else c.lineTo(x, y); }
-  c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1;
+  for (let i = 0; i < 9; i++) { const a = Math.PI * 0.1 + i * Math.PI * 0.8 / 8; c.beginPath(); c.arc(25 + Math.cos(a) * rx * 0.92, 30 + Math.sin(a) * ry * 0.92, 3.2, 0, TAU); c.fill(); c.stroke(); }
+  c.beginPath(); c.ellipse(25, 30, rx, ry, 0, 0, TAU); c.fill(); c.stroke();
+  c.fillStyle = '#7a5e44'; c.beginPath(); c.ellipse(21, 26, rx * 0.5, ry * 0.4, -0.3, 0, TAU); c.fill();
   c.strokeStyle = st; c.lineWidth = 1.6; for (const dy of [-5, 0, 5]) { c.beginPath(); c.moveTo(25 - rx * 0.8, 30 + dy); c.quadraticCurveTo(25, 30 + dy - 2, 25 + rx * 0.8, 30 + dy); c.stroke(); }
   // long stripy neck and a small head with a bluish face
   c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.moveTo(31, 24); c.quadraticCurveTo(36, 16, 35, 8); c.lineTo(40, 8); c.quadraticCurveTo(41, 18, 36, 27); c.closePath(); c.fill(); c.stroke();
