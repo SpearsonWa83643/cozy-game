@@ -1637,6 +1637,35 @@ class Synth {
     this.noiseBurst(0.08, 900, 2, 0.03, 'bandpass', 0.6, 0);
   }
 
+  /** 255: a clownfish's quick bubbly "bloop-bloop-blip" zip. */
+  clownfishBloop() {
+    if (!this.ready) return;
+    [[500, 0], [700, 0.1], [900, 0.2], [1300, 0.34], [1000, 0.5]].forEach(([f, t]) => this.voice(f, t, 0.016, 0.07, 'sine', 0.004));
+    this.noiseBurst(0.2, 1200, 1.2, 0.02, 'bandpass', 0.05, 0.6);
+  }
+
+  /** 256: a baby emu's deep drummy "boom-boom-boom" + stompy little feet. */
+  emuDrum() {
+    if (!this.ready) return;
+    [0, 0.22, 0.44].forEach((t) => { this.voice(110, t, 0.04, 0.16, 'sine', 0.01); this.voice(165, t, 0.015, 0.12, 'triangle', 0.01); });
+    for (let i = 0; i < 6; i++) this.noiseBurst(0.04, 500, 1.5, 0.03, 'lowpass', 0.7 + i * 0.12, 0);
+  }
+
+  /** 257: a baby kinkajou's squeaky little "eep-eep" chirps + a swishy swing. */
+  kinkajouSqueak() {
+    if (!this.ready) return;
+    [[1900, 0], [2300, 0.12], [2100, 0.5], [2500, 0.62]].forEach(([f, t]) => this.voice(f, t, 0.014, 0.07, 'triangle', 0.005));
+    this.noiseBurst(0.3, 1500, 0.8, 0.025, 'highpass', 0.2, 0.3); this.noiseBurst(0.3, 1500, 0.8, 0.025, 'highpass', 0.8, -0.3);
+  }
+
+  /** 258: a Pallas's cat kitten's funny little huff, then a cozy rumbly purr. */
+  pallasPurr() {
+    if (!this.ready) return;
+    this.noiseBurst(0.12, 1800, 1, 0.035, 'bandpass', 0, -0.3);
+    for (let i = 0; i < 10; i++) this.voice(70, 0.4 + i * 0.07, 0.025, 0.06, 'sawtooth', 0.01);
+    this.voice(880, 1.15, 0.01, 0.14, 'sine', 0.02);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
