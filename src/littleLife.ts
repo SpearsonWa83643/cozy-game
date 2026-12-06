@@ -396,7 +396,7 @@ export const LIFE: Record<Kind, { n: number; size: number; reactS: number; snowH
   jerboa: { n: 1, size: 1.4, reactS: 2.8, snowHide: true, tw: 44, th: 50 },
   nautilus: { n: 1, size: 1.4, reactS: 2.6, snowHide: false, tw: 44, th: 40 },
   tamarin: { n: 1, size: 1.4, reactS: 2.8, snowHide: false, tw: 46, th: 60 },
-  ibex: { n: 1, size: 1.45, reactS: 2.8, snowHide: false, snowOnly: true, tw: 50, th: 60 },
+  ibex: { n: 1, size: 1.45, reactS: 2.8, snowHide: false, snowOnly: true, tw: 60, th: 60 },
 };
 type Critter = {
   kind: Kind; img: Phaser.GameObjects.Image; shadow: Phaser.GameObjects.Ellipse;
@@ -5277,11 +5277,11 @@ function ibex(c: Ctx, hop: boolean) {
   const f = '#b8926a', o = '#6a4a2a', lt = '#f0e2cc', dk = '#5a4030', hn = '#8a7a6a';
   const snow = '#fbfdff', so = 'rgba(150,170,200,0.9)';
   // a snowy grey rock
-  c.fillStyle = '#9aa0a8'; c.strokeStyle = '#5a6068'; c.lineWidth = 1; c.beginPath(); c.moveTo(6, 52); c.lineTo(10, 40); c.lineTo(20, 35); c.lineTo(34, 36); c.lineTo(42, 44); c.lineTo(45, 52); c.closePath(); c.fill(); c.stroke();
-  c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.8; c.beginPath(); c.moveTo(10, 40); c.lineTo(20, 34); c.lineTo(34, 35); c.lineTo(40, 41); c.quadraticCurveTo(30, 39, 25, 41); c.quadraticCurveTo(16, 39, 10, 40); c.closePath(); c.fill(); c.stroke();
-  c.beginPath(); c.moveTo(2, 54); c.quadraticCurveTo(25, 47, 48, 54); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = '#9aa0a8'; c.strokeStyle = '#5a6068'; c.lineWidth = 1; c.beginPath(); c.moveTo(29, 52); c.lineTo(32, 42); c.lineTo(39, 38); c.lineTo(50, 38.6); c.lineTo(56, 45); c.lineTo(58, 52); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.8; c.beginPath(); c.moveTo(32, 42); c.lineTo(39, 37.4); c.lineTo(50, 38); c.lineTo(55, 43); c.quadraticCurveTo(48, 41, 44, 42.6); c.quadraticCurveTo(37, 41, 32, 42); c.closePath(); c.fill(); c.stroke();
+  c.beginPath(); c.moveTo(2, 54); c.quadraticCurveTo(30, 47, 58, 54); c.closePath(); c.fill(); c.stroke();
   // the kid stands beside its rock, or hops up on top of it
-  const bx = hop ? 25 : 16, by = hop ? 37 : 50;
+  const bx = hop ? 40 : 13, by = hop ? 39 : 52;
   c.save(); c.translate(bx, by);
   c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1;
   for (const [x, a] of [[-6, hop ? 0.2 : 0], [-3, 0], [4, 0], [7, hop ? -0.2 : 0]] as [number, number][]) { c.save(); c.translate(x, -9); c.rotate(a); c.beginPath(); c.roundRect(-1.3, 0, 2.6, 9, 1); c.fill(); c.stroke(); c.fillStyle = dk; c.fillRect(-1.3, 7.4, 2.6, 1.6); c.fillStyle = f; c.restore(); }
@@ -5304,7 +5304,7 @@ function ibex(c: Ctx, hop: boolean) {
   else { c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(12.8, -25, 1.4, 0, TAU); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(13.3, -25.5, 0.5, 0, TAU); c.fill(); }
   c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(13.6, -21.6, 1, 0, TAU); c.fill();
   c.restore();
-  if (hop) { c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.5; for (const [x, y, r] of [[6, 30, 1.4], [44, 32, 1.6], [40, 24, 1.2], [8, 22, 1.1]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); } }
+  if (hop) { c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.5; for (const [x, y, r] of [[24, 30, 1.4], [58, 30, 1.4], [28, 22, 1.2], [20, 40, 1.1]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); } }
 }
 function woodpecker(c: Ctx, peck: boolean) {
   // a little birch post with the woodpecker clinging to its side
