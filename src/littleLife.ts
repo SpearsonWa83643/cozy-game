@@ -209,6 +209,11 @@
 // 256 Baby emu on the open grass; tap = fluffs up and does a stompy little dance + a drummy boom-boom + sparkles. Hidden in snow.
 // 257 Baby kinkajou on a branch post; tap = hangs upside down by its tail and swings + squeaky chirps + sparkles. All themes.
 // 258 Pallas's cat kitten in a red scarf: only out in snowy themes; tap = puffs up extra-fluffy, makes a silly face, then purrs + snow sparkles.
+// 259–262 (2026-12-06): little life 41 (same engine):
+// 259 Baby numbat on the open grass; tap = pops up tall on its back legs, fluffs its bushy tail and sniffs + a snuffly squeak + sparkles. Hidden in snow.
+// 260 Leafy sea dragon by its seaweed in Seashell Bay; tap = twirls round in a happy spin + bubbles + a soft chime. All themes (the bay never freezes).
+// 261 Baby gibbon on a branch post; tap = swings out by one long arm + a happy whoop-whoop + sparkles. All themes.
+// 262 Red-crowned crane chick in a red scarf: only out in snowy themes; tap = spreads its wings and does a hoppy snow dance + a trumpety call + snow sparkles.
 // Culled off-screen.
 import Phaser from 'phaser';
 import { Ctx, canvasTex, frameScale, S, pathDist } from './art';
@@ -218,7 +223,7 @@ import { PSTONES, PSTONE_SIGN, PSTONE_CHEST, PATH_MEADOW, GROVE_RING, VILLAGE, V
 import { lakeValue, riverXAt, riverHalfAt, onBridge } from './geo';
 import type { WorldScene } from './scenes/World';
 
-export type Kind = 'ladybug' | 'snail' | 'hen' | 'turtle' | 'goat' | 'sheep' | 'otter' | 'mole' | 'hedgehog' | 'mouse' | 'beaver' | 'fawn' | 'swan' | 'piglet' | 'bee' | 'heron' | 'fox' | 'pony' | 'kitten' | 'robin' | 'puffin' | 'puppy' | 'chipmunk' | 'bearcub' | 'raccoon' | 'seal' | 'calf' | 'hummer' | 'dolphin' | 'donkey' | 'tortoise' | 'caterpillar' | 'lamb' | 'gecko' | 'llama' | 'turkey' | 'peacock' | 'quail' | 'chick' | 'porcupine' | 'penguin' | 'armadillo' | 'kangaroo' | 'panda' | 'koala' | 'sloth' | 'capybara' | 'walrus' | 'elephant' | 'giraffe' | 'meerkat' | 'moose' | 'hippo' | 'zebra' | 'lemur' | 'polarbear' | 'skunk' | 'arcticfox' | 'rhino' | 'toucan' | 'platypus' | 'cardinal' | 'redpanda' | 'pelican' | 'wombat' | 'ermine' | 'woodpecker' | 'lioncub' | 'octopus' | 'snowleopard' | 'gator' | 'camel' | 'parrot' | 'husky' | 'seahorse' | 'ostrich' | 'gorilla' | 'yak' | 'bison' | 'tiger' | 'kiwi' | 'snowmonkey' | 'chameleon' | 'guineapig' | 'puffer' | 'pika' | 'quokka' | 'axolotl' | 'anteater' | 'lynx' | 'tapir' | 'hamster' | 'manatee' | 'wolfpup' | 'ferret' | 'whale' | 'pangolin' | 'ptarmigan' | 'okapi' | 'glider' | 'cheetah' | 'snowhare' | 'fennec' | 'owlet' | 'seaturtle' | 'muskox' | 'badger' | 'bat' | 'prairiedog' | 'bunting' | 'orangutan' | 'opossum' | 'kingfisher' | 'narwhal' | 'chinchilla' | 'warthog' | 'roadrunner' | 'lemming' | 'flamingo' | 'jellyfish' | 'cockatoo' | 'gosling' | 'dino' | 'koi' | 'bluebird' | 'yeti' | 'shark' | 'iguana' | 'stork' | 'mammoth' | 'rooster' | 'hyena' | 'dormouse' | 'harpseal' | 'grasshopper' | 'tarsier' | 'crayfish' | 'wolverine' | 'aardvark' | 'raven' | 'beluga' | 'elk' | 'kookaburra' | 'clam' | 'gazelle' | 'orca' | 'goldfinch' | 'manta' | 'hornbill' | 'marmot' | 'echidna' | 'lovebird' | 'loon' | 'stbernard' | 'clownfish' | 'emu' | 'kinkajou' | 'pallascat';
+export type Kind = 'ladybug' | 'snail' | 'hen' | 'turtle' | 'goat' | 'sheep' | 'otter' | 'mole' | 'hedgehog' | 'mouse' | 'beaver' | 'fawn' | 'swan' | 'piglet' | 'bee' | 'heron' | 'fox' | 'pony' | 'kitten' | 'robin' | 'puffin' | 'puppy' | 'chipmunk' | 'bearcub' | 'raccoon' | 'seal' | 'calf' | 'hummer' | 'dolphin' | 'donkey' | 'tortoise' | 'caterpillar' | 'lamb' | 'gecko' | 'llama' | 'turkey' | 'peacock' | 'quail' | 'chick' | 'porcupine' | 'penguin' | 'armadillo' | 'kangaroo' | 'panda' | 'koala' | 'sloth' | 'capybara' | 'walrus' | 'elephant' | 'giraffe' | 'meerkat' | 'moose' | 'hippo' | 'zebra' | 'lemur' | 'polarbear' | 'skunk' | 'arcticfox' | 'rhino' | 'toucan' | 'platypus' | 'cardinal' | 'redpanda' | 'pelican' | 'wombat' | 'ermine' | 'woodpecker' | 'lioncub' | 'octopus' | 'snowleopard' | 'gator' | 'camel' | 'parrot' | 'husky' | 'seahorse' | 'ostrich' | 'gorilla' | 'yak' | 'bison' | 'tiger' | 'kiwi' | 'snowmonkey' | 'chameleon' | 'guineapig' | 'puffer' | 'pika' | 'quokka' | 'axolotl' | 'anteater' | 'lynx' | 'tapir' | 'hamster' | 'manatee' | 'wolfpup' | 'ferret' | 'whale' | 'pangolin' | 'ptarmigan' | 'okapi' | 'glider' | 'cheetah' | 'snowhare' | 'fennec' | 'owlet' | 'seaturtle' | 'muskox' | 'badger' | 'bat' | 'prairiedog' | 'bunting' | 'orangutan' | 'opossum' | 'kingfisher' | 'narwhal' | 'chinchilla' | 'warthog' | 'roadrunner' | 'lemming' | 'flamingo' | 'jellyfish' | 'cockatoo' | 'gosling' | 'dino' | 'koi' | 'bluebird' | 'yeti' | 'shark' | 'iguana' | 'stork' | 'mammoth' | 'rooster' | 'hyena' | 'dormouse' | 'harpseal' | 'grasshopper' | 'tarsier' | 'crayfish' | 'wolverine' | 'aardvark' | 'raven' | 'beluga' | 'elk' | 'kookaburra' | 'clam' | 'gazelle' | 'orca' | 'goldfinch' | 'manta' | 'hornbill' | 'marmot' | 'echidna' | 'lovebird' | 'loon' | 'stbernard' | 'clownfish' | 'emu' | 'kinkajou' | 'pallascat' | 'numbat' | 'seadragon' | 'gibbon' | 'crane';
 const SNOWY = new Set(['christmas', 'winter']);
 export const LIFE: Record<Kind, { n: number; size: number; reactS: number; snowHide: boolean; tw: number; th: number; snowOnly?: boolean }> = {
   ladybug: { n: 4, size: 1.4, reactS: 2.2, snowHide: true, tw: 24, th: 20 },
@@ -379,6 +384,10 @@ export const LIFE: Record<Kind, { n: number; size: number; reactS: number; snowH
   emu: { n: 1, size: 1.5, reactS: 2.8, snowHide: true, tw: 50, th: 62 },
   kinkajou: { n: 1, size: 1.4, reactS: 2.8, snowHide: false, tw: 46, th: 66 },
   pallascat: { n: 1, size: 1.45, reactS: 2.8, snowHide: false, snowOnly: true, tw: 52, th: 48 },
+  numbat: { n: 1, size: 1.45, reactS: 2.8, snowHide: true, tw: 52, th: 44 },
+  seadragon: { n: 1, size: 1.4, reactS: 2.6, snowHide: false, tw: 44, th: 48 },
+  gibbon: { n: 1, size: 1.4, reactS: 2.8, snowHide: false, tw: 50, th: 66 },
+  crane: { n: 1, size: 1.45, reactS: 2.8, snowHide: false, snowOnly: true, tw: 50, th: 62 },
 };
 type Critter = {
   kind: Kind; img: Phaser.GameObjects.Image; shadow: Phaser.GameObjects.Ellipse;
@@ -796,6 +805,10 @@ const TEX: [string, Kind, (c: Ctx) => void][] = [
   ['ll_emu', 'emu', (c) => emu(c, false)], ['ll_emu_dance', 'emu', (c) => emu(c, true)],
   ['ll_kinkajou', 'kinkajou', (c) => kinkajou(c, false)], ['ll_kinkajou_hang', 'kinkajou', (c) => kinkajou(c, true)],
   ['ll_pallascat', 'pallascat', (c) => pallascat(c, false)], ['ll_pallascat_puff', 'pallascat', (c) => pallascat(c, true)],
+  ['ll_numbat', 'numbat', (c) => numbat(c, false)], ['ll_numbat_stand', 'numbat', (c) => numbat(c, true)],
+  ['ll_seadragon', 'seadragon', (c) => seadragon(c, false)], ['ll_seadragon_twirl', 'seadragon', (c) => seadragon(c, true)],
+  ['ll_gibbon', 'gibbon', (c) => gibbon(c, false)], ['ll_gibbon_swing', 'gibbon', (c) => gibbon(c, true)],
+  ['ll_crane', 'crane', (c) => crane(c, false)], ['ll_crane_dance', 'crane', (c) => crane(c, true)],
 ];
 const KEY: Record<Kind, [string, string]> = { ladybug: ['ll_lady', 'll_lady_fly'], snail: ['ll_snail', 'll_snail_in'], hen: ['ll_hen', 'll_hen_flap'], turtle: ['ll_turtle', 'll_turtle'],
   goat: ['ll_goat', 'll_goat_hop'], sheep: ['ll_sheep', 'll_sheep_baa'], otter: ['ll_otter', 'll_otter_roll'], mole: ['ll_mole', 'll_mole_up'],
@@ -836,7 +849,8 @@ const KEY: Record<Kind, [string, string]> = { ladybug: ['ll_lady', 'll_lady_fly'
   kookaburra: ['ll_kookaburra', 'll_kookaburra_laugh'], clam: ['ll_clam', 'll_clam_open'], gazelle: ['ll_gazelle', 'll_gazelle_pronk'], orca: ['ll_orca', 'll_orca_leap'],
   goldfinch: ['ll_goldfinch', 'll_goldfinch_sing'], manta: ['ll_manta', 'll_manta_flip'], hornbill: ['ll_hornbill', 'll_hornbill_toss'], marmot: ['ll_marmot', 'll_marmot_slide'],
   echidna: ['ll_echidna', 'll_echidna_curl'], lovebird: ['ll_lovebird', 'll_lovebird_snuggle'], loon: ['ll_loon', 'll_loon_fish'], stbernard: ['ll_stbernard', 'll_stbernard_shake'],
-  clownfish: ['ll_clownfish', 'll_clownfish_zip'], emu: ['ll_emu', 'll_emu_dance'], kinkajou: ['ll_kinkajou', 'll_kinkajou_hang'], pallascat: ['ll_pallascat', 'll_pallascat_puff'] };
+  clownfish: ['ll_clownfish', 'll_clownfish_zip'], emu: ['ll_emu', 'll_emu_dance'], kinkajou: ['ll_kinkajou', 'll_kinkajou_hang'], pallascat: ['ll_pallascat', 'll_pallascat_puff'],
+  numbat: ['ll_numbat', 'll_numbat_stand'], seadragon: ['ll_seadragon', 'll_seadragon_twirl'], gibbon: ['ll_gibbon', 'll_gibbon_swing'], crane: ['ll_crane', 'll_crane_dance'] };
 
 function fox(c: Ctx, pounce: boolean) {
   // bushy tail (up when pouncing)
@@ -5022,6 +5036,145 @@ function pallascat(c: Ctx, puff: boolean) {
   c.fillStyle = 'rgba(255,130,150,0.5)'; for (const s of [-1, 1]) { c.beginPath(); c.arc(hx + s * 5.4, hy + 3, 1.1, 0, TAU); c.fill(); }
   if (puff) { c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.5; for (const [x, y, r] of [[4, 28, 1.4], [48, 30, 1.6], [46, 22, 1.2], [8, 20, 1.2], [44, 40, 1.2]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); } }
 }
+function numbat(c: Ctx, stand: boolean) {
+  const f = '#b0603a', o = '#5a2a14', dk = '#3a2418', wh = '#fff4e6', lt = '#e8c8a0';
+  c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(26, 40, 15, 2.4, 0, 0, TAU); c.fill();
+  const eye = (x: number, y: number) => {
+    c.fillStyle = wh; c.beginPath(); c.ellipse(x - 1.6, y, 2.8, 1.4, 0, 0, TAU); c.fill();
+    c.fillStyle = dk; c.beginPath(); c.ellipse(x - 1.6, y, 3.4, 0.9, 0, 0, TAU); c.fill();
+    c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(x, y, 1.3, 0, TAU); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x + 0.4, y - 0.4, 0.45, 0, TAU); c.fill();
+  };
+  if (stand) {
+    // up tall on its back legs, bushy tail fluffed up big behind
+    c.fillStyle = '#c8784a'; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.moveTo(20, 38); c.quadraticCurveTo(4, 34, 6, 16); c.quadraticCurveTo(10, 8, 14, 14); c.quadraticCurveTo(12, 28, 22, 34); c.closePath(); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,240,220,0.7)'; c.lineWidth = 0.8; for (const [x, y] of [[8, 16], [7, 22], [9, 28], [11, 12]] as [number, number][]) { c.beginPath(); c.moveTo(x, y); c.lineTo(x - 2, y - 1.6); c.stroke(); }
+    c.fillStyle = f; c.strokeStyle = o; c.beginPath(); c.ellipse(24, 30, 7, 9, 0.1, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = dk; for (const y of [32, 35.4]) { c.beginPath(); c.ellipse(22, y, 5.6, 1, 0.1, 0, TAU); c.fill(); }
+    c.fillStyle = wh; for (const y of [33.7]) { c.beginPath(); c.ellipse(22, y, 5.4, 0.9, 0.1, 0, TAU); c.fill(); }
+    c.fillStyle = lt; c.beginPath(); c.ellipse(26, 28, 3.4, 6, 0.1, 0, TAU); c.fill();
+    c.fillStyle = f; c.strokeStyle = o; for (const x of [20, 28]) { c.beginPath(); c.ellipse(x, 39, 3.2, 1.6, 0, 0, TAU); c.fill(); c.stroke(); }
+    for (const x of [25, 30]) { c.beginPath(); c.ellipse(x, 25, 1.6, 2.6, 0.5, 0, TAU); c.fill(); c.stroke(); }
+    c.beginPath(); c.ellipse(27, 16, 6, 5.4, 0.3, 0, TAU); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(31, 13); c.quadraticCurveTo(38, 14, 39, 17); c.quadraticCurveTo(36, 19, 31, 19); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#2a1a14'; c.beginPath(); c.arc(39, 17, 1.1, 0, TAU); c.fill();
+    c.fillStyle = f; c.strokeStyle = o; for (const x of [23, 27]) { c.beginPath(); c.ellipse(x, 10.4, 1.6, 2.6, x < 25 ? -0.4 : 0.3, 0, TAU); c.fill(); c.stroke(); }
+    eye(30, 14.6);
+    c.strokeStyle = '#ff7aa0'; c.lineWidth = 0.9; c.beginPath(); c.moveTo(39.6, 17.6); c.quadraticCurveTo(42, 19, 43, 17.4); c.stroke();
+    c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(31, 18, 1, 0, TAU); c.fill();
+  } else {
+    // trundling on all fours, nose down, sniffing the grass
+    c.fillStyle = '#c8784a'; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.moveTo(14, 28); c.quadraticCurveTo(4, 22, 3, 12); c.quadraticCurveTo(7, 10, 9, 14); c.quadraticCurveTo(10, 22, 16, 25); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = f; c.strokeStyle = o; for (const x of [15, 20, 32, 37]) { c.beginPath(); c.roundRect(x - 1.8, 32, 3.6, 7.6, 1.4); c.fill(); c.stroke(); }
+    c.beginPath(); c.ellipse(26, 28, 14, 7.4, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = dk; for (const x of [14, 18.4, 22.8]) { c.beginPath(); c.ellipse(x, 26, 1.2, 5.6, 0, 0, TAU); c.fill(); }
+    c.fillStyle = wh; for (const x of [16.2, 20.6]) { c.beginPath(); c.ellipse(x, 26, 1, 5.2, 0, 0, TAU); c.fill(); }
+    c.fillStyle = lt; c.beginPath(); c.ellipse(28, 32, 8, 2.4, 0, 0, TAU); c.fill();
+    c.fillStyle = f; c.strokeStyle = o; c.beginPath(); c.ellipse(39, 25, 6, 5.2, 0.2, 0, TAU); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(43, 23); c.quadraticCurveTo(49, 26, 50, 30); c.quadraticCurveTo(46, 30, 42, 29); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#2a1a14'; c.beginPath(); c.arc(49.6, 30, 1.1, 0, TAU); c.fill();
+    c.fillStyle = f; c.strokeStyle = o; for (const x of [36, 39.6]) { c.beginPath(); c.ellipse(x, 19.6, 1.6, 2.6, x < 38 ? -0.4 : 0.3, 0, TAU); c.fill(); c.stroke(); }
+    eye(42, 23.6);
+    c.fillStyle = 'rgba(255,130,150,0.5)'; c.beginPath(); c.arc(42.4, 27.4, 1, 0, TAU); c.fill();
+  }
+}
+function seadragon(c: Ctx, twirl: boolean) {
+  const y1 = '#e8c040', g = '#8ab838', o = '#6a5a18', lf = '#a8d050';
+  // a little clump of red-brown seaweed just under the water
+  c.strokeStyle = '#a8503a'; c.lineWidth = 2; for (const [x, h, s] of [[6, 22, 2], [9, 16, -2], [38, 18, 2], [41, 24, -2]] as [number, number, number][]) { c.beginPath(); c.moveTo(x, 42); c.quadraticCurveTo(x + s * 2, 42 - h / 2, x + s, 42 - h); c.stroke(); }
+  const leaf = (x: number, y: number, a: number, s = 1) => { c.save(); c.translate(x, y); c.rotate(a); c.scale(s, s); c.fillStyle = lf; c.strokeStyle = '#5a8a20'; c.lineWidth = 0.6; c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(2, -3, 0, -6); c.quadraticCurveTo(-2, -3, 0, 0); c.fill(); c.stroke(); c.restore(); };
+  c.save(); c.translate(22, 26); if (twirl) c.rotate(-0.5);
+  // curly tail, plump curved body, leafy frills, long tube snout
+  c.strokeStyle = y1; c.lineWidth = 3; c.beginPath(); c.moveTo(1, 8); c.quadraticCurveTo(4, 14, 0, 16); c.arc(-1.4, 13.6, 2.4, 0.6, Math.PI * (twirl ? 2.2 : 1.8)); c.stroke();
+  c.strokeStyle = o; c.lineWidth = 0.6; c.beginPath(); c.moveTo(2.4, 8); c.quadraticCurveTo(5.4, 14, 1.4, 16.6); c.stroke();
+  c.fillStyle = y1; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.moveTo(-3, -6); c.quadraticCurveTo(-6, 2, 0, 9); c.quadraticCurveTo(5, 6, 4, -4); c.quadraticCurveTo(1, -9, -3, -6); c.closePath(); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(110,90,20,0.55)'; c.lineWidth = 0.6; for (const y of [-3, 0, 3, 6]) { c.beginPath(); c.moveTo(-3.6 + Math.abs(y) * 0.1, y); c.lineTo(3.4, y - 0.6); c.stroke(); }
+  for (const [x, y, a, s] of [[-5, -2, -1.8, 1.1], [-5, 4, -2.2, 1], [4, -2, 1.4, 1], [4, 5, 1.9, 0.9], [-1, -8, -0.6, 1], [2, 11, 2.6, 0.8], [3, 15, 2.2, 0.7]] as [number, number, number, number][]) leaf(x, y, a + (twirl ? 0.3 : 0), s);
+  c.fillStyle = y1; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.ellipse(1, -9.4, 4.4, 3.6, -0.2, 0, TAU); c.fill(); c.stroke();
+  c.beginPath(); c.moveTo(4, -11); c.lineTo(11, -10.6); c.lineTo(11.4, -8.4); c.lineTo(4, -7.6); c.closePath(); c.fill(); c.stroke();
+  leaf(0, -12.6, -0.3, 0.9); leaf(-3, -11, -1, 0.8);
+  c.fillStyle = g; c.beginPath(); c.arc(-1.6, -8, 1.4, 0, TAU); c.fill();
+  if (twirl) { c.strokeStyle = '#1a1a1a'; c.lineWidth = 0.9; c.beginPath(); c.arc(2, -10.2, 1.2, Math.PI + 0.3, TAU - 0.3); c.stroke(); }
+  else { c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(2.2, -10, 1.3, 0, TAU); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(2.6, -10.4, 0.45, 0, TAU); c.fill(); }
+  c.fillStyle = 'rgba(255,130,150,0.55)'; c.beginPath(); c.arc(2.6, -7.6, 0.9, 0, TAU); c.fill();
+  c.restore();
+  if (twirl) {
+    c.strokeStyle = 'rgba(255,255,255,0.85)'; c.lineWidth = 1; c.beginPath(); c.arc(22, 24, 15, -Math.PI * 0.2, Math.PI * 0.7); c.stroke();
+    c.fillStyle = 'rgba(200,235,255,0.9)'; for (const [x, y, r] of [[34, 10, 1.6], [37, 6, 1.1], [10, 12, 1.3], [30, 4, 1], [14, 6, 0.9]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); }
+  }
+  c.strokeStyle = 'rgba(200,235,255,0.75)'; c.lineWidth = 1; c.beginPath(); c.ellipse(22, 43, 19, 2.6, 0, 0, TAU); c.stroke();
+}
+function gibbon(c: Ctx, swing: boolean) {
+  const f = '#e8d8b8', o = '#8a7050', fc = '#3a2a20', lt = '#fff6e6';
+  c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(22, 64, 10, 2, 0, 0, TAU); c.fill();
+  // a little branch post: a wooden pole with a branch sticking out and a few leaves
+  c.fillStyle = '#8a5a30'; c.strokeStyle = '#4a2a14'; c.lineWidth = 1; c.beginPath(); c.roundRect(8, 16, 5, 48, 1.6); c.fill(); c.stroke();
+  c.beginPath(); c.moveTo(12, 20); c.lineTo(42, 17); c.lineTo(42, 20.4); c.lineTo(12, 24); c.closePath(); c.fill(); c.stroke();
+  c.fillStyle = '#5aa83a'; c.strokeStyle = '#2a6a1a'; c.lineWidth = 0.7; for (const [x, y, a] of [[42, 15.4, -0.4], [45, 18.6, 0.3], [6, 15, 0.5], [9, 12, -0.3]] as [number, number, number][]) { c.beginPath(); c.ellipse(x, y, 4, 2, a, 0, TAU); c.fill(); c.stroke(); }
+  const head = (x: number, y: number, happy: boolean) => {
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1;
+    c.beginPath(); for (let i = 0; i <= 20; i++) { const a = i * TAU / 20, r = 6.6 * (1 + (i % 2 ? 0.07 : 0)); const px = x + Math.cos(a) * r, py = y + Math.sin(a) * r * 0.95; if (i === 0) c.moveTo(px, py); else c.lineTo(px, py); } c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = fc; c.beginPath(); c.ellipse(x, y + 0.6, 4.4, 4, 0, 0, TAU); c.fill();
+    c.fillStyle = lt; c.beginPath(); c.ellipse(x, y + 2.6, 2.6, 1.6, 0, 0, TAU); c.fill();
+    if (happy) { c.strokeStyle = '#fff'; c.lineWidth = 0.9; for (const s of [-1, 1]) { c.beginPath(); c.arc(x + s * 1.8, y - 0.6, 1.1, Math.PI + 0.3, TAU - 0.3); c.stroke(); } c.fillStyle = '#ff8aa0'; c.beginPath(); c.ellipse(x, y + 3, 1.2, 1, 0, 0, TAU); c.fill(); }
+    else { c.fillStyle = '#fff'; for (const s of [-1, 1]) { c.beginPath(); c.arc(x + s * 1.8, y - 0.6, 1.3, 0, TAU); c.fill(); } c.fillStyle = '#1a1a1a'; for (const s of [-1, 1]) { c.beginPath(); c.arc(x + s * 1.8, y - 0.4, 0.8, 0, TAU); c.fill(); } c.strokeStyle = fc; c.lineWidth = 0.7; c.beginPath(); c.arc(x, y + 2.4, 1, 0.3, Math.PI - 0.3); c.stroke(); }
+    c.fillStyle = 'rgba(255,130,150,0.5)'; for (const s of [-1, 1]) { c.beginPath(); c.arc(x + s * 3.4, y + 2, 0.9, 0, TAU); c.fill(); }
+  };
+  const limb = (pts: [number, number][], w = 3) => { c.strokeStyle = o; c.lineWidth = w + 1.4; c.lineCap = 'round'; c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); c.strokeStyle = f; c.lineWidth = w; c.stroke(); c.lineCap = 'butt'; };
+  if (swing) {
+    // swinging out from the branch by one long arm, legs kicked out, other arm wide
+    limb([[34, 19], [36, 27], [33, 34]]);
+    limb([[30, 38], [22, 34], [16, 28]]);
+    limb([[34, 46], [40, 50], [45, 48]], 2.6); limb([[30, 46], [30, 53], [34, 56]], 2.6);
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(32, 42, 5.4, 7, -0.3, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = lt; c.beginPath(); c.ellipse(32.6, 43, 3, 4.6, -0.3, 0, TAU); c.fill();
+    head(29, 33, true);
+    c.fillStyle = fc; c.beginPath(); c.arc(34, 18.6, 1.8, 0, TAU); c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.85)'; c.lineWidth = 1; c.beginPath(); c.arc(34, 20, 26, Math.PI * 0.25, Math.PI * 0.7); c.stroke();
+  } else {
+    // hanging from the branch by both long arms, little legs tucked up
+    limb([[24, 19], [24, 27], [27, 33]]); limb([[34, 19], [34, 27], [31, 33]]);
+    limb([[27, 46], [25, 51], [28, 54]], 2.6); limb([[32, 46], [34, 51], [31, 54]], 2.6);
+    c.fillStyle = f; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(29.5, 41, 5.4, 7, 0, 0, TAU); c.fill(); c.stroke();
+    c.fillStyle = lt; c.beginPath(); c.ellipse(29.5, 42, 3, 4.6, 0, 0, TAU); c.fill();
+    head(29.5, 31, false);
+    c.fillStyle = fc; for (const x of [24, 34]) { c.beginPath(); c.arc(x, 18.6, 1.8, 0, TAU); c.fill(); }
+  }
+}
+function crane(c: Ctx, dance: boolean) {
+  const wh = '#fbfbf6', o = '#7a8090', bk = '#2a2a30', rd = '#e03030';
+  const snow = '#fbfdff', so = 'rgba(150,170,200,0.9)';
+  c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.8; c.beginPath(); c.moveTo(4, 58); c.quadraticCurveTo(25, 49, 46, 58); c.closePath(); c.fill(); c.stroke();
+  // long legs (one tucked up in the dance)
+  c.strokeStyle = '#5a5a60'; c.lineWidth = 1.8;
+  c.beginPath(); c.moveTo(22, 38); c.lineTo(21, 47); c.lineTo(21, 56); c.stroke();
+  if (dance) { c.beginPath(); c.moveTo(28, 38); c.lineTo(33, 44); c.lineTo(28, 48); c.stroke(); }
+  else { c.beginPath(); c.moveTo(27, 38); c.lineTo(28, 47); c.lineTo(28, 56); c.stroke(); }
+  c.lineWidth = 1; for (const [x, y] of (dance ? [[21, 56]] : [[21, 56], [28, 56]]) as [number, number][]) { c.beginPath(); c.moveTo(x - 3, y + 0.4); c.lineTo(x + 3, y + 0.4); c.stroke(); }
+  // wings: folded with black tail feathers, or spread out wide for the dance
+  if (dance) {
+    for (const s of [-1, 1]) {
+      c.fillStyle = wh; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.moveTo(25, 28); c.quadraticCurveTo(25 + s * 14, 12, 25 + s * 23, 14); c.lineTo(25 + s * 21, 20); c.quadraticCurveTo(25 + s * 12, 26, 25 + s * 4, 34); c.closePath(); c.fill(); c.stroke();
+      c.fillStyle = bk; c.beginPath(); c.moveTo(25 + s * 23, 14); c.lineTo(25 + s * 21, 20); c.lineTo(25 + s * 17, 21.6); c.lineTo(25 + s * 18, 15); c.closePath(); c.fill();
+    }
+  }
+  c.fillStyle = wh; c.strokeStyle = o; c.lineWidth = 1; c.beginPath(); c.ellipse(24, 31, 10, 8, 0, 0, TAU); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(170,180,200,0.7)'; c.lineWidth = 0.7; for (const [x, y] of [[18, 30], [21, 34], [27, 33]] as [number, number][]) { c.beginPath(); c.arc(x, y, 2.4, 0.2, Math.PI - 0.2); c.stroke(); }
+  if (!dance) { c.fillStyle = bk; c.beginPath(); c.moveTo(15, 28); c.quadraticCurveTo(9, 30, 10, 36); c.quadraticCurveTo(15, 35, 17, 33); c.closePath(); c.fill(); }
+  // black neck, white cheek, red cap, red scarf
+  c.fillStyle = bk; c.beginPath(); c.moveTo(28, 26); c.quadraticCurveTo(32, 18, 31, 10); c.lineTo(36, 10); c.quadraticCurveTo(37, 20, 33, 28); c.closePath(); c.fill();
+  c.fillStyle = wh; c.strokeStyle = o; c.lineWidth = 0.9; c.beginPath(); c.ellipse(34, 8, 5, 4.6, 0, 0, TAU); c.fill(); c.stroke();
+  c.fillStyle = bk; c.beginPath(); c.ellipse(36, 9.4, 3, 2.4, 0, 0, TAU); c.fill();
+  c.fillStyle = rd; c.beginPath(); c.ellipse(33.6, 4.4, 2.6, 1.6, 0, 0, TAU); c.fill();
+  c.fillStyle = '#c8b070'; c.strokeStyle = '#7a6a30'; c.lineWidth = 0.7;
+  if (dance) { c.beginPath(); c.moveTo(38, 7); c.lineTo(44, 4); c.lineTo(38.6, 8.4); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(38.6, 8.6); c.lineTo(44, 10); c.lineTo(38, 10); c.closePath(); c.fill(); c.stroke(); }
+  else { c.beginPath(); c.moveTo(38, 7.4); c.lineTo(45, 8.6); c.lineTo(38, 10); c.closePath(); c.fill(); c.stroke(); }
+  if (dance) { c.strokeStyle = '#fff'; c.lineWidth = 0.9; c.beginPath(); c.arc(35.6, 8.6, 1.1, Math.PI + 0.3, TAU - 0.3); c.stroke(); }
+  else { c.fillStyle = '#fff'; c.beginPath(); c.arc(35.8, 8.4, 1.2, 0, TAU); c.fill(); c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(36, 8.4, 0.8, 0, TAU); c.fill(); }
+  c.fillStyle = rd; c.strokeStyle = '#8a1a1a'; c.lineWidth = 0.8; c.beginPath(); c.roundRect(28.4, 19, 9, 3.6, 1.6); c.fill(); c.stroke();
+  c.beginPath(); c.roundRect(29, 21, 3.6, 8, 1.4); c.fill(); c.stroke();
+  c.fillStyle = '#fff'; for (const y of [24, 26.6]) { c.beginPath(); c.rect(29.4, y, 2.8, 0.8); c.fill(); }
+  if (dance) { c.fillStyle = snow; c.strokeStyle = so; c.lineWidth = 0.5; for (const [x, y, r] of [[6, 46, 1.4], [44, 48, 1.6], [10, 40, 1.1], [41, 40, 1.2]] as [number, number, number][]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.stroke(); } }
+}
 function woodpecker(c: Ctx, peck: boolean) {
   // a little birch post with the woodpecker clinging to its side
   c.fillStyle = 'rgba(40,50,30,0.2)'; c.beginPath(); c.ellipse(14, 57, 10, 2.5, 0, 0, TAU); c.fill();
@@ -5197,7 +5350,7 @@ function polarbear(c: Ctx, roll: boolean) {
 export class LittleLife {
   list: Critter[] = [];
   /** Test hooks. */
-  taps: Record<Kind, number> = { ladybug: 0, snail: 0, hen: 0, turtle: 0, goat: 0, sheep: 0, otter: 0, mole: 0, hedgehog: 0, mouse: 0, beaver: 0, fawn: 0, swan: 0, piglet: 0, bee: 0, heron: 0, fox: 0, pony: 0, kitten: 0, robin: 0, puffin: 0, puppy: 0, chipmunk: 0, bearcub: 0, raccoon: 0, seal: 0, calf: 0, hummer: 0, dolphin: 0, donkey: 0, tortoise: 0, caterpillar: 0, lamb: 0, gecko: 0, llama: 0, turkey: 0, peacock: 0, quail: 0, chick: 0, porcupine: 0, penguin: 0, armadillo: 0, kangaroo: 0, panda: 0, koala: 0, sloth: 0, capybara: 0, walrus: 0, elephant: 0, giraffe: 0, meerkat: 0, moose: 0, hippo: 0, zebra: 0, lemur: 0, polarbear: 0, skunk: 0, arcticfox: 0, rhino: 0, toucan: 0, platypus: 0, cardinal: 0, redpanda: 0, pelican: 0, wombat: 0, ermine: 0, woodpecker: 0, lioncub: 0, octopus: 0, snowleopard: 0, gator: 0, camel: 0, parrot: 0, husky: 0, seahorse: 0, ostrich: 0, gorilla: 0, yak: 0, bison: 0, tiger: 0, kiwi: 0, snowmonkey: 0, chameleon: 0, guineapig: 0, puffer: 0, pika: 0, quokka: 0, axolotl: 0, anteater: 0, lynx: 0, tapir: 0, hamster: 0, manatee: 0, wolfpup: 0, ferret: 0, whale: 0, pangolin: 0, ptarmigan: 0, okapi: 0, glider: 0, cheetah: 0, snowhare: 0, fennec: 0, owlet: 0, seaturtle: 0, muskox: 0, badger: 0, bat: 0, prairiedog: 0, bunting: 0, orangutan: 0, opossum: 0, kingfisher: 0, narwhal: 0, chinchilla: 0, warthog: 0, roadrunner: 0, lemming: 0, flamingo: 0, jellyfish: 0, cockatoo: 0, gosling: 0, dino: 0, koi: 0, bluebird: 0, yeti: 0, shark: 0, iguana: 0, stork: 0, mammoth: 0, rooster: 0, hyena: 0, dormouse: 0, harpseal: 0, grasshopper: 0, tarsier: 0, crayfish: 0, wolverine: 0, aardvark: 0, raven: 0, beluga: 0, elk: 0, kookaburra: 0, clam: 0, gazelle: 0, orca: 0, goldfinch: 0, manta: 0, hornbill: 0, marmot: 0, echidna: 0, lovebird: 0, loon: 0, stbernard: 0, clownfish: 0, emu: 0, kinkajou: 0, pallascat: 0 };
+  taps: Record<Kind, number> = { ladybug: 0, snail: 0, hen: 0, turtle: 0, goat: 0, sheep: 0, otter: 0, mole: 0, hedgehog: 0, mouse: 0, beaver: 0, fawn: 0, swan: 0, piglet: 0, bee: 0, heron: 0, fox: 0, pony: 0, kitten: 0, robin: 0, puffin: 0, puppy: 0, chipmunk: 0, bearcub: 0, raccoon: 0, seal: 0, calf: 0, hummer: 0, dolphin: 0, donkey: 0, tortoise: 0, caterpillar: 0, lamb: 0, gecko: 0, llama: 0, turkey: 0, peacock: 0, quail: 0, chick: 0, porcupine: 0, penguin: 0, armadillo: 0, kangaroo: 0, panda: 0, koala: 0, sloth: 0, capybara: 0, walrus: 0, elephant: 0, giraffe: 0, meerkat: 0, moose: 0, hippo: 0, zebra: 0, lemur: 0, polarbear: 0, skunk: 0, arcticfox: 0, rhino: 0, toucan: 0, platypus: 0, cardinal: 0, redpanda: 0, pelican: 0, wombat: 0, ermine: 0, woodpecker: 0, lioncub: 0, octopus: 0, snowleopard: 0, gator: 0, camel: 0, parrot: 0, husky: 0, seahorse: 0, ostrich: 0, gorilla: 0, yak: 0, bison: 0, tiger: 0, kiwi: 0, snowmonkey: 0, chameleon: 0, guineapig: 0, puffer: 0, pika: 0, quokka: 0, axolotl: 0, anteater: 0, lynx: 0, tapir: 0, hamster: 0, manatee: 0, wolfpup: 0, ferret: 0, whale: 0, pangolin: 0, ptarmigan: 0, okapi: 0, glider: 0, cheetah: 0, snowhare: 0, fennec: 0, owlet: 0, seaturtle: 0, muskox: 0, badger: 0, bat: 0, prairiedog: 0, bunting: 0, orangutan: 0, opossum: 0, kingfisher: 0, narwhal: 0, chinchilla: 0, warthog: 0, roadrunner: 0, lemming: 0, flamingo: 0, jellyfish: 0, cockatoo: 0, gosling: 0, dino: 0, koi: 0, bluebird: 0, yeti: 0, shark: 0, iguana: 0, stork: 0, mammoth: 0, rooster: 0, hyena: 0, dormouse: 0, harpseal: 0, grasshopper: 0, tarsier: 0, crayfish: 0, wolverine: 0, aardvark: 0, raven: 0, beluga: 0, elk: 0, kookaburra: 0, clam: 0, gazelle: 0, orca: 0, goldfinch: 0, manta: 0, hornbill: 0, marmot: 0, echidna: 0, lovebird: 0, loon: 0, stbernard: 0, clownfish: 0, emu: 0, kinkajou: 0, pallascat: 0, numbat: 0, seadragon: 0, gibbon: 0, crane: 0 };
   constructor(private w: WorldScene) {
     for (const [key, kind, draw] of TEX) if (!w.textures.exists(key)) canvasTex(w, key, LIFE[kind].tw, LIFE[kind].th, draw, S, true);
     const busy: number[][] = [...w.interactables.map((it) => [it.x, it.y]), ...w.tappables.map((t) => [t.x(), t.y()])];
@@ -5731,6 +5884,20 @@ export class LittleLife {
     pick('kinkajou', [...along(PATH_GROVE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_FOREST, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_RIVERSIDE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_RIVER_W, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_LAKE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_ORCHARD, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_MEADOW, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_SHORE_S, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_HILLS, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_ORCHARD_S, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_MEADOW_HILLS, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_HILLS_BAY, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_BAY, sides([240, 360, 480, 600, 720]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && land(x, y - 70) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && !onBridge(x, y) && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 220) && [...this.of('raven'), ...this.of('hornbill'), ...this.of('kookaburra'), ...this.of('lovebird')].every((t) => Math.hypot(t.hx - x, t.hy - y) > 320) && roomy(x, y, 210), 90, 300);
     // 258: a Pallas's cat kitten on its snow bump by the hills, forest, orchard or lake paths, clear of the other snow friends (only out in snowy themes).
     pick('pallascat', [...along(PATH_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_FOREST, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_ORCHARD, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_LAKE, sides([300, 420, 540, 660]), 0), ...along(PATH_MEADOW_HILLS, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVERSIDE, sides([300, 420, 540, 660]), 0), ...along(PATH_HILLS_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_GROVE, sides([300, 420, 540, 660]), 0), ...along(PATH_SHORE_S, sides([300, 420, 540, 660]), 0), ...along(PATH_MEADOW, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVER_W, sides([300, 420, 540, 660]), 0), ...along(PATH_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_ORCHARD_S, sides([300, 420, 540, 660]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && land(x, y) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && !onBridge(x, y) && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 220) && roomy(x, y, 210), 90, 300);
+    // 260: a leafy sea dragon by its seaweed in the Seashell Bay water, clear of the other sea friends (all themes: the bay never freezes).
+    {
+      const wetC = [...this.of('turtle'), ...this.of('seal'), ...this.of('dolphin'), ...this.of('octopus'), ...this.of('seahorse'), ...this.of('puffer'), ...this.of('manatee'), ...this.of('whale'), ...this.of('narwhal'), ...this.of('flamingo'), ...this.of('jellyfish'), ...this.of('pelican'), ...this.of('shark'), ...this.of('beluga'), ...this.of('orca'), ...this.of('manta'), ...this.of('clownfish')];
+      const sd2: [number, number][] = [];
+      for (const k of [0.6, 0.5, 0.7, 0.4, 0.65, 0.55, 0.45, 0.75, 0.35, 0.3, 0.8, 0.25]) for (let i = 0; i < 36; i++) { const a = Math.PI / 9 + i * Math.PI / 18; sd2.push([BAY.x + Math.cos(a) * BAY.rx * k, BAY.y + Math.sin(a) * BAY.ry * k]); }
+      for (let gy = BAY.y - BAY.ry + 30; gy <= BAY.y + BAY.ry; gy += 40) for (let gx = BAY.x - BAY.rx + 30; gx <= BAY.x + BAY.rx; gx += 40) sd2.push([gx, gy]);
+      pick('seadragon', sd2, (x, y) => lakeValue(x, y) < 0.8 && lakeValue(x + 50, y) < 0.9 && lakeValue(x - 50, y) < 0.9 && wetC.every((t) => Math.hypot(t.hx - x, t.hy - y) > 205) && noPuzzle(x, y) && roomy(x, y, 205), 120, 300);
+    }
+    // 259: a baby numbat on the open grass (meadow, hills or orchard lawns), well off the dirt and clear of the trees.
+    pick('numbat', [...along(PATH_MEADOW, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_MEADOW_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_HILLS_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_ORCHARD_S, sides([300, 420, 540, 660]), 0), ...along(PATH_SHORE_S, sides([300, 420, 540, 660]), 0), ...along(PATH_ORCHARD, sides([300, 420, 540, 660]), 0), ...along(PATH_GROVE, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVERSIDE, sides([300, 420, 540, 660]), 0), ...along(PATH_LAKE, sides([300, 420, 540, 660]), 0), ...along(PATH_FOREST, sides([300, 420, 540, 660]), 0), ...along(PATH_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVER_W, sides([300, 420, 540, 660]), 0)], (x, y) => offPath(x, y) && [[-50, 0], [50, 0]].every(([ox]) => offPath(x + ox, y)) && clearOfTrees(x, y) && open(x, y) && land(x, y - 70) && land(x + 40, y - 30) && land(x - 40, y - 30) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 80 && !onBridge(x, y) && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 240) && roomy(x, y, 220), 100, 300);
+    // 261: a baby gibbon on its branch post by a path, clear of the puzzles, the stepping stones and the other perched friends.
+    pick('gibbon', [...along(PATH_GROVE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_FOREST, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_RIVERSIDE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_RIVER_W, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_LAKE, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_ORCHARD, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_MEADOW, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_SHORE_S, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_HILLS, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_ORCHARD_S, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_MEADOW_HILLS, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_HILLS_BAY, sides([240, 360, 480, 600, 720]), 0), ...along(PATH_BAY, sides([240, 360, 480, 600, 720]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && land(x, y - 70) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && !onBridge(x, y) && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 220) && [...this.of('raven'), ...this.of('hornbill'), ...this.of('kookaburra'), ...this.of('lovebird'), ...this.of('kinkajou')].every((t) => Math.hypot(t.hx - x, t.hy - y) > 320) && roomy(x, y, 210), 90, 300);
+    // 262: a red-crowned crane chick on its snow bump by the paths, clear of the other snow friends (only out in snowy themes).
+    pick('crane', [...along(PATH_HILLS, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_FOREST, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_ORCHARD, sides([300, 420, 540, 660, 780]), 0), ...along(PATH_LAKE, sides([300, 420, 540, 660]), 0), ...along(PATH_MEADOW_HILLS, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVERSIDE, sides([300, 420, 540, 660]), 0), ...along(PATH_HILLS_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_GROVE, sides([300, 420, 540, 660]), 0), ...along(PATH_SHORE_S, sides([300, 420, 540, 660]), 0), ...along(PATH_MEADOW, sides([300, 420, 540, 660]), 0), ...along(PATH_RIVER_W, sides([300, 420, 540, 660]), 0), ...along(PATH_BAY, sides([300, 420, 540, 660]), 0), ...along(PATH_ORCHARD_S, sides([300, 420, 540, 660]), 0)], (x, y) => offPath(x, y) && clearOfTrees(x, y) && open(x, y) && land(x, y) && land(x, y - 70) && lakeValue(x, y) > 1.2 && rv(x, y) > RIVER_HALF + 60 && !onBridge(x, y) && noPuzzle(x, y) && [...PSTONES, PSTONE_SIGN, PSTONE_CHEST].every((q) => Math.hypot(q.x - x, q.y - y) > 220) && this.of('pallascat').every((t) => Math.hypot(t.hx - x, t.hy - y) > 400) && roomy(x, y, 210), 90, 300);
     const onTheme = () => this.retheme();
     themeEvents.on('change', onTheme);
     w.events.once('shutdown', () => themeEvents.off('change', onTheme));
@@ -5740,7 +5907,7 @@ export class LittleLife {
   private add(kind: Kind, x: number, y: number) {
     const w = this.w, key = KEY[kind][0], i = this.list.filter((c) => c.kind === kind).length;
     const base = LIFE[kind].size / (frameScale[key] ?? S);
-    const shadow = w.add.ellipse(x, y, LIFE[kind].tw * 0.8, 7, 0x2a3a1a, kind === 'turtle' || kind === 'otter' || kind === 'swan' || kind === 'seal' || kind === 'dolphin' || kind === 'octopus' || kind === 'gator' || kind === 'seahorse' || kind === 'snowmonkey' || kind === 'puffer' || kind === 'axolotl' || kind === 'manatee' || kind === 'whale' || kind === 'kingfisher' || kind === 'narwhal' || kind === 'flamingo' || kind === 'jellyfish' || kind === 'koi' || kind === 'shark' || kind === 'crayfish' || kind === 'beluga' || kind === 'clam' || kind === 'orca' || kind === 'manta' || kind === 'loon' || kind === 'clownfish' ? 0 : 0.16).setDepth(y - 2).setVisible(false);
+    const shadow = w.add.ellipse(x, y, LIFE[kind].tw * 0.8, 7, 0x2a3a1a, kind === 'turtle' || kind === 'otter' || kind === 'swan' || kind === 'seal' || kind === 'dolphin' || kind === 'octopus' || kind === 'gator' || kind === 'seahorse' || kind === 'snowmonkey' || kind === 'puffer' || kind === 'axolotl' || kind === 'manatee' || kind === 'whale' || kind === 'kingfisher' || kind === 'narwhal' || kind === 'flamingo' || kind === 'jellyfish' || kind === 'koi' || kind === 'shark' || kind === 'crayfish' || kind === 'beluga' || kind === 'clam' || kind === 'orca' || kind === 'manta' || kind === 'loon' || kind === 'clownfish' || kind === 'seadragon' ? 0 : 0.16).setDepth(y - 2).setVisible(false);
     const img = w.add.image(x, y, key).setOrigin(0.5, 0.9).setScale(base).setFlipX(i % 2 === 1).setDepth(y).setVisible(false);
     const c: Critter = { kind, img, shadow, hx: x, hy: y, x, y, base, ph: i * 1.7 + x * 0.001, t: 0, on: false, i };
     this.list.push(c);
@@ -5910,6 +6077,10 @@ export class LittleLife {
       case 'emu': sfx.emuDrum(); w.burst(c.x, c.y - 10, 0xe8dcb8, 7, 'spark'); break;
       case 'kinkajou': sfx.kinkajouSqueak(); w.burst(c.x + 10, c.y - 70, 0xffd070, 5, 'spark'); break;
       case 'pallascat': sfx.pallasPurr(); w.burst(c.x, c.y - 40, 0xf4f8ff, 12, 'spark'); break;
+      case 'numbat': sfx.numbatSniff(); w.burst(c.x, c.y - 40, 0xffd8a0, 6, 'spark'); break;
+      case 'seadragon': sfx.seadragonChime(); sfx.splash(false); break; // bubbles fly as it twirls
+      case 'gibbon': sfx.gibbonWhoop(); w.burst(c.x + 10, c.y - 70, 0xfff0c0, 6, 'spark'); break;
+      case 'crane': sfx.craneTrumpet(); w.burst(c.x, c.y - 50, 0xf4f8ff, 12, 'spark'); break;
       case 'snowleopard': sfx.leopardMew(); w.burst(c.x, c.y - 10, 0xf4f8ff, 10, 'spark'); break;
       case 'arcticfox': sfx.arcticYip(); c.img.setTexture(KEY.arcticfox[0]); break; // jumps first, dives on landing
       case 'moose': sfx.mooseBellow(); w.burst(c.x + (c.img.flipX ? -20 : 20), c.y - 70, 0xe8f4ff, 10, 'spark'); break;
@@ -6610,6 +6781,22 @@ export class LittleLife {
         case 'pallascat':
           if (c.t > 0) { if (p < 0.82) { const q = p / 0.82; c.img.setTexture(q > 0.08 ? KEY.pallascat[1] : KEY.pallascat[0]); sx = 1 + Math.sin(Math.min(1, q * 3) * Math.PI / 2) * 0.05; sy = sx + Math.sin(q * Math.PI * 10) * 0.01; if (!c.spl && p > 0.25) { c.spl = true; this.w.burst(c.hx, c.hy - 40, 0xffffff, 10, 'spark'); } } else c.img.setTexture(KEY.pallascat[0]); }
           else { const blink = Math.max(0, Math.sin(now * 0.5 + c.ph)) ** 10; sy = 1 + Math.sin(now * 0.9 + c.ph) * 0.02; rot = Math.sin(now * 0.4 + c.ph) * 0.015 + blink * 0.02; }
+          break;
+        case 'numbat':
+          if (c.t > 0) { if (p < 0.82) { const q = p / 0.82; c.img.setTexture(q > 0.06 ? KEY.numbat[1] : KEY.numbat[0]); lift = Math.sin(Math.min(1, q * 4) * Math.PI / 2) * 2; rot = Math.sin(q * Math.PI * 6) * 0.04; sy = 1 + Math.sin(q * Math.PI * 8) * 0.015; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx, c.hy - 40, 0xffd8a0, 5, 'spark'); } } else c.img.setTexture(KEY.numbat[0]); }
+          else { dx = Math.sin(now * 0.14 + c.ph) * 20; const sniff = Math.max(0, Math.sin(now * 0.9 + c.ph)) ** 6; rot = sniff * 0.04 + Math.sin(now * 2.4 + c.ph) * 0.01; lift = Math.abs(Math.sin(now * 3 + c.ph)) * 0.8 * Math.abs(Math.cos(now * 0.14 + c.ph)); c.img.setFlipX(Math.cos(now * 0.14 + c.ph) < 0); }
+          break;
+        case 'seadragon':
+          if (c.t > 0) { if (p < 0.8) { const q = p / 0.8; c.img.setTexture(q > 0.05 && q < 0.92 ? KEY.seadragon[1] : KEY.seadragon[0]); rot = q < 0.92 ? Math.sin(q / 0.92 * Math.PI / 2) ** 2 * Math.PI * 2 : 0; lift = Math.sin(q * Math.PI) * 8; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx, c.hy - 30, 0xc8f0ff, 10, 'spark'); } } else c.img.setTexture(KEY.seadragon[0]); }
+          else { lift = Math.sin(now * 1.1 + c.ph) * 1.6; dx = Math.sin(now * 0.4 + c.ph) * 3; rot = Math.sin(now * 0.8 + c.ph) * 0.05; }
+          break;
+        case 'gibbon':
+          if (c.t > 0) { if (p < 0.82) { const q = p / 0.82; c.img.setTexture(q > 0.06 && q < 0.92 ? KEY.gibbon[1] : KEY.gibbon[0]); rot = q > 0.06 && q < 0.92 ? Math.sin(q * Math.PI * 4) * 0.08 : 0; if (!c.spl && p > 0.35) { c.spl = true; this.w.burst(c.hx + 10, c.hy - 70, 0xfff0c0, 5, 'spark'); } } else c.img.setTexture(KEY.gibbon[0]); }
+          else { rot = Math.sin(now * 0.9 + c.ph) * 0.02; sy = 1 + Math.sin(now * 1.1 + c.ph) * 0.012; }
+          break;
+        case 'crane':
+          if (c.t > 0) { if (p < 0.82) { const q = p / 0.82; c.img.setTexture(q > 0.06 ? KEY.crane[1] : KEY.crane[0]); lift = Math.abs(Math.sin(q * Math.PI * 4)) * 7; rot = Math.sin(q * Math.PI * 4) * 0.05; c.img.setFlipX(Math.floor(q * 4) % 2 === 1); if (!c.spl && p > 0.25) { c.spl = true; this.w.burst(c.hx, c.hy - 50, 0xffffff, 10, 'spark'); } } else c.img.setTexture(KEY.crane[0]); }
+          else { const bob = Math.max(0, Math.sin(now * 0.6 + c.ph)) ** 8; rot = bob * 0.04 + Math.sin(now * 0.4 + c.ph) * 0.01; sy = 1 + Math.sin(now * 1.0 + c.ph) * 0.012; }
           break;
         case 'caterpillar':
           if (c.t > 0) { c.img.setTexture(p < 0.85 && Math.floor(p * 8) % 2 === 0 ? KEY.caterpillar[1] : KEY.caterpillar[0]); dx = Math.sin(p * Math.PI) * 14 * (c.img.flipX ? -1 : 1); sx = 1 + Math.sin(p * Math.PI * 8) * 0.05; }

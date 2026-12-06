@@ -1666,6 +1666,34 @@ class Synth {
     this.voice(880, 1.15, 0.01, 0.14, 'sine', 0.02);
   }
 
+  /** 259: a baby numbat's snuffly little sniff-sniff + a tiny squeak. */
+  numbatSniff() {
+    if (!this.ready) return;
+    [0, 0.14, 0.28].forEach((t) => this.noiseBurst(0.07, 2400, 1.4, 0.03, 'bandpass', t, 0.2));
+    this.voice(1500, 0.5, 0.012, 0.09, 'triangle', 0.004); this.voice(1900, 0.6, 0.012, 0.1, 'triangle', 0.004);
+  }
+
+  /** 260: a leafy sea dragon's soft bubbly twirl chime. */
+  seadragonChime() {
+    if (!this.ready) return;
+    [[660, 0], [880, 0.12], [1100, 0.24], [1320, 0.36], [990, 0.52]].forEach(([f, t]) => this.voice(f, t, 0.012, 0.18, 'sine', 0.01));
+    this.noiseBurst(0.35, 900, 1.2, 0.018, 'bandpass', 0.05, -0.4);
+  }
+
+  /** 261: a baby gibbon's rising "whoop-whoop!" + a swishy swing. */
+  gibbonWhoop() {
+    if (!this.ready) return;
+    [0, 0.28].forEach((t, i) => { this.voice(600 + i * 120, t, 0.016, 0.08, 'sine', 0.01); this.voice(900 + i * 160, t + 0.08, 0.016, 0.12, 'sine', 0.01); });
+    this.noiseBurst(0.3, 1400, 0.8, 0.022, 'highpass', 0.6, 0.3);
+  }
+
+  /** 262: a crane chick's little trumpety "koo-roo!" + snowy stomps. */
+  craneTrumpet() {
+    if (!this.ready) return;
+    [[740, 0], [990, 0.16], [880, 0.4], [1180, 0.56]].forEach(([f, t]) => this.voice(f, t, 0.014, 0.12, 'square', 0.008));
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.05, 3000, 1, 0.02, 'highpass', 0.8 + i * 0.15, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
