@@ -1694,6 +1694,34 @@ class Synth {
     for (let i = 0; i < 4; i++) this.noiseBurst(0.05, 3000, 1, 0.02, 'highpass', 0.8 + i * 0.15, 0);
   }
 
+  /** 263: a baby jerboa's squeaky "peep!" with a boingy hop on each bounce. */
+  jerboaPeep() {
+    if (!this.ready) return;
+    [0, 0.3, 0.6].forEach((t, i) => { this.voice(300 + i * 40, t, 0.02, 0.1, 'sine', 0.005); this.voice(600 + i * 80, t + 0.03, 0.012, 0.08, 'sine', 0.005); });
+    this.voice(2600, 0.12, 0.012, 0.06, 'triangle', 0.004); this.voice(2900, 0.72, 0.012, 0.07, 'triangle', 0.004);
+  }
+
+  /** 264: a baby nautilus's bubbly backward "whoosh" + a twinkly little spin. */
+  nautilusWhoosh() {
+    if (!this.ready) return;
+    this.noiseBurst(0.4, 700, 0.9, 0.035, 'bandpass', 0, 1.2);
+    [[800, 0.3], [1000, 0.4], [1200, 0.5]].forEach(([f, t]) => this.voice(f, t, 0.012, 0.08, 'sine', 0.005));
+  }
+
+  /** 265: a baby tamarin's quick twittery chatter + a little "wheee". */
+  tamarinChatter() {
+    if (!this.ready) return;
+    for (let i = 0; i < 6; i++) this.voice(2000 + (i % 2) * 400, i * 0.07, 0.012, 0.05, 'triangle', 0.004);
+    this.voice(1400, 0.5, 0.014, 0.25, 'sine', 0.02); this.voice(2100, 0.6, 0.01, 0.2, 'sine', 0.02);
+  }
+
+  /** 266: a baby ibex's tiny wobbly "meh-eh-eh!" bleat + a crunchy snow landing. */
+  ibexBleat() {
+    if (!this.ready) return;
+    this.noiseBurst(0.08, 2600, 1, 0.03, 'highpass', 0.28, 0);
+    for (let i = 0; i < 5; i++) this.voice(520 + (i % 2) * 40, 0.4 + i * 0.06, 0.016, 0.07, 'sawtooth', 0.01);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
