@@ -6787,7 +6787,7 @@ export class LittleLife {
           else { dx = Math.sin(now * 0.14 + c.ph) * 20; const sniff = Math.max(0, Math.sin(now * 0.9 + c.ph)) ** 6; rot = sniff * 0.04 + Math.sin(now * 2.4 + c.ph) * 0.01; lift = Math.abs(Math.sin(now * 3 + c.ph)) * 0.8 * Math.abs(Math.cos(now * 0.14 + c.ph)); c.img.setFlipX(Math.cos(now * 0.14 + c.ph) < 0); }
           break;
         case 'seadragon':
-          if (c.t > 0) { if (p < 0.8) { const q = p / 0.8; c.img.setTexture(q > 0.05 && q < 0.92 ? KEY.seadragon[1] : KEY.seadragon[0]); rot = q < 0.92 ? Math.sin(q / 0.92 * Math.PI / 2) ** 2 * Math.PI * 2 : 0; lift = Math.sin(q * Math.PI) * 8; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx, c.hy - 30, 0xc8f0ff, 10, 'spark'); } } else c.img.setTexture(KEY.seadragon[0]); }
+          if (c.t > 0) { if (p < 0.8) { const q = p / 0.8; c.img.setTexture(q > 0.05 && q < 0.92 ? KEY.seadragon[1] : KEY.seadragon[0]); rot = Math.sin(q * Math.PI * 3) * 0.16; dx = Math.sin(q * Math.PI * 2) * 6; lift = Math.sin(q * Math.PI) * 8; if (!c.spl && p > 0.3) { c.spl = true; this.w.burst(c.hx, c.hy - 30, 0xc8f0ff, 10, 'spark'); } } else c.img.setTexture(KEY.seadragon[0]); }
           else { lift = Math.sin(now * 1.1 + c.ph) * 1.6; dx = Math.sin(now * 0.4 + c.ph) * 3; rot = Math.sin(now * 0.8 + c.ph) * 0.05; }
           break;
         case 'gibbon':
