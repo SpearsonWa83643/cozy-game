@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-12-05 1:16 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-12-06 12:40 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -454,6 +454,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 256 | Baby emu: a fluffy striped baby emu on the open grass, off the dirt paths; tap = it fluffs up and does a happy little stompy dance + a drummy "boom-boom" + sparkles; hidden in snowy themes | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
 | 257 | Baby kinkajou on a branch: a honey-gold baby kinkajou on a little branch post by a path; tap = it hangs upside down by its tail and swings + squeaky chirps + sparkles; all themes | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
 | 258 | Pallas's cat kitten in a scarf: a round fluffy gray kitten with a red scarf that only comes out in snowy themes; tap = it puffs up its fur extra-fluffy, makes a silly face, then purrs + snow sparkles | Done/Live 9ab847f (bundle index-BsCQCw2I.js) | 2026-12-05 | 0.25 |
+
+## Self-added polish (2026-12-06; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 259 | Baby numbat: a little striped red-brown numbat with a bushy tail on the open grass, off the dirt paths; tap = it pops up tall on its back legs, fluffs its bushy tail and sniffs for ants + a snuffly squeak + sparkles; hidden in snowy themes | In progress (little life 41) | 2026-12-06 | 0.25 |
+| 260 | Leafy sea dragon in Seashell Bay: a tiny yellow-green sea dragon with leafy frills, bobbing by some seaweed; tap = it twirls round in a happy spin + bubbles + a soft bubbly chime; all themes (the bay never freezes) | In progress (little life 41) | 2026-12-06 | 0.25 |
+| 261 | Baby gibbon on a branch post: a fluffy cream baby gibbon with long arms on a little branch post by a path; tap = it swings all the way round the branch by one arm + a happy "whoop-whoop!" + sparkles; all themes | In progress (little life 41) | 2026-12-06 | 0.25 |
+| 262 | Baby crane in a red scarf: a fluffy red-crowned crane chick that only comes out in snowy themes; tap = it spreads its wings and does a hoppy snow dance + a trumpety little call + snow sparkles | In progress (little life 41) | 2026-12-06 | 0.25 |
+| 263 | Baby jerboa: a tiny sandy jerboa with big ears and a long tufted tail on the open grass, off the dirt paths; tap = it does a big boing-boing kangaroo hop + a squeaky "peep" + sparkles; hidden in snowy themes | Planned (little life 42) | 2026-12-06 | 0.25 |
+| 264 | Baby nautilus in Seashell Bay: a little stripy-shelled nautilus bobbing in the water; tap = it jets backward with a whoosh and spins its shell + bubbles; all themes (the bay never freezes) | Planned (little life 42) | 2026-12-06 | 0.25 |
+| 265 | Baby tamarin on a stump: a golden lion tamarin with a fluffy orange mane on a little stump by a path; tap = it does a little backflip and chatters + sparkles; all themes | Planned (little life 42) | 2026-12-06 | 0.25 |
+| 266 | Baby ibex in a red scarf: a little ibex kid with tiny curved horns that only comes out in snowy themes, on a snowy rock; tap = it hops up on top of its rock and bleats + snow sparkles | Planned (little life 42) | 2026-12-06 | 0.25 |
 
 ## Recently done
 
