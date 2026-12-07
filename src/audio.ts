@@ -1751,6 +1751,34 @@ class Synth {
     this.voice(523, 0.55, 0.04, 0.35, 'sine', 0.01); this.voice(659, 0.6, 0.04, 0.3, 'sine', 0.01);
   }
 
+  /** 271: a baby bilby's soft little squeak + a twirly "whee" as it hop-spins. */
+  bilbySqueak() {
+    if (!this.ready) return;
+    this.voice(1900, 0, 0.012, 0.06, 'triangle', 0.004); this.voice(2200, 0.08, 0.012, 0.06, 'triangle', 0.004);
+    [700, 900, 1100, 1300, 1500].forEach((f, i) => this.voice(f, 0.2 + i * 0.05, 0.012, 0.07, 'sine', 0.005));
+  }
+
+  /** 272: a baby angelfish's bubbly chime + a soft "pop" for its heart bubble. */
+  angelfishChime() {
+    if (!this.ready) return;
+    [1046, 1318, 1568].forEach((f, i) => this.voice(f, i * 0.1, 0.014, 0.3, 'sine', 0.01));
+    this.voice(600, 0.45, 0.02, 0.06, 'sine', 0.003); this.voice(1200, 0.47, 0.012, 0.05, 'sine', 0.003);
+  }
+
+  /** 273: a canary's trilly little song. */
+  canarySong() {
+    if (!this.ready) return;
+    for (let i = 0; i < 10; i++) this.voice(2600 + (i % 2) * 300, i * 0.05, 0.01, 0.045, 'sine', 0.003);
+    [3100, 3500, 2900, 3700].forEach((f, i) => this.voice(f, 0.6 + i * 0.12, 0.012, 0.1, 'sine', 0.005));
+  }
+
+  /** 274: a Samoyed puppy's crunchy snow-wiggle + a happy little "arf!". */
+  samoyedArf() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.08, 2600, 1, 0.025, 'highpass', i * 0.14, 0);
+    this.voice(620, 0.6, 0.03, 0.08, 'sawtooth', 0.006); this.voice(820, 0.62, 0.02, 0.06, 'square', 0.006); this.voice(520, 0.68, 0.02, 0.06, 'sine', 0.004);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
