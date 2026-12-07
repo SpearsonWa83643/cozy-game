@@ -468,6 +468,19 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 265 | Baby tamarin on a stump: a golden lion tamarin with a fluffy orange mane on a little stump by a path; tap = it does a little backflip and chatters + sparkles; all themes | Done/Live 6aa78de (bundle index-SqgE54S0.js) | 2026-12-06 | 0.25 |
 | 266 | Baby ibex in a red scarf: a little ibex kid with tiny curved horns that only comes out in snowy themes, on a snowy rock; tap = it hops up on top of its rock and bleats + snow sparkles | Done/Live 6aa78de (bundle index-SqgE54S0.js) | 2026-12-06 | 0.25 |
 
+## Self-added polish (2026-12-07; backlog empty; no Walker decision or spending needed)
+
+| Order | Task | Status | ETA live | Estimate (dev days) |
+|---|---|---|---|---|
+| 267 | Baby mongoose: a little stripy grey-brown mongoose on the open grass, off the dirt paths; tap = it pops up tall on its back legs to look around and does a little drum-roll chitter + sparkles; hidden in snowy themes | In progress (wip/polish-267-270) | 2026-12-07 | 0.25 |
+| 268 | Baby cuttlefish in Seashell Bay: a tiny round cuttlefish with wiggly fins bobbing in the water; tap = it flashes rainbow colors and squirts a puff of bubbles + a sparkly bloop; all themes (the bay never freezes) | In progress (wip/polish-267-270) | 2026-12-07 | 0.25 |
+| 269 | Baby coati on a stump: a ring-tailed coati with a long wiggly nose on a little stump by a path; tap = it stands up and waves its tall stripy tail + a chittery squeak + sparkles; all themes | In progress (wip/polish-267-270) | 2026-12-07 | 0.25 |
+| 270 | Baby reindeer in a red scarf: a little reindeer calf with a jingle bell that only comes out in snowy themes; tap = its nose lights up glowing red and its bell jingles + snow sparkles | In progress (wip/polish-267-270) | 2026-12-07 | 0.25 |
+| 271 | Baby bilby: a little blue-grey bilby with giant bunny ears on the open grass, off the dirt paths; tap = it wiggles its big ears and does a happy hop-spin + a soft squeak + sparkles; hidden in snowy themes | Planned (after 267-270) | 2026-12-07 | 0.25 |
+| 272 | Baby angelfish in Seashell Bay: a yellow-and-blue striped angelfish; tap = it swims a happy loop and blows a heart bubble + a bubbly chime; all themes (the bay never freezes) | Planned (after 267-270) | 2026-12-07 | 0.25 |
+| 273 | Canary on a perch: a little yellow canary on a short perch post by a path; tap = it puffs up and sings a trilly song with music notes floating up + sparkles; all themes | Planned (after 267-270) | 2026-12-07 | 0.25 |
+| 274 | Samoyed puppy in a red hat: a fluffy white smiley puppy that only comes out in snowy themes; tap = it flops on its back and wiggles in the snow, then hops up with a happy "arf!" + snow sparkles | Planned (after 267-270) | 2026-12-07 | 0.25 |
+
 ## Recently done
 
 - 21: Real-iPad FPS check and tuning. Done 2026-10-27, Walker said the playtest went OK.
