@@ -1722,6 +1722,35 @@ class Synth {
     for (let i = 0; i < 5; i++) this.voice(520 + (i % 2) * 40, 0.4 + i * 0.06, 0.016, 0.07, 'sawtooth', 0.01);
   }
 
+  /** 267: a baby mongoose's quick drum-roll chitter as it pops up tall to look around. */
+  mongooseChitter() {
+    if (!this.ready) return;
+    for (let i = 0; i < 8; i++) this.voice(1500 + (i % 3) * 180, i * 0.045, 0.006, 0.035, 'square', 0.003);
+    this.voice(900, 0.42, 0.012, 0.12, 'sine', 0.01); this.voice(1300, 0.5, 0.012, 0.1, 'sine', 0.01);
+  }
+
+  /** 268: a baby cuttlefish's sparkly "bloop" + a fizzy little puff of bubbles as it flashes rainbow. */
+  cuttlefishBloop() {
+    if (!this.ready) return;
+    this.voice(420, 0, 0.01, 0.12, 'sine', 0.02); this.voice(760, 0.08, 0.01, 0.1, 'sine', 0.02);
+    [1600, 1900, 2300, 2700].forEach((f, i) => this.voice(f, 0.2 + i * 0.07, 0.008, 0.08, 'triangle', 0.004));
+    this.noiseBurst(0.25, 1800, 0.7, 0.02, 'bandpass', 0.15, 1.5);
+  }
+
+  /** 269: a baby coati's chittery little squeak as it stands up and waves its stripy tail. */
+  coatiSqueak() {
+    if (!this.ready) return;
+    [0, 0.12, 0.24].forEach((t, i) => this.voice(1700 + i * 220, t, 0.008, 0.07, 'triangle', 0.006));
+    this.voice(2400, 0.4, 0.01, 0.16, 'sine', 0.03); this.voice(1800, 0.55, 0.01, 0.12, 'sine', 0.02);
+  }
+
+  /** 270: a baby reindeer's jingly bell + a warm little "hum" as its nose glows. */
+  reindeerJingle() {
+    if (!this.ready) return;
+    for (let i = 0; i < 6; i++) { this.voice(2640 + (i % 2) * 330, i * 0.08, 0.004, 0.18, 'triangle', 0.003); this.voice(5280 + (i % 2) * 400, i * 0.08, 0.003, 0.08, 'sine', 0.002); }
+    this.voice(523, 0.55, 0.04, 0.35, 'sine', 0.01); this.voice(659, 0.6, 0.04, 0.3, 'sine', 0.01);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
