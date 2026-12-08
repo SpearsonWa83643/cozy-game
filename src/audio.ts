@@ -1779,6 +1779,34 @@ class Synth {
     this.voice(620, 0.6, 0.03, 0.08, 'sawtooth', 0.006); this.voice(820, 0.62, 0.02, 0.06, 'square', 0.006); this.voice(520, 0.68, 0.02, 0.06, 'sine', 0.004);
   }
 
+  /** 275: a baby quoll's tiny chirp + a dizzy twirly "whirr" as it chases its tail. */
+  quollChirp() {
+    if (!this.ready) return;
+    this.voice(2100, 0, 0.01, 0.05, 'triangle', 0.004); this.voice(2400, 0.07, 0.01, 0.05, 'triangle', 0.004);
+    [500, 650, 800, 650, 500, 650, 800].forEach((f, i) => this.voice(f, 0.18 + i * 0.06, 0.01, 0.07, 'sine', 0.004));
+  }
+
+  /** 276: a sea bunny's bubbly little giggle. */
+  seabunnyGiggle() {
+    if (!this.ready) return;
+    [1400, 1600, 1500, 1800, 1650].forEach((f, i) => this.voice(f, i * 0.08, 0.01, 0.07, 'sine', 0.005));
+    this.voice(700, 0.5, 0.02, 0.06, 'sine', 0.003); this.voice(1100, 0.55, 0.012, 0.05, 'sine', 0.003);
+  }
+
+  /** 277: a budgie's chattery little chirps. */
+  budgieChatter() {
+    if (!this.ready) return;
+    for (let i = 0; i < 8; i++) this.voice(2200 + ((i * 37) % 5) * 180, i * 0.07, 0.008, 0.05, 'triangle', 0.003);
+    [2800, 3200].forEach((f, i) => this.voice(f, 0.65 + i * 0.1, 0.012, 0.08, 'sine', 0.005));
+  }
+
+  /** 278: a Shiba puppy's crunchy zoomies + a happy little "awoo". */
+  shibaAwoo() {
+    if (!this.ready) return;
+    for (let i = 0; i < 4; i++) this.noiseBurst(0.06, 2600, 1, 0.022, 'highpass', i * 0.12, 0);
+    this.voice(480, 0.6, 0.06, 0.3, 'sine', 0.008); this.voice(620, 0.7, 0.05, 0.22, 'triangle', 0.006); this.voice(540, 0.85, 0.04, 0.16, 'sine', 0.005);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
