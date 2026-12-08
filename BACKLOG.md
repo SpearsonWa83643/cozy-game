@@ -1,6 +1,6 @@
 # Willowmere Glade backlog (single source of truth)
 
-Updated: 2026-12-08 12:40 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
+Updated: 2026-12-08 1:10 PM (CT). Live: https://willowmere-glade.pages.dev (see the latest Done row for merge and bundle).
 Rules: each open task has Status, ETA live and Estimate (dev days). Walker's real-device iPad tests never block work (he gives play feedback voluntarily).
 
 ## Open tasks
@@ -481,18 +481,22 @@ A little variety from the animal batches: two small alive-world touches plus two
 | 273 | Canary on a perch: a little yellow canary on a short perch post by a path; tap = it puffs up and sings a trilly song with music notes floating up + sparkles; all themes | Done/Live 470b617 (bundle index-CCXSwfyS.js) | 2026-12-07 | 0.25 |
 | 274 | Samoyed puppy in a red hat: a fluffy white smiley puppy that only comes out in snowy themes; tap = it flops on its back and wiggles in the snow, then hops up with a happy "arf!" + snow sparkles | Done/Live 470b617 (bundle index-CCXSwfyS.js) | 2026-12-07 | 0.25 |
 
-## Self-added polish (2026-12-08; backlog empty; no Walker decision or spending needed)
+## Self-added polish (2026-12-08; backlog empty at start; no Walker decision or spending needed)
 
 | Order | Task | Status | ETA live | Estimate (dev days) |
 |---|---|---|---|---|
-| 275 | Baby quoll: a little brown quoll with white polka dots on the open grass, off the dirt paths; tap = it chases its own tail in a dizzy spin + a tiny chirp + sparkles; hidden in snowy themes | In progress (wip/polish-275-278) | 2026-12-08 | 0.25 |
-| 276 | Sea bunny in Seashell Bay: a fluffy little white sea slug with tiny black bunny ears bobbing in the water; tap = it wiggles its ears and glows soft rainbow + a bubbly giggle; all themes (the bay never freezes) | In progress (wip/polish-275-278) | 2026-12-08 | 0.25 |
-| 277 | Budgie on a perch: a little green-and-yellow budgie on a short perch post by a path; tap = it bobs its head and does a happy side-step dance + chattery chirps + sparkles; all themes | In progress (wip/polish-275-278) | 2026-12-08 | 0.25 |
-| 278 | Shiba Inu puppy in a knitted sweater: a red-gold smiley puppy that only comes out in snowy themes; tap = it does zoomies in a little circle through the snow + a happy "awoo" + snow sparkles | In progress (wip/polish-275-278) | 2026-12-08 | 0.25 |
-| 279 | Baby dik-dik: a tiny big-eyed antelope on the open grass, off the dirt paths; tap = it does three springy boing hops + a squeaky "zik-zik" + sparkles; hidden in snowy themes | Not started (after 278) | 2026-12-08 | 0.25 |
-| 280 | Baby sunfish in Seashell Bay: a round silvery mola with tall fins; tap = it flops onto its side and waves a fin hello, then rights itself + a bloopy hum; all themes | Not started (after 278) | 2026-12-08 | 0.25 |
-| 281 | Baby bushbaby on a stump: a fluffy galago with huge round eyes on its own little stump; tap = its eyes go extra-wide and it leaps up high and lands + a squeaky chirp + sparkles; all themes | Not started (after 278) | 2026-12-08 | 0.25 |
-| 282 | Baby Arctic ground squirrel in earmuffs: only comes out in snowy themes; tap = it pats a little snowball and tosses it up, catching it again + snow sparkles | Not started (after 278) | 2026-12-08 | 0.25 |
+| 275 | Baby quoll: a little brown quoll with white polka dots on the open grass, off the dirt paths; tap = it chases its own tail in a dizzy spin + a tiny chirp + sparkles; hidden in snowy themes | Done/Live 265d9fa (bundle index-Bp7YLRZp.js) | 2026-12-08 | 0.25 |
+| 276 | Sea bunny in Seashell Bay: a fluffy little white sea slug with tiny black bunny ears bobbing in the water; tap = it wiggles its ears and glows soft rainbow + a bubbly giggle; all themes (the bay never freezes) | Done/Live 265d9fa (bundle index-Bp7YLRZp.js) | 2026-12-08 | 0.25 |
+| 277 | Budgie on a perch: a little green-and-yellow budgie on a short perch post by a path; tap = it bobs its head and does a happy side-step dance + chattery chirps + sparkles; all themes | Done/Live 265d9fa (bundle index-Bp7YLRZp.js) | 2026-12-08 | 0.25 |
+| 278 | Shiba Inu puppy in a knitted sweater: a red-gold smiley puppy that only comes out in snowy themes; tap = it does zoomies in a little circle through the snow + a happy "awoo" + snow sparkles | Done/Live 265d9fa (bundle index-Bp7YLRZp.js) | 2026-12-08 | 0.25 |
+| 279 | Baby dik-dik: a tiny big-eyed antelope on the open grass, off the dirt paths; tap = it does three springy boing hops + a squeaky "zik-zik" + sparkles; hidden in snowy themes | Done/Live e7ec71a (bundle index-B2B6gZWy.js) | 2026-12-08 | 0.25 |
+| 280 | Baby sunfish in Seashell Bay: a round silvery mola with tall fins; tap = it flops onto its side and waves a fin hello, then rights itself + a bloopy hum; all themes | Done/Live e7ec71a (bundle index-B2B6gZWy.js) | 2026-12-08 | 0.25 |
+| 281 | Baby bushbaby on a stump: a fluffy galago with huge round eyes on its own little stump; tap = its eyes go extra-wide and it leaps up high and lands + a squeaky chirp + sparkles; all themes | Done/Live e7ec71a (bundle index-B2B6gZWy.js) | 2026-12-08 | 0.25 |
+| 282 | Baby Arctic ground squirrel in earmuffs: only comes out in snowy themes; tap = it pats a little snowball and tosses it up, catching it again + snow sparkles | Done/Live e7ec71a (bundle index-B2B6gZWy.js) | 2026-12-08 | 0.25 |
+| 283 | Baby tenrec: a little stripy yellow-and-black tenrec on the open grass, off the dirt paths; tap = its quills stand up and rattle like a tiny maraca + sparkles; hidden in snowy themes | Done/Live c778d2c (bundle index-3zd85G_d.js) | 2026-12-08 | 0.25 |
+| 284 | Baby dumbo octopus in Seashell Bay: a round pink octopus with big ear-fins; tap = it flaps its ear-fins and floats up + a floaty hum; all themes (the bay never freezes) | Done/Live c778d2c (bundle index-3zd85G_d.js) | 2026-12-08 | 0.25 |
+| 285 | Rainbow lorikeet on a perch: a blue-headed rainbow lorikeet on a short perch post; tap = it fluffs up all its rainbow feathers and bobs + bright chirps + sparkles; all themes | Done/Live c778d2c (bundle index-3zd85G_d.js) | 2026-12-08 | 0.25 |
+| 286 | Corgi puppy in a green scarf: only comes out in snowy themes; tap = it sploots flat in the snow and wiggles, then hops up with a happy "boof" + snow sparkles | Done/Live c778d2c (bundle index-3zd85G_d.js) | 2026-12-08 | 0.25 |
 
 ## Recently done
 
