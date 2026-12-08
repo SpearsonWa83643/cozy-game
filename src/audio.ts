@@ -1837,6 +1837,33 @@ class Synth {
     this.noiseBurst(0.06, 2400, 1, 0.02, 'highpass', 0.9, 0);
   }
 
+  /** 283: a baby tenrec's maraca-like quill rattle. */
+  tenrecRattle() {
+    if (!this.ready) return;
+    for (let i = 0; i < 10; i++) this.noiseBurst(0.03, 5200, 2, 0.02, 'highpass', i * 0.05, 0);
+    this.voice(2000, 0.6, 0.01, 0.05, 'triangle', 0.004); this.voice(2300, 0.67, 0.01, 0.05, 'triangle', 0.004);
+  }
+
+  /** 284: a dumbo octopus's floaty "wooo" + soft bubble pops. */
+  dumboFloat() {
+    if (!this.ready) return;
+    this.voice(440, 0, 0.03, 0.5, 'sine', 0.06); this.voice(660, 0.05, 0.02, 0.45, 'sine', 0.06);
+    [900, 1200, 1500].forEach((f, i) => this.voice(f, 0.5 + i * 0.09, 0.012, 0.05, 'sine', 0.003));
+  }
+
+  /** 285: a lorikeet's bright little squawk-chirps. */
+  lorikeetSquawk() {
+    if (!this.ready) return;
+    [1800, 2400, 2000, 2600].forEach((f, i) => { this.voice(f, i * 0.12, 0.012, 0.06, 'square', 0.003); this.voice(f * 1.5, i * 0.12 + 0.02, 0.006, 0.05, 'sine', 0.003); });
+  }
+
+  /** 286: a corgi puppy's snowy sploot wiggle + a happy little "boof". */
+  corgiBoof() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.07, 2600, 1, 0.024, 'highpass', i * 0.13, 0);
+    this.voice(360, 0.6, 0.04, 0.09, 'sawtooth', 0.006); this.voice(480, 0.62, 0.03, 0.07, 'square', 0.006); this.voice(300, 0.66, 0.03, 0.08, 'sine', 0.004);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
