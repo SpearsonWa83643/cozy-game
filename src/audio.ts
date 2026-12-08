@@ -1807,6 +1807,36 @@ class Synth {
     this.voice(480, 0.6, 0.06, 0.3, 'sine', 0.008); this.voice(620, 0.7, 0.05, 0.22, 'triangle', 0.006); this.voice(540, 0.85, 0.04, 0.16, 'sine', 0.005);
   }
 
+  /** 279: a baby dik-dik's squeaky "zik-zik" + three springy boings. */
+  dikdikZik() {
+    if (!this.ready) return;
+    this.voice(2300, 0, 0.012, 0.05, 'square', 0.003); this.voice(2300, 0.1, 0.012, 0.05, 'square', 0.003);
+    for (let i = 0; i < 3; i++) { this.voice(300, 0.25 + i * 0.22, 0.03, 0.12, 'sine', 0.004); this.voice(600, 0.27 + i * 0.22, 0.02, 0.1, 'sine', 0.004); }
+  }
+
+  /** 280: a baby sunfish's bloopy little hum. */
+  sunfishHum() {
+    if (!this.ready) return;
+    [330, 392, 440, 392].forEach((f, i) => this.voice(f, i * 0.14, 0.02, 0.2, 'sine', 0.01));
+    this.voice(700, 0.6, 0.02, 0.06, 'sine', 0.003); this.voice(1000, 0.66, 0.012, 0.05, 'sine', 0.003);
+  }
+
+  /** 281: a baby bushbaby's squeaky chirp + a "whoosh" leap. */
+  bushbabyChirp() {
+    if (!this.ready) return;
+    this.voice(2600, 0, 0.012, 0.06, 'triangle', 0.004); this.voice(3000, 0.08, 0.01, 0.05, 'triangle', 0.004);
+    this.noiseBurst(0.25, 1800, 0.8, 0.02, 'bandpass', 0.15, 0.6);
+    this.voice(1800, 0.55, 0.012, 0.07, 'sine', 0.004);
+  }
+
+  /** 282: an Arctic ground squirrel's soft snowball pats + a little "whee". */
+  squirrelSnowball() {
+    if (!this.ready) return;
+    for (let i = 0; i < 3; i++) this.noiseBurst(0.05, 2400, 1, 0.022, 'highpass', i * 0.1, 0);
+    [900, 1200, 1500].forEach((f, i) => this.voice(f, 0.35 + i * 0.06, 0.012, 0.07, 'sine', 0.004));
+    this.noiseBurst(0.06, 2400, 1, 0.02, 'highpass', 0.9, 0);
+  }
+
   /** 171: a baby alligator's bubbly little grumble (low gurgle + popping bubbles) after a big chomp-yawn. */
   gatorGrumble() {
     if (!this.ready) return;
