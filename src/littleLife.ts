@@ -6780,8 +6780,8 @@ export class LittleLife {
     {
       const wetC = [...this.of('turtle'), ...this.of('seal'), ...this.of('dolphin'), ...this.of('octopus'), ...this.of('seahorse'), ...this.of('puffer'), ...this.of('manatee'), ...this.of('whale'), ...this.of('narwhal'), ...this.of('flamingo'), ...this.of('jellyfish'), ...this.of('pelican'), ...this.of('shark'), ...this.of('beluga'), ...this.of('orca'), ...this.of('manta'), ...this.of('clownfish'), ...this.of('seadragon'), ...this.of('nautilus'), ...this.of('cuttlefish'), ...this.of('angelfish'), ...this.of('seabunny'), ...this.of('sunfish')];
       const db: [number, number][] = [];
-      for (let gy = BAY.y - BAY.ry + 20; gy <= BAY.y + BAY.ry; gy += 15) for (let gx = BAY.x - BAY.rx + 20; gx <= BAY.x + BAY.rx; gx += 15) db.push([gx, gy]);
-      pick('dumbo', db, (x, y) => inWorld25(x, y) && lakeValue(x, y) < 0.92 && lakeValue(x + 20, y) < 0.97 && lakeValue(x - 20, y) < 0.97 && wetC.every((t) => Math.hypot(t.hx - x, t.hy - y) > 200) && noPuzzle(x, y) && roomy(x, y, 200), 90, 300);
+      for (let gy = BAY.y - BAY.ry; gy <= BAY.y + BAY.ry; gy += 10) for (let gx = BAY.x - BAY.rx; gx <= BAY.x + BAY.rx; gx += 10) db.push([gx, gy]);
+      pick('dumbo', db, (x, y) => inWorld25(x, y) && lakeValue(x, y) < 0.97 && lakeValue(x + 12, y) < 0.99 && lakeValue(x - 12, y) < 0.99 && wetC.every((t) => Math.hypot(t.hx - x, t.hy - y) > 205) && noPuzzle(x, y) && roomy(x, y, 205), 70, 300);
     }
     // 283: a baby tenrec on the open grass, well off the dirt and clear of the trees.
     pick('tenrec', cands25, (x, y) => dry25(x, y, 70) && [...this.of('jerboa'), ...this.of('mongoose'), ...this.of('bilby'), ...this.of('quoll'), ...this.of('dikdik')].every((t) => Math.hypot(t.hx - x, t.hy - y) > 300) && roomy(x, y, 210), 100, 300);
